@@ -421,8 +421,73 @@ def build_lineup_from_pms(pms_list, player_pos_map=None):
             {"pos": "ST2", "name": "卡克佩尔", "name_zh": "卡克佩尔·普日比乌科", "name_en": "Kacper Przybyłko", "number": 19, "rating": 7.2, "min": 90, "is_mvp": True},
         ]
 
+    RAW_POS_MAP = {
+        1: "GK",
+        2: "DR",      # WBR fallback
+        4: "DR",
+        8: "DL",
+        16: "DC",
+        32: "WBR",
+        64: "WBL",
+        128: "DM",
+        256: "MR",
+        512: "ML",
+        1024: "MC",
+        2048: "AML",
+        4096: "AMR",
+        8192: "AMC",
+        16384: "ST",
+    }
+
     starters = sorted(pms_list, key=lambda x: (-x["mins"], -x["rating"]))[:11]
     max_rating = max((x["rating"] for x in starters), default=0)
+
+    # 优先尝试 100% 从单场 pms.position.raw 读取真实比赛位置
+    raw_positions = [RAW_POS_MAP.get(p.get("pos_raw", 0)) for p in starters]
+    if all(rp is not None for rp in raw_positions):
+        dc_idx = 0
+        st_count = sum(1 for rp in raw_positions if rp == "ST")
+        st_idx = 0
+        mc_idx = 0
+        lineup = []
+        for p, rp in zip(starters, raw_positions):
+            slot = rp
+            if rp == "WBR":
+                slot = "DR"
+            elif rp == "WBL":
+                slot = "DL"
+            elif rp == "MR":
+                slot = "AMR"
+            elif rp == "ML":
+                slot = "AML"
+            elif rp == "DC":
+                dc_idx += 1
+                slot = f"DC{dc_idx}" if dc_idx <= 2 else "DC2"
+            elif rp == "ST":
+                if st_count >= 2:
+                    st_idx += 1
+                    slot = f"ST{st_idx}" if st_idx <= 2 else "ST2"
+                else:
+                    slot = "ST"
+            elif rp == "MC":
+                mc_idx += 1
+                slot = "MC" if mc_idx == 1 else "DM"
+
+            zh, short = PLAYER_ZH_MAP.get(p["name"], (p["name"], p["name"]))
+            lineup.append({
+                "pos": slot,
+                "name": short,
+                "name_zh": zh,
+                "name_en": p["name"],
+                "number": 1 if slot == "GK" else (2 if p["name"] == "Junya Suzuki" else 10),
+                "rating": p["rating"] or 6.8,
+                "min": p["mins"],
+                "goals": p["goals"],
+                "assists": p["assists"],
+                "is_mvp": p["rating"] == max_rating and max_rating > 0,
+            })
+        return lineup
+
     pos_map = player_pos_map or {}
 
     # 11 个标准槽位及其基础位置键
@@ -530,6 +595,7 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
                     "rating": float(getattr(pms, "rating", 0) or 0),
                     "goals": int(getattr(pms, "goals", 0) or 0),
                     "assists": int(getattr(pms, "assists", 0) or 0),
+                    "pos_raw": int(getattr(getattr(pms, "position", None), "raw", 0) or 0),
                 })
 
     # 读取现有 all_matches.json，按 id 做 Upsert 保留已有精修战报
