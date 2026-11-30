@@ -1,5 +1,5241 @@
 [
   {
+    "id": 1034,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 34,
+    "round_label": "第 34 轮",
+    "date": "2027-05-23 18:00",
+    "date_short": "05-23 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "KGHM卢宾扎格列比",
+    "home_code": "LUB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "KGHM卢宾扎格列比主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "收官战客平捧杯！奥波莱0-0卢宾扎格列比，65分力压群雄历史性夺得波甲冠军！",
+      "summary": "2026/27赛季波甲第34轮收官战，奥波莱奥德拉客场0-0稳稳逼平卢宾扎格列比，门将姆莱奇科7.3分零封对手，最终以18胜11平5负积65分的战绩勇夺联赛冠军！",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "收官战客平捧杯！奥波莱0-0卢宾扎格列比，65分力压群雄历史性夺得波甲冠军！",
+        "summary": "2026/27赛季波甲第34轮收官战，奥波莱奥德拉客场0-0稳稳逼平卢宾扎格列比，门将姆莱奇科7.3分零封对手，最终以18胜11平5负积65分的战绩勇夺联赛冠军！",
+        "body": "【比赛焦点】\n2026/27赛季波甲第34轮收官战，奥波莱奥德拉客场0-0稳稳逼平卢宾扎格列比，门将姆莱奇科7.3分零封对手，最终以18胜11平5负积65分的战绩勇夺联赛冠军！\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第34轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第34轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "is_mvp": true
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.3,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 4,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "吉耶罗巴",
+        "name_zh": "斯坦尼斯瓦夫·吉耶罗巴",
+        "name_en": "Stanisław Gieroba",
+        "number": 7,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "皮尔伊",
+        "name_zh": "马林·皮尔伊",
+        "name_en": "Marin Pilj",
+        "number": 8,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 9,
+        "rating": 6.3,
+        "min": 86,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 10,
+        "rating": 6.7,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "卡西奥",
+        "name_zh": "卡西奥",
+        "name_en": "Cássio",
+        "number": 11,
+        "rating": 6.5,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 12,
+        "rating": 6.6,
+        "min": 47,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第34轮收官战，奥波莱奥德拉客场0-0稳稳逼平卢宾扎格列比，门将姆莱奇科7.3分零封对手，最终以18胜11平5负积65分的战绩勇夺联赛冠军！"
+  },
+  {
+    "id": 1033,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 33,
+    "round_label": "第 33 轮",
+    "date": "2027-05-15 18:00",
+    "date_short": "05-15 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "乔治罗尼亚比亚韦斯托克",
+    "away_code": "JAG",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "贡萨洛·皮涅罗",
+        "player_zh": "皮涅罗"
+      }
+    ],
+    "news": {
+      "title": "1-0天王山取胜！皮涅罗制胜球助奥波莱主场力克乔治罗尼亚，离冠军仅一步之遥",
+      "summary": "第33轮关键战役，贡萨洛·皮涅罗接加伊达助攻攻入制胜球，奥波莱主场1-0力克乔治罗尼亚稳居榜首。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "1-0天王山取胜！皮涅罗制胜球助奥波莱主场力克乔治罗尼亚，离冠军仅一步之遥",
+        "summary": "第33轮关键战役，贡萨洛·皮涅罗接加伊达助攻攻入制胜球，奥波莱主场1-0力克乔治罗尼亚稳居榜首。",
+        "body": "【比赛焦点】\n第33轮关键战役，贡萨洛·皮涅罗接加伊达助攻攻入制胜球，奥波莱主场1-0力克乔治罗尼亚稳居榜首。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第33轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第33轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 3,
+        "rating": 7.9,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 4,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 6,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 7,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 8,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 9,
+        "rating": 6.2,
+        "min": 86,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 10,
+        "rating": 6.2,
+        "min": 86,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 11,
+        "rating": 6.6,
+        "min": 66,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 12,
+        "rating": 6.1,
+        "min": 66,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "第33轮关键战役，贡萨洛·皮涅罗接加伊达助攻攻入制胜球，奥波莱主场1-0力克乔治罗尼亚稳居榜首。"
+  },
+  {
+    "id": 1032,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 32,
+    "round_label": "第 32 轮",
+    "date": "2027-05-09 18:00",
+    "date_short": "05-09 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "罗切霍茹夫",
+    "home_code": "RUC",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "罗切霍茹夫主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      }
+    ],
+    "news": {
+      "title": "波甲第32轮：罗切霍茹夫 1-1 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第32轮，罗切霍茹夫 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第32轮：罗切霍茹夫 1-1 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第32轮，罗切霍茹夫 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第32轮，罗切霍茹夫 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第32轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第32轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.4,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.6,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 4,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC2",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 5,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 7,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 8,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 9,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 11,
+        "rating": 6.4,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 12,
+        "rating": 7.2,
+        "min": 59,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第32轮，罗切霍茹夫 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。"
+  },
+  {
+    "id": 1031,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 31,
+    "round_label": "第 31 轮",
+    "date": "2027-04-24 18:00",
+    "date_short": "04-24 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "波兹南莱赫",
+    "away_code": "LEC",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      },
+      {
+        "minute": 35,
+        "player": "Michał Gusta",
+        "player_zh": "Michał Gusta"
+      },
+      {
+        "minute": 52,
+        "player": "Jakub Nykiel",
+        "player_zh": "Jakub Nykiel"
+      }
+    ],
+    "news": {
+      "title": "王钰栋一球制胜！中国新星绝杀波兹南莱赫，奥波莱主场1-0全取关键3分",
+      "summary": "第31轮焦点大战，冬窗加盟的中国球员王钰栋打入全场唯一进球，帮助奥波莱奥德拉主场1-0力克豪门波兹南莱赫！",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "王钰栋一球制胜！中国新星绝杀波兹南莱赫，奥波莱主场1-0全取关键3分",
+        "summary": "第31轮焦点大战，冬窗加盟的中国球员王钰栋打入全场唯一进球，帮助奥波莱奥德拉主场1-0力克豪门波兹南莱赫！",
+        "body": "【比赛焦点】\n第31轮焦点大战，冬窗加盟的中国球员王钰栋打入全场唯一进球，帮助奥波莱奥德拉主场1-0力克豪门波兹南莱赫！\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第31轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第31轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 4,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC2",
+        "name": "Michał Gusta",
+        "name_zh": "Michał Gusta",
+        "name_en": "Michał Gusta",
+        "number": 5,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 6,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 7,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 8,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "Marcin Staś",
+        "name_zh": "Marcin Staś",
+        "name_en": "Marcin Staś",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "Wiktor Nowicki",
+        "name_zh": "Wiktor Nowicki",
+        "name_en": "Wiktor Nowicki",
+        "number": 11,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "Adrian Semmler",
+        "name_zh": "Adrian Semmler",
+        "name_en": "Adrian Semmler",
+        "number": 12,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "第31轮焦点大战，冬窗加盟的中国球员王钰栋打入全场唯一进球，帮助奥波莱奥德拉主场1-0力克豪门波兹南莱赫！"
+  },
+  {
+    "id": 1030,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 30,
+    "round_label": "第 30 轮",
+    "date": "2027-04-18 18:00",
+    "date_short": "04-18 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "莫托路宾",
+    "home_code": "MOT",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "莫托路宾主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Paweł Krysiak",
+        "player_zh": "Paweł Krysiak"
+      },
+      {
+        "minute": 35,
+        "player": "希尔马",
+        "player_zh": "希尔马"
+      },
+      {
+        "minute": 52,
+        "player": "贡萨洛·皮涅罗",
+        "player_zh": "皮涅罗"
+      },
+      {
+        "minute": 69,
+        "player": "Krzysztof Kownacki",
+        "player_zh": "Krzysztof Kownacki"
+      }
+    ],
+    "news": {
+      "title": "波甲第30轮：莫托路宾 2-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第30轮，莫托路宾 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Paweł Krysiak。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第30轮：莫托路宾 2-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第30轮，莫托路宾 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Paweł Krysiak。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第30轮，莫托路宾 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Paweł Krysiak。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第30轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第30轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Paweł Krysiak",
+        "name_zh": "Paweł Krysiak",
+        "name_en": "Paweł Krysiak",
+        "number": 3,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "Wiktor Nowicki",
+        "name_zh": "Wiktor Nowicki",
+        "name_en": "Wiktor Nowicki",
+        "number": 4,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "Paweł Mróz",
+        "name_zh": "Paweł Mróz",
+        "name_en": "Paweł Mróz",
+        "number": 6,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Michał Gusta",
+        "name_zh": "Michał Gusta",
+        "name_en": "Michał Gusta",
+        "number": 7,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 8,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "Marcel Białowąs",
+        "name_zh": "Marcel Białowąs",
+        "name_en": "Marcel Białowąs",
+        "number": 9,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "Tomasz Marciniak",
+        "name_zh": "Tomasz Marciniak",
+        "name_en": "Tomasz Marciniak",
+        "number": 11,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 12,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第30轮，莫托路宾 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Paweł Krysiak。"
+  },
+  {
+    "id": 1029,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 29,
+    "round_label": "第 29 轮",
+    "date": "2027-04-11 18:00",
+    "date_short": "04-11 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "莱格尼察铜业",
+    "away_code": "MIE",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 35,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 52,
+        "player": "巴巴卡尔·迪奥内",
+        "player_zh": "迪奥内"
+      }
+    ],
+    "news": {
+      "title": "波甲第29轮：奥波莱奥德拉 3-0 莱格尼察铜业",
+      "summary": "2026/27赛季波甲第29轮，奥波莱奥德拉 3-0 莱格尼察铜业。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第29轮：奥波莱奥德拉 3-0 莱格尼察铜业",
+        "summary": "2026/27赛季波甲第29轮，奥波莱奥德拉 3-0 莱格尼察铜业。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第29轮，奥波莱奥德拉 3-0 莱格尼察铜业。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第29轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第29轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 3,
+        "rating": 8.6,
+        "min": 90,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 4,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 5,
+        "rating": 7.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 6,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 7,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 8,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 9,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 10,
+        "rating": 6.7,
+        "min": 79,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 11,
+        "rating": 6.4,
+        "min": 79,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 12,
+        "rating": 6.9,
+        "min": 62,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第29轮，奥波莱奥德拉 3-0 莱格尼察铜业。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1028,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 28,
+    "round_label": "第 28 轮",
+    "date": "2027-04-04 18:00",
+    "date_short": "04-04 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "拉多米亚克",
+    "home_code": "RAD",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "拉多米亚克主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      }
+    ],
+    "news": {
+      "title": "波甲第28轮：拉多米亚克 1-1 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第28轮，拉多米亚克 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第28轮：拉多米亚克 1-1 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第28轮，拉多米亚克 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第28轮，拉多米亚克 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第28轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第28轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.7,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 3,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 4,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 5,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 6,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 7,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.5,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 9,
+        "rating": 6.5,
+        "min": 78,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 10,
+        "rating": 6.3,
+        "min": 78,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 11,
+        "rating": 6.6,
+        "min": 57,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 12,
+        "rating": 6.6,
+        "min": 57,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第28轮，拉多米亚克 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为乔丹·索拉迪奥。"
+  },
+  {
+    "id": 1027,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 27,
+    "round_label": "第 27 轮",
+    "date": "2027-03-21 18:00",
+    "date_short": "03-21 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "维斯拉克拉科",
+    "away_code": "WIS",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "希尔马",
+        "player_zh": "希尔马"
+      },
+      {
+        "minute": 35,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      }
+    ],
+    "news": {
+      "title": "波甲第27轮：奥波莱奥德拉 2-0 维斯拉克拉科",
+      "summary": "2026/27赛季波甲第27轮，奥波莱奥德拉 2-0 维斯拉克拉科。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第27轮：奥波莱奥德拉 2-0 维斯拉克拉科",
+        "summary": "2026/27赛季波甲第27轮，奥波莱奥德拉 2-0 维斯拉克拉科。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第27轮，奥波莱奥德拉 2-0 维斯拉克拉科。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第27轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第27轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 3,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 4,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 5,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 6,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 7,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 8,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 9,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 10,
+        "rating": 7.8,
+        "min": 89,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST1",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 11,
+        "rating": 6.5,
+        "min": 89,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 12,
+        "rating": 5.9,
+        "min": 76,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第27轮，奥波莱奥德拉 2-0 维斯拉克拉科。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。"
+  },
+  {
+    "id": 1026,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 26,
+    "round_label": "第 26 轮",
+    "date": "2027-03-14 18:00",
+    "date_short": "03-14 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "华沙莱吉亚",
+    "home_code": "LEG",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 3,
+    "score_away": 2,
+    "stadium": "华沙莱吉亚主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      },
+      {
+        "minute": 35,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      }
+    ],
+    "news": {
+      "title": "波甲第26轮：华沙莱吉亚 3-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第26轮，华沙莱吉亚 3-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为希尔马。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第26轮：华沙莱吉亚 3-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第26轮，华沙莱吉亚 3-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为希尔马。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第26轮，华沙莱吉亚 3-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为希尔马。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第26轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第26轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 3,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 4,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "Konrad Kasprzyk",
+        "name_zh": "Konrad Kasprzyk",
+        "name_en": "Konrad Kasprzyk",
+        "number": 5,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "Marcel Białowąs",
+        "name_zh": "Marcel Białowąs",
+        "name_en": "Marcel Białowąs",
+        "number": 6,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Oskar Lubański",
+        "name_zh": "Oskar Lubański",
+        "name_en": "Oskar Lubański",
+        "number": 7,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 8,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "Kacper Buniak",
+        "name_zh": "Kacper Buniak",
+        "name_en": "Kacper Buniak",
+        "number": 9,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "Paweł Krysiak",
+        "name_zh": "Paweł Krysiak",
+        "name_en": "Paweł Krysiak",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 11,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "Piotr von Oppeln Bronikowski",
+        "name_zh": "Piotr von Oppeln Bronikowski",
+        "name_en": "Piotr von Oppeln Bronikowski",
+        "number": 12,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第26轮，华沙莱吉亚 3-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为希尔马。"
+  },
+  {
+    "id": 1025,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 25,
+    "round_label": "第 25 轮",
+    "date": "2027-03-07 18:00",
+    "date_short": "03-07 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "普沃茨克维斯瓦",
+    "away_code": "PLO",
+    "score_home": 7,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 35,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 52,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 69,
+        "player": "帕特里克·希什",
+        "player_zh": "希什"
+      },
+      {
+        "minute": 86,
+        "player": "贾基·多恩科尔",
+        "player_zh": "多恩科尔"
+      },
+      {
+        "minute": 89,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      },
+      {
+        "minute": 89,
+        "player": "贡萨洛·皮涅罗",
+        "player_zh": "皮涅罗"
+      }
+    ],
+    "news": {
+      "title": "7-0血洗普沃茨克维斯瓦！普日比乌科戴帽多恩科尔3助，奥波莱打出赛季最狂野一战",
+      "summary": "第25轮主场屠杀！卡克佩尔·普日比乌科上演帽子戏法，多恩科尔单场1球3助攻，索拉迪奥、希什、皮涅罗破门，7-0横扫普沃茨克维斯瓦！",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "7-0血洗普沃茨克维斯瓦！普日比乌科戴帽多恩科尔3助，奥波莱打出赛季最狂野一战",
+        "summary": "第25轮主场屠杀！卡克佩尔·普日比乌科上演帽子戏法，多恩科尔单场1球3助攻，索拉迪奥、希什、皮涅罗破门，7-0横扫普沃茨克维斯瓦！",
+        "body": "【比赛焦点】\n第25轮主场屠杀！卡克佩尔·普日比乌科上演帽子戏法，多恩科尔单场1球3助攻，索拉迪奥、希什、皮涅罗破门，7-0横扫普沃茨克维斯瓦！\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第25轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第25轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 7.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 3,
+        "rating": 10.0,
+        "min": 90,
+        "goals": 3,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 4,
+        "rating": 8.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 8.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 6,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 7,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 8,
+        "rating": 10.0,
+        "min": 82,
+        "goals": 1,
+        "assists": 3,
+        "is_mvp": true
+      },
+      {
+        "pos": "WR",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 9,
+        "rating": 9.0,
+        "min": 82,
+        "goals": 0,
+        "assists": 2,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 10,
+        "rating": 7.9,
+        "min": 68,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 11,
+        "rating": 7.0,
+        "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 12,
+        "rating": 6.8,
+        "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "第25轮主场屠杀！卡克佩尔·普日比乌科上演帽子戏法，多恩科尔单场1球3助攻，索拉迪奥、希什、皮涅罗破门，7-0横扫普沃茨克维斯瓦！"
+  },
+  {
+    "id": 1024,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 24,
+    "round_label": "第 24 轮",
+    "date": "2027-02-28 18:00",
+    "date_short": "02-28 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "扎布热戈尔尼克",
+    "home_code": "ZAG",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "扎布热戈尔尼克主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "托马斯·加伊达",
+        "player_zh": "加伊达"
+      },
+      {
+        "minute": 35,
+        "player": "帕特里克·希什",
+        "player_zh": "希什"
+      }
+    ],
+    "news": {
+      "title": "波甲第24轮：扎布热戈尔尼克 2-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第24轮，扎布热戈尔尼克 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为巴巴卡尔·迪奥内。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第24轮：扎布热戈尔尼克 2-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第24轮，扎布热戈尔尼克 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为巴巴卡尔·迪奥内。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第24轮，扎布热戈尔尼克 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为巴巴卡尔·迪奥内。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第24轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第24轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.4,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 3,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 4,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 6,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 7,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 8,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 9,
+        "rating": 7.2,
+        "min": 80,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "WL",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 6.9,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 11,
+        "rating": 6.3,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 12,
+        "rating": 6.0,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第24轮，扎布热戈尔尼克 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为巴巴卡尔·迪奥内。"
+  },
+  {
+    "id": 1023,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 23,
+    "round_label": "第 23 轮",
+    "date": "2027-02-21 18:00",
+    "date_short": "02-21 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "弗罗茨瓦夫西里西亚",
+    "away_code": "SLA",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "贡萨洛·皮涅罗",
+        "player_zh": "皮涅罗"
+      }
+    ],
+    "news": {
+      "title": "波甲第23轮：奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚",
+      "summary": "2026/27赛季波甲第23轮，奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚。本场奥波莱奥德拉最佳球员为贡萨洛·皮涅罗。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第23轮：奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚",
+        "summary": "2026/27赛季波甲第23轮，奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚。本场奥波莱奥德拉最佳球员为贡萨洛·皮涅罗。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第23轮，奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚。本场奥波莱奥德拉最佳球员为贡萨洛·皮涅罗。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第23轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第23轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.6,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.7,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 4,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 5,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 6,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 7,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 8,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 9,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 7.2,
+        "min": 77,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST1",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.1,
+        "min": 77,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 12,
+        "rating": 6.6,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第23轮，奥波莱奥德拉 1-1 弗罗茨瓦夫西里西亚。本场奥波莱奥德拉最佳球员为贡萨洛·皮涅罗。"
+  },
+  {
+    "id": 1022,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 22,
+    "round_label": "第 22 轮",
+    "date": "2027-02-14 18:00",
+    "date_short": "02-14 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "罗兹维泽夫",
+    "home_code": "WID",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 5,
+    "score_away": 2,
+    "stadium": "罗兹维泽夫主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "贾基·多恩科尔",
+        "player_zh": "多恩科尔"
+      },
+      {
+        "minute": 35,
+        "player": "巴巴卡尔·迪奥内",
+        "player_zh": "迪奥内"
+      }
+    ],
+    "news": {
+      "title": "波甲第22轮：罗兹维泽夫 5-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第22轮，罗兹维泽夫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第22轮：罗兹维泽夫 5-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第22轮，罗兹维泽夫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第22轮，罗兹维泽夫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第22轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第22轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.6,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 4,
+        "rating": 8.4,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC2",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 6,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 7,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 8,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 9,
+        "rating": 6.3,
+        "min": 76,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.3,
+        "min": 76,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 11,
+        "rating": 7.0,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 12,
+        "rating": 6.5,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第22轮，罗兹维泽夫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为贾基·多恩科尔。"
+  },
+  {
+    "id": 1021,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 21,
+    "round_label": "第 21 轮",
+    "date": "2027-02-07 18:00",
+    "date_short": "02-07 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "琴斯托霍瓦",
+    "home_code": "CZE",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "琴斯托霍瓦主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Mateusz Nowak",
+        "player_zh": "Mateusz Nowak"
+      },
+      {
+        "minute": 35,
+        "player": "帕特里克·希什",
+        "player_zh": "希什"
+      }
+    ],
+    "news": {
+      "title": "波甲第21轮：琴斯托霍瓦 1-1 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第21轮，琴斯托霍瓦 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Kacper Jureczko。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第21轮：琴斯托霍瓦 1-1 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第21轮，琴斯托霍瓦 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Kacper Jureczko。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第21轮，琴斯托霍瓦 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Kacper Jureczko。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第21轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第21轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.6,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Kacper Jureczko",
+        "name_zh": "Kacper Jureczko",
+        "name_en": "Kacper Jureczko",
+        "number": 3,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "Mateusz Nowak",
+        "name_zh": "Mateusz Nowak",
+        "name_en": "Mateusz Nowak",
+        "number": 4,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 6,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Alan Sukiennicki",
+        "name_zh": "Alan Sukiennicki",
+        "name_en": "Alan Sukiennicki",
+        "number": 7,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "Nikodem Klóska",
+        "name_zh": "Nikodem Klóska",
+        "name_en": "Nikodem Klóska",
+        "number": 8,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "Marcel Białowąs",
+        "name_zh": "Marcel Białowąs",
+        "name_en": "Marcel Białowąs",
+        "number": 9,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "Paweł Mróz",
+        "name_zh": "Paweł Mróz",
+        "name_en": "Paweł Mróz",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 11,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 12,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第21轮，琴斯托霍瓦 1-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为Kacper Jureczko。"
+  },
+  {
+    "id": 1020,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 20,
+    "round_label": "第 20 轮",
+    "date": "2027-01-30 18:00",
+    "date_short": "01-30 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "维彻兹塔克拉库瓦",
+    "away_code": "WIE",
+    "score_home": 3,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "何塞·阿尔贝蒂",
+        "player_zh": "阿尔贝蒂"
+      },
+      {
+        "minute": 35,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 52,
+        "player": "卡克佩尔·普日比乌科",
+        "player_zh": "卡克佩尔"
+      },
+      {
+        "minute": 69,
+        "player": "Hubert Kulpa",
+        "player_zh": "Hubert Kulpa"
+      },
+      {
+        "minute": 86,
+        "player": "Piotr von Oppeln Bronikowski",
+        "player_zh": "Piotr von Oppeln Bronikowski"
+      }
+    ],
+    "news": {
+      "title": "波甲第20轮：奥波莱奥德拉 3-1 维彻兹塔克拉库瓦",
+      "summary": "2026/27赛季波甲第20轮，奥波莱奥德拉 3-1 维彻兹塔克拉库瓦。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第20轮：奥波莱奥德拉 3-1 维彻兹塔克拉库瓦",
+        "summary": "2026/27赛季波甲第20轮，奥波莱奥德拉 3-1 维彻兹塔克拉库瓦。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第20轮，奥波莱奥德拉 3-1 维彻兹塔克拉库瓦。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第20轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第20轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.7,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 3,
+        "rating": 8.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Gracjan Sanecki",
+        "name_zh": "Gracjan Sanecki",
+        "name_en": "Gracjan Sanecki",
+        "number": 4,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 5,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 6,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 7,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "Maciej Kłosko",
+        "name_zh": "Maciej Kłosko",
+        "name_en": "Maciej Kłosko",
+        "number": 8,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 9,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 10,
+        "rating": 9.2,
+        "min": 72,
+        "goals": 2,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 11,
+        "rating": 7.5,
+        "min": 72,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "巴伦苏埃拉",
+        "name_zh": "米尔顿·巴伦苏埃拉",
+        "name_en": "Milton Valenzuela",
+        "number": 12,
+        "rating": 6.9,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第20轮，奥波莱奥德拉 3-1 维彻兹塔克拉库瓦。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1019,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 19,
+    "round_label": "第 19 轮",
+    "date": "2026-12-06 18:00",
+    "date_short": "12-06 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "克拉科维亚",
+    "away_code": "CRA",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "托马斯·加伊达",
+        "player_zh": "加伊达"
+      },
+      {
+        "minute": 35,
+        "player": "巴巴卡尔·迪奥内",
+        "player_zh": "迪奥内"
+      }
+    ],
+    "news": {
+      "title": "波甲第19轮：奥波莱奥德拉 2-1 克拉科维亚",
+      "summary": "2026/27赛季波甲第19轮，奥波莱奥德拉 2-1 克拉科维亚。本场奥波莱奥德拉最佳球员为爱德华多·伊安诺尼。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第19轮：奥波莱奥德拉 2-1 克拉科维亚",
+        "summary": "2026/27赛季波甲第19轮，奥波莱奥德拉 2-1 克拉科维亚。本场奥波莱奥德拉最佳球员为爱德华多·伊安诺尼。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第19轮，奥波莱奥德拉 2-1 克拉科维亚。本场奥波莱奥德拉最佳球员为爱德华多·伊安诺尼。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第19轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第19轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.5,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 3,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 4,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "卡西奥",
+        "name_zh": "卡西奥",
+        "name_en": "Cássio",
+        "number": 5,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 6,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "米尤斯科维奇",
+        "name_zh": "内马尼亚·米尤斯科维奇",
+        "name_en": "Nemanja Mijušković",
+        "number": 7,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 8,
+        "rating": 6.5,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 9,
+        "rating": 7.0,
+        "min": 73,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 10,
+        "rating": 6.7,
+        "min": 73,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 11,
+        "rating": 6.6,
+        "min": 73,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 12,
+        "rating": 6.4,
+        "min": 73,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第19轮，奥波莱奥德拉 2-1 克拉科维亚。本场奥波莱奥德拉最佳球员为爱德华多·伊安诺尼。"
+  },
+  {
+    "id": 1018,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 18,
+    "round_label": "第 18 轮",
+    "date": "2026-11-29 18:00",
+    "date_short": "11-29 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "GKS卡托维兹",
+    "home_code": "KAT",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 3,
+    "stadium": "GKS卡托维兹主场",
+    "xg": "1.10 - 1.55",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "托马斯·加伊达",
+        "player_zh": "加伊达"
+      },
+      {
+        "minute": 35,
+        "player": "贾基·多恩科尔",
+        "player_zh": "多恩科尔"
+      },
+      {
+        "minute": 52,
+        "player": "贾基·多恩科尔",
+        "player_zh": "多恩科尔"
+      }
+    ],
+    "news": {
+      "title": "波甲第18轮：GKS卡托维兹 2-3 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第18轮，GKS卡托维兹 2-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为安德鲁·普里维特。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第18轮：GKS卡托维兹 2-3 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第18轮，GKS卡托维兹 2-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为安德鲁·普里维特。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第18轮，GKS卡托维兹 2-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为安德鲁·普里维特。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第18轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第18轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.6,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 3,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 4,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "皮尔伊",
+        "name_zh": "马林·皮尔伊",
+        "name_en": "Marin Pilj",
+        "number": 5,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "Kacper Sucharski",
+        "name_zh": "Kacper Sucharski",
+        "name_en": "Kacper Sucharski",
+        "number": 6,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 8,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "Michał Gusta",
+        "name_zh": "Michał Gusta",
+        "name_en": "Michał Gusta",
+        "number": 9,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "斯皮哈瓦",
+        "name_zh": "马特乌什·斯皮哈瓦",
+        "name_en": "Mateusz Spychała",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "Wiktor Nowicki",
+        "name_zh": "Wiktor Nowicki",
+        "name_en": "Wiktor Nowicki",
+        "number": 11,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "Michał Sanecki",
+        "name_zh": "Michał Sanecki",
+        "name_en": "Michał Sanecki",
+        "number": 12,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第18轮，GKS卡托维兹 2-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为安德鲁·普里维特。"
+  },
+  {
+    "id": 1017,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 17,
+    "round_label": "第 17 轮",
+    "date": "2026-11-22 18:00",
+    "date_short": "11-22 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "KGHM卢宾扎格列比",
+    "away_code": "LUB",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第17轮：奥波莱奥德拉 1-1 KGHM卢宾扎格列比",
+      "summary": "2026/27赛季波甲第17轮，奥波莱奥德拉 1-1 KGHM卢宾扎格列比。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第17轮：奥波莱奥德拉 1-1 KGHM卢宾扎格列比",
+        "summary": "2026/27赛季波甲第17轮，奥波莱奥德拉 1-1 KGHM卢宾扎格列比。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第17轮，奥波莱奥德拉 1-1 KGHM卢宾扎格列比。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第17轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第17轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第17轮，奥波莱奥德拉 1-1 KGHM卢宾扎格列比。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1016,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 16,
+    "round_label": "第 16 轮",
+    "date": "2026-11-08 18:00",
+    "date_short": "11-08 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "乔治罗尼亚比亚韦斯托克",
+    "home_code": "JAG",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "乔治罗尼亚比亚韦斯托克主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第16轮：乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第16轮，乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第16轮：乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第16轮，乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第16轮，乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第16轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第16轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第16轮，乔治罗尼亚比亚韦斯托克 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1015,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 15,
+    "round_label": "第 15 轮",
+    "date": "2026-11-02 18:00",
+    "date_short": "11-02 周一",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "波兹南莱赫",
+    "home_code": "LEC",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 5,
+    "score_away": 2,
+    "stadium": "波兹南莱赫主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第15轮：波兹南莱赫 5-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第15轮，波兹南莱赫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第15轮：波兹南莱赫 5-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第15轮，波兹南莱赫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第15轮，波兹南莱赫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第15轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第15轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第15轮，波兹南莱赫 5-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1014,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 14,
+    "round_label": "第 14 轮",
+    "date": "2026-10-30 18:00",
+    "date_short": "10-30 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "罗切霍茹夫",
+    "away_code": "RUC",
+    "score_home": 4,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第14轮：奥波莱奥德拉 4-0 罗切霍茹夫",
+      "summary": "2026/27赛季波甲第14轮，奥波莱奥德拉 4-0 罗切霍茹夫。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第14轮：奥波莱奥德拉 4-0 罗切霍茹夫",
+        "summary": "2026/27赛季波甲第14轮，奥波莱奥德拉 4-0 罗切霍茹夫。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第14轮，奥波莱奥德拉 4-0 罗切霍茹夫。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第14轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第14轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第14轮，奥波莱奥德拉 4-0 罗切霍茹夫。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1013,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 13,
+    "round_label": "第 13 轮",
+    "date": "2026-10-18 18:00",
+    "date_short": "10-18 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "莫托路宾",
+    "away_code": "MOT",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Krzysztof Kownacki",
+        "player_zh": "Krzysztof Kownacki"
+      },
+      {
+        "minute": 35,
+        "player": "Jakub Nykiel",
+        "player_zh": "Jakub Nykiel"
+      }
+    ],
+    "news": {
+      "title": "波甲第13轮：奥波莱奥德拉 2-1 莫托路宾",
+      "summary": "2026/27赛季波甲第13轮，奥波莱奥德拉 2-1 莫托路宾。本场奥波莱奥德拉最佳球员为Jakub Nykiel。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第13轮：奥波莱奥德拉 2-1 莫托路宾",
+        "summary": "2026/27赛季波甲第13轮，奥波莱奥德拉 2-1 莫托路宾。本场奥波莱奥德拉最佳球员为Jakub Nykiel。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第13轮，奥波莱奥德拉 2-1 莫托路宾。本场奥波莱奥德拉最佳球员为Jakub Nykiel。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第13轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第13轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Krzysztof Kownacki",
+        "name_zh": "Krzysztof Kownacki",
+        "name_en": "Krzysztof Kownacki",
+        "number": 3,
+        "rating": 7.1,
+        "min": 56,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Robert Rymarczyk",
+        "name_zh": "Robert Rymarczyk",
+        "name_en": "Robert Rymarczyk",
+        "number": 4,
+        "rating": 6.9,
+        "min": 56,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "Michał Sanecki",
+        "name_zh": "Michał Sanecki",
+        "name_en": "Michał Sanecki",
+        "number": 5,
+        "rating": 6.7,
+        "min": 56,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "Wiktor Nowicki",
+        "name_zh": "Wiktor Nowicki",
+        "name_en": "Wiktor Nowicki",
+        "number": 6,
+        "rating": 6.3,
+        "min": 56,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Maksymilian Walczyk",
+        "name_zh": "Maksymilian Walczyk",
+        "name_en": "Maksymilian Walczyk",
+        "number": 7,
+        "rating": 6.8,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "Oskar Lubański",
+        "name_zh": "Oskar Lubański",
+        "name_en": "Oskar Lubański",
+        "number": 8,
+        "rating": 6.5,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "Filip Olkowski",
+        "name_zh": "Filip Olkowski",
+        "name_en": "Filip Olkowski",
+        "number": 9,
+        "rating": 6.5,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "Jakub Nykiel",
+        "name_zh": "Jakub Nykiel",
+        "name_en": "Jakub Nykiel",
+        "number": 10,
+        "rating": 7.2,
+        "min": 34,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST1",
+        "name": "Mateusz Nowak",
+        "name_zh": "Mateusz Nowak",
+        "name_en": "Mateusz Nowak",
+        "number": 11,
+        "rating": 6.7,
+        "min": 34,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "Jakub Klisch",
+        "name_zh": "Jakub Klisch",
+        "name_en": "Jakub Klisch",
+        "number": 12,
+        "rating": 6.6,
+        "min": 34,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2026/27赛季波甲第13轮，奥波莱奥德拉 2-1 莫托路宾。本场奥波莱奥德拉最佳球员为Jakub Nykiel。"
+  },
+  {
+    "id": 1012,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 12,
+    "round_label": "第 12 轮",
+    "date": "2026-10-11 18:00",
+    "date_short": "10-11 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "莱格尼察铜业",
+    "home_code": "MIE",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 3,
+    "stadium": "莱格尼察铜业主场",
+    "xg": "1.10 - 1.55",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第12轮：莱格尼察铜业 1-3 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第12轮，莱格尼察铜业 1-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第12轮：莱格尼察铜业 1-3 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第12轮，莱格尼察铜业 1-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第12轮，莱格尼察铜业 1-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第12轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第12轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第12轮，莱格尼察铜业 1-3 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1011,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 11,
+    "round_label": "第 11 轮",
+    "date": "2026-09-19 18:00",
+    "date_short": "09-19 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "拉多米亚克",
+    "away_code": "RAD",
+    "score_home": 3,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第11轮：奥波莱奥德拉 3-1 拉多米亚克",
+      "summary": "2026/27赛季波甲第11轮，奥波莱奥德拉 3-1 拉多米亚克。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第11轮：奥波莱奥德拉 3-1 拉多米亚克",
+        "summary": "2026/27赛季波甲第11轮，奥波莱奥德拉 3-1 拉多米亚克。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第11轮，奥波莱奥德拉 3-1 拉多米亚克。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第11轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第11轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第11轮，奥波莱奥德拉 3-1 拉多米亚克。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1010,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 10,
+    "round_label": "第 10 轮",
+    "date": "2026-09-13 18:00",
+    "date_short": "09-13 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "维斯拉克拉科",
+    "home_code": "WIS",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "维斯拉克拉科主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第10轮：维斯拉克拉科 2-2 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第10轮，维斯拉克拉科 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第10轮：维斯拉克拉科 2-2 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第10轮，维斯拉克拉科 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第10轮，维斯拉克拉科 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第10轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第10轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第10轮，维斯拉克拉科 2-2 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1009,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 9,
+    "round_label": "第 9 轮",
+    "date": "2026-09-06 18:00",
+    "date_short": "09-06 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "华沙莱吉亚",
+    "away_code": "LEG",
+    "score_home": 4,
+    "score_away": 4,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第9轮：奥波莱奥德拉 4-4 华沙莱吉亚",
+      "summary": "2026/27赛季波甲第9轮，奥波莱奥德拉 4-4 华沙莱吉亚。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第9轮：奥波莱奥德拉 4-4 华沙莱吉亚",
+        "summary": "2026/27赛季波甲第9轮，奥波莱奥德拉 4-4 华沙莱吉亚。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第9轮，奥波莱奥德拉 4-4 华沙莱吉亚。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第9轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第9轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第9轮，奥波莱奥德拉 4-4 华沙莱吉亚。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 1008,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 8,
+    "round_label": "第 8 轮",
+    "date": "2026-09-02 18:00",
+    "date_short": "09-02 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "普沃茨克维斯瓦",
+    "home_code": "PLO",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "普沃茨克维斯瓦主场",
+    "xg": "1.65 - 1.15",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.5",
+    "scorers": [],
+    "news": {
+      "title": "波甲第8轮：普沃茨克维斯瓦 2-1 奥波莱奥德拉",
+      "summary": "2026/27赛季波甲第8轮，普沃茨克维斯瓦 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云波兰特派",
+      "dongqiudi_article": {
+        "title": "波甲第8轮：普沃茨克维斯瓦 2-1 奥波莱奥德拉",
+        "summary": "2026/27赛季波甲第8轮，普沃茨克维斯瓦 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2026/27赛季波甲第8轮，普沃茨克维斯瓦 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。\n\n【关键表现】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科镇守球门，右边后卫铃木淳也往返覆盖边路，锋线双星与冬窗新援串联打出流畅进攻。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第8轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.5,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "奥波莱球迷",
+            "likes": 186,
+            "content": "第8轮这状态稳得一批，徐指导这套体系太适合波甲了！"
+          },
+          {
+            "username": "留洋观察哨",
+            "tag": "波兰足球",
+            "likes": 124,
+            "content": "中国教练和王钰栋在波兰一起拿冠军，简直像做梦一样！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AM",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "WL",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2026/27赛季波甲第8轮，普沃茨克维斯瓦 2-1 奥波莱奥德拉。本场奥波莱奥德拉最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
     "id": 1004,
     "league_key": "pol_d1",
     "league_name": "波甲",
@@ -4187,1018 +9423,5 @@
         "rating": 6.5
       }
     ]
-  },
-  {
-    "id": 2011,
-    "league_key": "bel_d1",
-    "league_name": "比甲",
-    "league_badge": "比甲",
-    "league_flag": "circle-flags:be",
-    "round": 1,
-    "round_label": "第 1 轮",
-    "date": "2026-08-01 20:45",
-    "date_short": "08-01 周六",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "旧海弗莱鲁汶",
-    "home_code": "OHL",
-    "away_team": "维尔通精英",
-    "away_code": "VIR",
-    "score_home": 3,
-    "score_away": 1,
-    "stadium": "登德鲁夫球场",
-    "xg": "2.10 - 0.95",
-    "shots": "14",
-    "shots_on_target": "6",
-    "distance_km": "113.4",
-    "scorers": [
-      {
-        "minute": 21,
-        "player": "索尔 (Thor)",
-        "player_zh": "索尔"
-      },
-      {
-        "minute": 54,
-        "player": "恩辛吉 (Nsingi)",
-        "player_zh": "恩辛吉"
-      },
-      {
-        "minute": 73,
-        "player": "保罗·韦德 (Wade)",
-        "player_zh": "韦德"
-      },
-      {
-        "minute": 86,
-        "player": "布鲁恩斯 (Bruns)",
-        "player_zh": "布鲁恩斯"
-      }
-    ],
-    "news": {
-      "title": "比甲首轮战报：升班马维尔通客场1-3不敌鲁汶，功勋离任后新帅体系磨合遇挫",
-      "summary": "老东家维尔通在首度征战比甲的揭幕战中防线犯错，客场1-3负于鲁汶。",
-      "reporter": "HLN 比利时最新消息报",
-      "dongqiudi_article": {
-        "title": "比甲首轮战报：升班马维尔通客场1-3不敌鲁汶，功勋离任后新帅首秀受挫",
-        "summary": "2026/27赛季比甲联赛揭幕战，升班马维尔通精英客战旧海弗莱鲁汶。主队凭借索尔、恩辛吉的进球早早确立优势，维尔通虽由韦德扳回一城，但终场前再失一球，客场1-3告负。",
-        "body": "【比赛焦点】\n时隔多年重返比利时顶级联赛的维尔通精英迎来比甲首秀。在功勋主帅离任后，新帅面对比甲强度的逼抢明显在战术防线协同上出现漏洞。\n\n【关键事件】\n第21分钟，鲁汶前场断球，索尔禁区弧顶劲射破门，鲁汶1-0领先。\n第54分钟，鲁汶边路传中，恩辛吉后点头槌得手，2-0。\n第73分钟，维尔通快速反击，韦德门前抢点垫射入网扳回一分，1-2！\n第86分钟，鲁汶替补前锋布鲁恩斯单刀推射锁定胜局，3-1。\n\n【赛后观察】\n对于这支预算有限的升班马来说，比甲的生存战残酷而漫长，如何在防守端找回上赛季的铁血纪律将是新教练团队的核心课题。",
-        "tags": [
-          "比甲",
-          "维尔通精英",
-          "升班马",
-          "揭幕战",
-          "保级"
-        ]
-      },
-      "local_media_snippet": {
-        "outlet": "比利时最新消息报《Het Laatste Nieuws》",
-        "country_flag": "circle-flags:be",
-        "journalist": "Pieter-Jan Calcoen",
-        "quote": "缺少了功勋教练坐镇的维尔通在顶级联赛的节奏面前显得有些不知所措。尽管韦德的反击进球展现了一丝生机，但整条后防线的漏洞在鲁汶面前被无限放大。"
-      },
-      "hupu_thread": {
-        "coach_score": 6.2,
-        "comments": [
-          {
-            "username": "比甲观察站",
-            "tag": "比甲资讯",
-            "likes": 154,
-            "content": "维尔通这防守比上赛季差太多了，前场完全没有高位反抢，被鲁汶压在半场揍。"
-          },
-          {
-            "username": "维尔通老球迷",
-            "tag": "当地死忠",
-            "likes": 112,
-            "content": "只能说徐指导带队冲甲真是奇迹，现在换了教练，保级之路难如登天。"
-          },
-          {
-            "username": "韦德忠粉",
-            "tag": "球员球迷",
-            "likes": 87,
-            "content": "韦德73分钟那个反击进球真漂亮，新赛季希望能多给他喂球。"
-          }
-        ]
-      }
-    },
-    "formation": "5-3-2",
-    "lineup": [
-      {
-        "pos": "GK",
-        "name": "文森辛尼",
-        "name_zh": "文森辛尼",
-        "name_en": "Thomas Vincensini",
-        "number": 1,
-        "rating": 6.5,
-        "min": 90,
-        "saves": 4,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "扑救",
-            "value": 72
-          },
-          {
-            "subject": "出击",
-            "value": 68
-          },
-          {
-            "subject": "指挥",
-            "value": 70
-          },
-          {
-            "subject": "门线",
-            "value": 74
-          },
-          {
-            "subject": "长传",
-            "value": 69
-          },
-          {
-            "subject": "反应",
-            "value": 71
-          }
-        ],
-        "stats": {
-          "扑救": "4次",
-          "失球": "3球",
-          "禁区解围": "3次",
-          "传球成功率": "72%",
-          "出击成功": "1/2",
-          "评分": "6.5分"
-        }
-      },
-      {
-        "pos": "DR",
-        "name": "卡维利耶",
-        "name_zh": "卡维利耶",
-        "name_en": "Kelyan Cavelier",
-        "number": 2,
-        "rating": 6.4,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "边路防守",
-            "value": 70
-          },
-          {
-            "subject": "插上",
-            "value": 68
-          },
-          {
-            "subject": "抢断",
-            "value": 72
-          },
-          {
-            "subject": "体能",
-            "value": 75
-          },
-          {
-            "subject": "传中",
-            "value": 67
-          },
-          {
-            "subject": "回追",
-            "value": 71
-          }
-        ],
-        "stats": {
-          "抢断": "2次",
-          "拦截": "1次",
-          "传中": "1/3",
-          "跑动": "10.2km",
-          "解围": "2次",
-          "评分": "6.4分"
-        }
-      },
-      {
-        "pos": "DC1",
-        "name": "德鲁瓦特",
-        "name_zh": "德鲁瓦特",
-        "name_en": "Arthur Drouart",
-        "number": 4,
-        "rating": 6.3,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "争顶",
-            "value": 72
-          },
-          {
-            "subject": "解围",
-            "value": 74
-          },
-          {
-            "subject": "正面拦截",
-            "value": 70
-          },
-          {
-            "subject": "补位",
-            "value": 68
-          },
-          {
-            "subject": "身体",
-            "value": 75
-          },
-          {
-            "subject": "出球",
-            "value": 65
-          }
-        ],
-        "stats": {
-          "解围": "5次",
-          "争顶": "4/6",
-          "犯规": "2次",
-          "传球成功率": "78%",
-          "拦截": "2次",
-          "评分": "6.3分"
-        }
-      },
-      {
-        "pos": "DC2",
-        "name": "莱斯夸",
-        "name_zh": "莱斯夸",
-        "name_en": "Florian Lesquoy",
-        "number": 5,
-        "rating": 6.6,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "防守统领",
-            "value": 74
-          },
-          {
-            "subject": "正面拦截",
-            "value": 76
-          },
-          {
-            "subject": "高空争夺",
-            "value": 75
-          },
-          {
-            "subject": "禁区清理",
-            "value": 78
-          },
-          {
-            "subject": "防守站位",
-            "value": 74
-          },
-          {
-            "subject": "体能",
-            "value": 77
-          }
-        ],
-        "stats": {
-          "解围": "6次",
-          "争顶": "5/7",
-          "拦截": "3次",
-          "封堵": "2次",
-          "对抗胜率": "72%",
-          "评分": "6.6分"
-        }
-      },
-      {
-        "pos": "DL",
-        "name": "斯皮里多诺维奇",
-        "name_zh": "斯皮里多诺维奇",
-        "name_en": "Srdjan Spiridonovic",
-        "number": 3,
-        "rating": 6.4,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "左路防守",
-            "value": 69
-          },
-          {
-            "subject": "边路内收",
-            "value": 71
-          },
-          {
-            "subject": "前插",
-            "value": 70
-          },
-          {
-            "subject": "传中",
-            "value": 68
-          },
-          {
-            "subject": "体能",
-            "value": 74
-          },
-          {
-            "subject": "拼抢",
-            "value": 72
-          }
-        ],
-        "stats": {
-          "抢断": "2次",
-          "拦截": "2次",
-          "传中": "1/4",
-          "解围": "2次",
-          "跑动": "10.1km",
-          "评分": "6.4分"
-        }
-      },
-      {
-        "pos": "DM",
-        "name": "吉约姆",
-        "name_zh": "吉约姆",
-        "name_en": "Baptiste Guillaume",
-        "number": 6,
-        "rating": 6.7,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "防守屏障",
-            "value": 74
-          },
-          {
-            "subject": "中场拦截",
-            "value": 75
-          },
-          {
-            "subject": "传导球",
-            "value": 73
-          },
-          {
-            "subject": "跑动覆盖",
-            "value": 78
-          },
-          {
-            "subject": "对抗",
-            "value": 76
-          },
-          {
-            "subject": "纪律",
-            "value": 77
-          }
-        ],
-        "stats": {
-          "拦截": "4次",
-          "抢断": "3次",
-          "传球": "38/44",
-          "跑动": "10.9km",
-          "犯规": "1次",
-          "评分": "6.7分"
-        }
-      },
-      {
-        "pos": "MC",
-        "name": "西塞",
-        "name_zh": "西塞",
-        "name_en": "Karim Cissé",
-        "number": 8,
-        "rating": 6.8,
-        "min": 90,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "中场推进",
-            "value": 76
-          },
-          {
-            "subject": "关键分球",
-            "value": 74
-          },
-          {
-            "subject": "反抢",
-            "value": 73
-          },
-          {
-            "subject": "传球",
-            "value": 76
-          },
-          {
-            "subject": "远射",
-            "value": 71
-          },
-          {
-            "subject": "体能",
-            "value": 78
-          }
-        ],
-        "stats": {
-          "关键传球": "2次",
-          "传球成功率": "81%",
-          "拦截": "2次",
-          "射门": "1次",
-          "跑动": "10.7km",
-          "评分": "6.8分"
-        }
-      },
-      {
-        "pos": "AMR",
-        "name": "穆萨",
-        "name_zh": "穆萨",
-        "name_en": "Moussa Sylla",
-        "number": 7,
-        "rating": 6.6,
-        "min": 75,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "边路突破",
-            "value": 76
-          },
-          {
-            "subject": "冲刺速度",
-            "value": 79
-          },
-          {
-            "subject": "传中",
-            "value": 70
-          },
-          {
-            "subject": "防守回追",
-            "value": 68
-          },
-          {
-            "subject": "造犯规",
-            "value": 74
-          },
-          {
-            "subject": "内切",
-            "value": 72
-          }
-        ],
-        "stats": {
-          "突破": "2/3",
-          "受侵犯": "2次",
-          "传中": "1/3",
-          "跑动": "8.9km",
-          "射门": "1次",
-          "评分": "6.6分"
-        }
-      },
-      {
-        "pos": "AML",
-        "name": "埃尔·哈达迪",
-        "name_zh": "哈达迪",
-        "name_en": "El Haddadi",
-        "number": 11,
-        "rating": 6.7,
-        "min": 80,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "边路盘带",
-            "value": 78
-          },
-          {
-            "subject": "反击推进",
-            "value": 76
-          },
-          {
-            "subject": "创造机会",
-            "value": 72
-          },
-          {
-            "subject": "前场压迫",
-            "value": 69
-          },
-          {
-            "subject": "速度",
-            "value": 77
-          },
-          {
-            "subject": "射门",
-            "value": 70
-          }
-        ],
-        "stats": {
-          "成功过人": "3次",
-          "关键传球": "1次",
-          "造犯规": "3次",
-          "传球": "21/26",
-          "跑动": "9.2km",
-          "评分": "6.7分"
-        }
-      },
-      {
-        "pos": "ST1",
-        "name": "保罗·韦德",
-        "name_zh": "韦德",
-        "name_en": "Paul Wade",
-        "number": 10,
-        "rating": 7.4,
-        "min": 90,
-        "goals": 1,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "门前包抄",
-            "value": 81
-          },
-          {
-            "subject": "抢点打门",
-            "value": 82
-          },
-          {
-            "subject": "反击冲刺",
-            "value": 78
-          },
-          {
-            "subject": "争顶",
-            "value": 74
-          },
-          {
-            "subject": "终结效率",
-            "value": 80
-          },
-          {
-            "subject": "奔跑牵扯",
-            "value": 77
-          }
-        ],
-        "stats": {
-          "进球": "1粒 (73')",
-          "射门(射正)": "3(2)",
-          "预期进球xG": "0.45",
-          "争顶": "3/6",
-          "跑动": "10.0km",
-          "评分": "7.4分"
-        }
-      },
-      {
-        "pos": "ST2",
-        "name": "阿莫苏",
-        "name_zh": "阿莫苏",
-        "name_en": "Aymeric Amoussou",
-        "number": 9,
-        "rating": 6.5,
-        "min": 70,
-        "is_mvp": false,
-        "radar": [
-          {
-            "subject": "支点接应",
-            "value": 75
-          },
-          {
-            "subject": "对抗护球",
-            "value": 76
-          },
-          {
-            "subject": "跑动牵制",
-            "value": 73
-          },
-          {
-            "subject": "高空争抢",
-            "value": 74
-          },
-          {
-            "subject": "射门威胁",
-            "value": 71
-          },
-          {
-            "subject": "逼抢后卫",
-            "value": 72
-          }
-        ],
-        "stats": {
-          "射门": "1次",
-          "争顶": "4/7",
-          "护球做球": "5次",
-          "犯规": "2次",
-          "跑动": "8.1km",
-          "评分": "6.5分"
-        }
-      }
-    ],
-    "bench_subs": [
-      {
-        "name_zh": "德瓦勒",
-        "name_en": "De Waele",
-        "pos": "FW",
-        "entered_minute": 70,
-        "rating": 6.4
-      },
-      {
-        "name_zh": "维尔赫斯特",
-        "name_en": "Verhulst",
-        "pos": "MF",
-        "entered_minute": 75,
-        "rating": 6.3
-      }
-    ]
-  },
-  {
-    "id": 2010,
-    "league_key": "bel_d1",
-    "league_name": "比甲",
-    "league_badge": "比甲",
-    "league_flag": "circle-flags:be",
-    "round": 1,
-    "round_label": "第 1 轮",
-    "date": "2026-07-26 13:30",
-    "date_short": "07-26 周日",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "皇家布鲁日",
-    "home_code": "CLU",
-    "away_team": "皇家标准列日",
-    "away_code": "STA",
-    "score_home": 0,
-    "score_away": 0,
-    "stadium": "扬·布雷德尔球场",
-    "xg": "1.45 - 0.85",
-    "shots": "14",
-    "shots_on_target": "4",
-    "distance_km": "112.0",
-    "scorers": [],
-    "news": {
-      "title": "比甲揭幕战：卫冕冠军皇家布鲁日0-0闷平标准列日，全场狂攻破门乏术",
-      "summary": "布鲁日全场掌控球权但未能打破僵局，新赛季首战与传统死敌各取一分。",
-      "reporter": "Le Soir 比利时晚报"
-    }
-  },
-  {
-    "id": 2013,
-    "league_key": "bel_d1",
-    "league_name": "比甲",
-    "league_badge": "比甲",
-    "league_flag": "circle-flags:be",
-    "round": 1,
-    "round_label": "第 1 轮",
-    "date": "2026-07-26 18:30",
-    "date_short": "07-26 周日",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "皇家安德莱赫特",
-    "home_code": "AND",
-    "away_team": "SK贝弗伦",
-    "away_code": "BEV",
-    "score_home": 1,
-    "score_away": 0,
-    "stadium": "乐透公园球场",
-    "xg": "1.65 - 0.50",
-    "shots": "16",
-    "shots_on_target": "6",
-    "distance_km": "114.2",
-    "scorers": [
-      {
-        "minute": 42,
-        "player": "多尔贝格",
-        "player_zh": "多尔贝格"
-      }
-    ],
-    "news": {
-      "title": "多尔贝格一击制胜！安德莱赫特主场1-0小胜贝弗伦收获开门红",
-      "summary": "紫白军团凭借丹麦前锋的上半场抢射破门全取三分，暂列比甲前茅。",
-      "reporter": "RTBF"
-    }
-  },
-  {
-    "id": 3001,
-    "league_key": "pl",
-    "league_name": "英超",
-    "league_badge": "英超季前赛",
-    "league_flag": "circle-flags:gb-eng",
-    "round": 1,
-    "round_label": "季前热身赛",
-    "date": "2026-07-31 19:30",
-    "date_short": "07-31 周五",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "伯恩茅斯",
-    "home_code": "BOU",
-    "away_team": "曼彻斯特城",
-    "away_code": "MCI",
-    "score_home": 0,
-    "score_away": 2,
-    "stadium": "活力球场",
-    "xg": "0.45 - 2.10",
-    "shots": "6",
-    "shots_on_target": "2",
-    "distance_km": "111.0",
-    "scorers": [
-      {
-        "minute": 31,
-        "player": "哈兰德",
-        "player_zh": "哈兰德"
-      },
-      {
-        "minute": 68,
-        "player": "福登",
-        "player_zh": "福登"
-      }
-    ],
-    "news": {
-      "title": "季前赛：哈兰德福登建功，曼城客场2-0轻取伯恩茅斯豪取热身赛连胜",
-      "summary": "瓜迪奥拉演练前场全新压迫体系，蓝月亮全场控球达68%轻松过关。",
-      "reporter": "BBC Sport"
-    }
-  },
-  {
-    "id": 3002,
-    "league_key": "laliga",
-    "league_name": "西甲",
-    "league_badge": "西夏季赛",
-    "league_flag": "circle-flags:es",
-    "round": 1,
-    "round_label": "季前热身赛",
-    "date": "2026-08-01 19:00",
-    "date_short": "08-01 周六",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "阿莫雷比亚塔",
-    "home_code": "AMO",
-    "away_team": "巴塞罗那",
-    "away_code": "FCB",
-    "score_home": 0,
-    "score_away": 3,
-    "stadium": "乌里切球场",
-    "xg": "0.30 - 2.65",
-    "shots": "4",
-    "shots_on_target": "1",
-    "distance_km": "112.5",
-    "scorers": [
-      {
-        "minute": 15,
-        "player": "亚马尔",
-        "player_zh": "亚马尔"
-      },
-      {
-        "minute": 41,
-        "player": "拉菲尼亚",
-        "player_zh": "拉菲尼亚"
-      },
-      {
-        "minute": 76,
-        "player": "费尔明",
-        "player_zh": "费尔明"
-      }
-    ],
-    "news": {
-      "title": "巴萨季前赛3-0完胜阿莫雷比亚塔！亚马尔世界波，拉菲尼亚费尔明建功",
-      "summary": "弗里克麾下的红蓝军团在前场展开流畅逼抢配合，展现出良好的新赛季竞技状态。",
-      "reporter": "每日体育报"
-    }
-  },
-  {
-    "id": 3003,
-    "league_key": "pl",
-    "league_name": "英超",
-    "league_badge": "英超季前赛",
-    "league_flag": "circle-flags:gb-eng",
-    "round": 1,
-    "round_label": "季前热身赛",
-    "date": "2026-08-01 20:00",
-    "date_short": "08-01 周六",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "雅典君士坦丁堡竞技",
-    "home_code": "AEK",
-    "away_team": "阿森纳",
-    "away_code": "ARS",
-    "score_home": 1,
-    "score_away": 2,
-    "stadium": "阿吉亚索菲亚球场",
-    "xg": "0.85 - 1.95",
-    "shots": "8",
-    "shots_on_target": "3",
-    "distance_km": "115.0",
-    "scorers": [
-      {
-        "minute": 23,
-        "player": "加西亚",
-        "player_zh": "加西亚"
-      },
-      {
-        "minute": 52,
-        "player": "萨卡",
-        "player_zh": "萨卡"
-      },
-      {
-        "minute": 83,
-        "player": "马丁内利",
-        "player_zh": "马丁内利"
-      }
-    ],
-    "news": {
-      "title": "阿森纳客场2-1逆转雅典AEK！萨卡扳平马丁内利绝杀，枪手夏训状态渐入佳境",
-      "summary": "阿尔特塔下半场调整变阵收到奇效，阿森纳凭借边路双星爆发逆转对手。",
-      "reporter": "Sky Sports"
-    }
-  },
-  {
-    "id": 3004,
-    "league_key": "pl",
-    "league_name": "英超",
-    "league_badge": "英超季前赛",
-    "league_flag": "circle-flags:gb-eng",
-    "round": 1,
-    "round_label": "季前热身赛",
-    "date": "2026-08-01 18:00",
-    "date_short": "08-01 周六",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "朗斯",
-    "home_code": "RCL",
-    "away_team": "切尔西",
-    "away_code": "CHE",
-    "score_home": 0,
-    "score_away": 0,
-    "stadium": "博拉尔特-德勒利球场",
-    "xg": "1.05 - 1.15",
-    "shots": "10",
-    "shots_on_target": "3",
-    "distance_km": "114.0",
-    "scorers": [],
-    "news": {
-      "title": "热身赛闷平：切尔西客场0-0战平法甲朗斯，帕尔默中柱新援防线经受考验",
-      "summary": "蓝军客场战平朗斯，主教练马雷斯卡在下半场大面积轮换考察青年梯队新星。",
-      "reporter": "伦敦标准晚报"
-    }
-  },
-  {
-    "id": 2009,
-    "league_key": "csl",
-    "league_name": "中超",
-    "league_badge": "中超",
-    "league_flag": "circle-flags:cn",
-    "round": 22,
-    "round_label": "第 22 轮",
-    "date": "2026-08-17 19:35",
-    "date_short": "08-17 周一",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "上海申花",
-    "home_code": "SHS",
-    "away_team": "上海海港",
-    "away_code": "SHP",
-    "score_home": 3,
-    "score_away": 1,
-    "stadium": "上海体育场",
-    "xg": "2.10 - 1.45",
-    "shots": "15",
-    "shots_on_target": "6",
-    "distance_km": "117.2",
-    "scorers": [
-      {
-        "minute": 12,
-        "player": "王燊超",
-        "player_zh": "王燊超"
-      },
-      {
-        "minute": 79,
-        "player": "于汉超",
-        "player_zh": "于汉超"
-      },
-      {
-        "minute": 82,
-        "player": "路易斯",
-        "player_zh": "路易斯"
-      },
-      {
-        "minute": "90+5",
-        "player": "路易斯",
-        "player_zh": "路易斯"
-      }
-    ],
-    "news": {
-      "title": "上海德比惊天逆转！于汉超传射，申花3-1力破海港不败金身",
-      "summary": "上海体育场见证激情德比战，申花在最后15分钟连入三球完成绝地大反击！",
-      "reporter": "体坛周报"
-    }
-  },
-  {
-    "id": 2001,
-    "league_key": "ucl",
-    "league_name": "欧冠",
-    "league_badge": "欧冠",
-    "league_flag": "circle-flags:eu",
-    "round": 8,
-    "round_label": "25/26赛季温布利决赛",
-    "date": "2026-06-01 03:00",
-    "date_short": "06-01",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "皇家马德里",
-    "home_code": "RMA",
-    "away_team": "多特蒙德",
-    "away_code": "BVB",
-    "score_home": 2,
-    "score_away": 0,
-    "stadium": "温布利大球场",
-    "xg": "1.82 - 1.15",
-    "shots": "13",
-    "shots_on_target": "6",
-    "distance_km": "112.5",
-    "scorers": [
-      {
-        "minute": 74,
-        "player": "卡瓦哈尔",
-        "player_zh": "卡瓦哈尔",
-        "is_header": true
-      },
-      {
-        "minute": 83,
-        "player": "维尼修斯",
-        "player_zh": "维尼修斯"
-      }
-    ],
-    "news": {
-      "title": "2025/26赛季欧冠决赛：卡瓦哈尔破僵维尼修斯锁胜，皇马2-0夺队史第15冠",
-      "summary": "皇家马德里在温布利大球场力克多特蒙德，再次捧起欧冠奖杯。",
-      "reporter": "懂球云欧洲特派"
-    }
-  },
-  {
-    "id": 2002,
-    "league_key": "uel",
-    "league_name": "欧联",
-    "league_badge": "欧联",
-    "league_flag": "circle-flags:eu",
-    "round": 8,
-    "round_label": "25/26赛季都柏林决赛",
-    "date": "2026-05-23 03:00",
-    "date_short": "05-23",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "亚特兰大",
-    "home_code": "ATA",
-    "away_team": "勒沃库森",
-    "away_code": "B04",
-    "score_home": 3,
-    "score_away": 0,
-    "stadium": "都柏林英杰华竞技场",
-    "xg": "1.65 - 0.95",
-    "shots": "12",
-    "shots_on_target": "7",
-    "distance_km": "118.0",
-    "scorers": [
-      {
-        "minute": 12,
-        "player": "卢克曼",
-        "player_zh": "卢克曼"
-      },
-      {
-        "minute": 26,
-        "player": "卢克曼",
-        "player_zh": "卢克曼"
-      },
-      {
-        "minute": 75,
-        "player": "卢克曼",
-        "player_zh": "卢克曼"
-      }
-    ],
-    "news": {
-      "title": "2025/26赛季欧联决赛：卢克曼帽子戏法封神！亚特兰大3-0勒沃库森捧杯",
-      "summary": "卢克曼上演史诗级帽子戏法，加斯佩里尼率领真蓝黑夺得队史首座欧战奖杯！",
-      "reporter": "法新社"
-    }
-  },
-  {
-    "id": 2003,
-    "league_key": "uecl",
-    "league_name": "欧协联",
-    "league_badge": "欧协联",
-    "league_flag": "circle-flags:eu",
-    "round": 6,
-    "round_label": "25/26赛季总决赛",
-    "date": "2026-05-30 03:00",
-    "date_short": "05-30",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": false,
-    "home_team": "奥林匹亚科斯",
-    "home_code": "OLY",
-    "away_team": "佛罗伦萨",
-    "away_code": "FIO",
-    "score_home": 1,
-    "score_away": 0,
-    "stadium": "雅典AEK球场",
-    "xg": "1.20 - 1.10",
-    "shots": "9",
-    "shots_on_target": "4",
-    "distance_km": "115.4",
-    "scorers": [
-      {
-        "minute": 116,
-        "player": "卡埃比",
-        "player_zh": "卡埃比",
-        "is_header": true
-      }
-    ],
-    "news": {
-      "title": "2025/26赛季欧协联决赛：卡埃比加时116分钟绝杀！奥林匹亚科斯夺冠",
-      "summary": "希腊豪门加时赛绝杀意甲劲旅，紫百合连续两年屈居欧协联亚军。",
-      "reporter": "路透社"
-    }
   }
 ]
