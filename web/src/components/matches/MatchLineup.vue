@@ -281,6 +281,10 @@ const formationPlayers = computed(() => {
 
   return lineup.map((p) => {
     let posKey = p.pos || 'MC'
+    if (posKey === 'WR') posKey = 'AMR'
+    else if (posKey === 'WL') posKey = 'AML'
+    else if (posKey === 'AM') posKey = 'MC'
+
     if (posKey.includes('DC')) {
       dcCount++
       posKey = dcCount === 1 ? 'DC1' : 'DC2'
