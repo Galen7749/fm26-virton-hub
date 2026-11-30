@@ -235,12 +235,12 @@
                 </span>
               </div>
               <p class="text-[11px] text-slate-300 leading-relaxed">
-                2026年7月出任主帅。首轮2-1绝杀开门红，俱乐部全额资助攻读欧足联A/Pro执照。
+                {{ phoneData.career_odra?.summary || '2026年7月出任主帅。俱乐部全额资助攻读欧足联A/Pro执照，率队征战波兰甲级联赛。' }}
               </p>
               <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-red-900/30">
-                <span>战绩：1战1胜0负</span>
-                <span>进失球：2-1</span>
-                <span>胜率：100%</span>
+                <span>战绩：{{ phoneData.career_odra?.record_text || '1战1胜0负' }}</span>
+                <span>进失球：{{ phoneData.career_odra?.goals_text || '2-1' }}</span>
+                <span>胜率：{{ phoneData.career_odra?.win_rate || '100%' }}</span>
               </div>
             </div>
 

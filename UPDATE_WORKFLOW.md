@@ -113,37 +113,26 @@ CURRENCY_MULTIPLIER = 1.0  # 预留换算系数：将 fmsave 底层原始货币�
 
 ---
 
-## 5. 标准更新执行步骤
+## 5. 标准更新执行步骤（零 AI 介入一键同步）
 
-当用户要求更新数据时，按以下次序逐步执行：
+本仓库已将全部数据提取、Sanity Check 校验、战报/评论程序化拼接、主帅终端同步、前端编译与 Git 提交沉淀为确定性脚本，**日常更新无需 AI 人工介入**。
 
-```mermaid
-flowchart TD
-    A["1. 扫描最新 .fm 存档"] --> B["2. 提取最新日期与完赛轮次"]
-    B --> C["3. 运行 build_rich_squad.py 刷新阵容与身价"]
-    C --> D["4. 运行 sync_real_transfers.py 同步转会 (遵循三项铁律)"]
-    D --> E["5. 更新 all_matches.json (阵型、首发、姆莱奇科GK、战报)"]
-    E --> F["6. 更新 standings_multi.json (波甲/比甲积分榜、射手榜)"]
-    F --> G["7. 更新 news.json & community.json (时间线锚定新闻与讨论)"]
-    G --> H["8. npm run build & 自动化真机验证"]
-    H --> I["9. Git 提交并推送至 origin main"]
+### 一键同步与发布
+直接在仓库根目录双击运行或命令行执行：
+```bat
+sync_and_push.bat
 ```
 
-### 具体命令集：
-```powershell
-# 1. 确保在项目根目录
-cd "I:\fm26-virton-hub"
-
-# 2. 运行阵容与属性同步脚本
-.\venv\Scripts\python.exe scripts/build_rich_squad.py
-
-# 3. 运行转会与估值同步脚本
-.\venv\Scripts\python.exe scripts/sync_real_transfers.py
-
-# 4. 编译前端确保无语法与模板报错
-cd "I:\fm26-virton-hub\web"
-npm run build
-```
+该脚本会自动依次执行以下 3 个步骤（任何一步失败均会立即中止，绝不写入错误数据）：
+1. **全自动存档同步（`.\venv\Scripts\python.exe scripts/sync_all.py`）**：
+   - 自动按 `mtime` 选取最新 `.fm` 存档；
+   - 整合调用 `build_rich_squad.py` 与 `sync_real_transfers.py`（严格遵循 `CURRENCY_MULTIPLIER` 与 `manual_overrides`）；
+   - 自动提取波甲（`pol_d1`）、比甲（`bel_d1`）及已加载主流联赛积分榜与真实射手/助攻榜，强制校验 `sum(wins) == sum(losses)` 且 `sum(gd) == 0`；
+   - 按 `match_id` 增量 Upsert `all_matches.json`（保留已有精修战报，补全全部缺失新场次，严格校验 GK/DR 位置）；
+   - 自动同步 `followed_clubs.json`、`manager_phone.json`（Manager OS 执教场次/胜平负/胜率）及主帅名称 `徐烨苏 (Yesu Xu)`；
+   - 按 `id` 只增不删，程序化增量生成 `news_articles.json`、`community_posts.json` 与 `ticker_matches.json`。
+2. **前端编译校验（`cd web && npm run build`）**：校验 0 报错。
+3. **自动提交推送（`git add . && git commit -m "chore: auto sync FM save" && git push origin main`）**。
 
 ---
 
