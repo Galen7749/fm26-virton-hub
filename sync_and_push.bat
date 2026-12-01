@@ -34,11 +34,18 @@ echo.
 echo [3/4] Committing and pushing to origin main ...
 cd /d "%~dp0"
 git add .
+git reset -- .git_commit_msg.tmp >nul 2>&1
 git diff --cached --quiet
 if %errorlevel% equ 0 (
     echo [INFO] No changes to commit on main.
+    if exist ".git_commit_msg.tmp" del /q ".git_commit_msg.tmp"
 ) else (
-    git commit -m "chore: auto sync FM save"
+    if exist ".git_commit_msg.tmp" (
+        git commit -F ".git_commit_msg.tmp"
+        del /q ".git_commit_msg.tmp"
+    ) else (
+        powershell -NoProfile -Command "git commit -m '🔧 chore: 自动同步 FM 存档数据'"
+    )
     if %errorlevel% neq 0 (
         echo [ERROR] git commit failed!
         pause
@@ -67,7 +74,7 @@ git diff --cached --quiet
 if %errorlevel% equ 0 (
     echo [INFO] No changes on gh-pages.
 ) else (
-    git commit -m "deploy: auto sync FM save"
+    powershell -NoProfile -Command "git commit -m '🔧 chore: 自动发布最新构建产物至 GitHub Pages'"
     git push origin gh-pages
 )
 cd /d "%~dp0"

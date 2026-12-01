@@ -995,6 +995,11 @@ def main():
         print("\n[5/5] 增量生成资讯与社区数据...")
         sync_news_and_community(save, team_to_club, pol_matches, newly_added)
 
+        # 生成标准中文 + Emoji 提交信息供 sync_and_push.bat 使用
+        gd_str = str(getattr(save.info, "game_date", ""))
+        commit_msg = f"✨ feat: 自动同步 FM 存档最新数据 ({gd_str})" if newly_added else f"🔧 chore: 自动同步 FM 存档数据 ({gd_str})"
+        (ROOT_DIR / ".git_commit_msg.tmp").write_text(commit_msg, encoding="utf-8")
+
     print("\n🎉 全流程零 AI 一键同步全部完成！")
 
 

@@ -132,7 +132,14 @@ sync_and_push.bat
    - 自动同步 `followed_clubs.json`、`manager_phone.json`（Manager OS 执教场次/胜平负/胜率）及主帅名称 `徐烨苏 (Yesu Xu)`；
    - 按 `id` 只增不删，程序化增量生成 `news_articles.json`、`community_posts.json` 与 `ticker_matches.json`。
 2. **前端编译校验（`cd web && npm run build`）**：校验 0 报错。
-3. **自动提交推送（`git add . && git commit -m "chore: auto sync FM save" && git push origin main`）**。
+3. **自动提交推送（`git add . && git commit && git push origin main`）**。
+   - **提交规范（中文 + Emoji）**：
+     - `✨ feat: ...`（新功能/新轮次数据）
+     - `🐛 fix: ...`（修复问题）
+     - `🔧 chore: ...`（日常同步/构建杂项）
+     - `🌐 i18n: ...`（译名/本地化）
+     - `♻ refactor: ...`（重构）
+     - `💄 style: ...`（样式调整）
 
 ---
 
@@ -148,7 +155,7 @@ sync_and_push.bat
    ```powershell
    cd "I:\fm26-virton-hub"
    git add .
-   git commit -m "feat/fix: update FM season data to round X (YYYY-MM-DD)"
+   git commit -m "✨ feat: 同步 FM 存档至第 X 轮 (YYYY-MM-DD)"
    git push origin main
    ```
 4. **向用户汇报**：
