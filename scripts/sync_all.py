@@ -750,58 +750,123 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     followed_path = DATA_DIR / "followed_clubs.json"
     clubs = json.loads(followed_path.read_text(encoding="utf-8"))
 
-    # 计算奥德拉最新表单与赛程
-    odra_completed = []
-    odra_w = odra_d = odra_l = odra_gf = odra_ga = 0
-    for f in odra_played:
-        h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
-        a_uid, a_raw = team_to_club.get(f.away_team_id, (None, "?"))
-        is_home = (h_uid == 129566)
-        opp_uid, opp_raw = (a_uid, a_raw) if is_home else (h_uid, h_raw)
-        opp_zh, _ = clean_club_name(opp_uid, opp_raw)
-        sh, sa = int(f.home_goals), int(f.away_goals)
-        gf, ga = (sh, sa) if is_home else (sa, sh)
-        odra_gf += gf
-        odra_ga += ga
-        if gf > ga:
-            res = "W"; odra_w += 1
-        elif gf == ga:
-            res = "D"; odra_d += 1
-        else:
-            res = "L"; odra_l += 1
-        odra_completed.append({"date": str(f.date), "opponent": opp_zh, "home": is_home, "score": f"{sh}-{sa}", "result": res})
+    # 按赛季分组统计奥德拉全部比赛 (2026/27 及 2027/28+)
+    def summarize_season_matches(fixtures_list, sy):
+        comp_cards = []
+        w = d = l = gf = ga = 0
+        recent = []
+        for idx, fx in enumerate(fixtures_list, 1):
+            mid_val = (1000 + idx) if sy == 2026 else (sy * 100 + idx)
+            h_uid, h_raw = team_to_club.get(fx.home_team_id, (None, "?"))
+            a_uid, a_raw = team_to_club.get(fx.away_team_id, (None, "?"))
+            h_zh, _ = clean_club_name(h_uid, h_raw)
+            a_zh, _ = clean_club_name(a_uid, a_raw)
+            sh, sa = int(fx.home_goals), int(fx.away_goals)
+            is_home = (h_uid == 129566)
+            mgf, mga = (sh, sa) if is_home else (sa, sh)
+            gf += mgf; ga += mga
+            if mgf > mga:
+                res = "W"; w += 1
+            elif mgf == mga:
+                res = "D"; d += 1
+            else:
+                res = "L"; l += 1
+            recent.append(res)
+            m_obj = existing_by_id.get(mid_val, {})
+            sc_list = m_obj.get("scorers", [])
+            sc_str = " · ".join(f"{s.get('minute', '')}' {s.get('player_zh', s.get('player', ''))}" for s in sc_list) if sc_list else ""
+            comp_cards.append({
+                "id": mid_val,
+                "round_label": f"第 {idx} 轮",
+                "date": str(fx.date),
+                "home_team": h_zh,
+                "away_team": a_zh,
+                "score_home": sh,
+                "score_away": sa,
+                "scorers": sc_str,
+            })
+        pts = w * 3 + d
+        return {
+            "completed": list(reversed(comp_cards)),
+            "stats": {"played": len(fixtures_list), "won": w, "drawn": d, "lost": l, "gf": gf, "ga": ga, "points": pts},
+            "recent_form": recent[-5:],
+        }
 
+    # 未来赛程 (严格匹配 FollowedClubs.vue 字段: id, round_label, date, home_team, away_team, stadium, note)
     odra_upcoming_list = []
-    for f in odra_upcoming[:3]:
+    next_round_base = len(odra_played) + 1
+    for idx, f in enumerate(odra_upcoming[:3]):
         h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
         a_uid, a_raw = team_to_club.get(f.away_team_id, (None, "?"))
+        h_zh, _ = clean_club_name(h_uid, h_raw)
+        a_zh, _ = clean_club_name(a_uid, a_raw)
         is_home = (h_uid == 129566)
-        opp_uid, opp_raw = (a_uid, a_raw) if is_home else (h_uid, h_raw)
-        opp_zh, _ = clean_club_name(opp_uid, opp_raw)
-        odra_upcoming_list.append({"date": str(f.date), "opponent": opp_zh, "home": is_home})
+        odra_upcoming_list.append({
+            "id": 9000 + next_round_base + idx,
+            "round_label": f"第 {next_round_base + idx} 轮",
+            "date": str(f.date),
+            "home_team": h_zh,
+            "away_team": a_zh,
+            "stadium": "奥波莱市政球场" if is_home else f"{h_zh}主场",
+            "note": "主场比赛" if is_home else "客场出征",
+        })
+
+    # 构造多赛季数据 (当前赛季 + 历史 2026/27 赛季)
+    seasons_map = {}
+    for fx in odra_career_played:
+        sy = fx.date.year if fx.date.month >= 7 else (fx.date.year - 1)
+        seasons_map.setdefault(sy, []).append(fx)
 
     pol_table = standings_summary.get("pol_d1", [])
     odra_table_row = next((r for r in pol_table if r["team_name"] == "奥波莱奥德拉"), None)
     bel_table = standings_summary.get("bel_d1", [])
     vir_table_row = next((r for r in bel_table if r["team_name"] == "维尔通精英"), None)
 
+    odra_seasons = []
+    for sy in sorted(seasons_map.keys(), reverse=True):
+        s_label = f"{sy}/{str(sy + 1)[-2:]}"
+        sum_data = summarize_season_matches(sorted(seasons_map[sy], key=lambda x: x.date), sy)
+        st = sum_data["stats"]
+        if sy == cur_season_year:
+            if odra_table_row:
+                r_desc = f"第 {odra_table_row['position']} 名 ({'2026/27 赛季冠军 🏆' if odra_table_row['played'] >= 34 and odra_table_row['position'] == 1 else f'{s_label} 进行中'})"
+            else:
+                r_desc = f"{s_label} 新赛季第 {st['played']} 轮战罢 (进行中)"
+            up_list = odra_upcoming_list
+        else:
+            r_desc = f"第 1 名 ({s_label} 赛季冠军 🏆)" if (sy == 2026 and st["played"] >= 34) else f"{s_label} 已完结"
+            up_list = []
+
+        odra_seasons.append({
+            "key": s_label,
+            "label": f"{s_label} 🏆" if (sy == 2026 and st["played"] >= 34) else f"{s_label} 当前",
+            "rank_desc": r_desc,
+            "stats": st,
+            "recent_form": sum_data["recent_form"],
+            "matches": {"completed": sum_data["completed"], "upcoming": up_list},
+        })
+
     for c in clubs:
         if c.get("id") == "odra":
             c["manager"] = COACH_DISPLAY_SHORT
-            if odra_table_row:
-                c["rank"] = odra_table_row["position"]
-                c["rank_desc"] = f"第 {odra_table_row['position']} 名 ({'2026/27 赛季冠军 🏆' if odra_table_row['played'] >= 34 and odra_table_row['position'] == 1 else '直接升级区'})"
+            c["seasons"] = odra_seasons
+            if odra_seasons:
+                cur_s = odra_seasons[0]
+                c["rank"] = odra_table_row["position"] if odra_table_row else 1
+                c["rank_desc"] = cur_s["rank_desc"]
+                st = cur_s["stats"]
                 c["standing_summary"] = (
-                    f"{odra_table_row['won']}胜 {odra_table_row['drawn']}平 {odra_table_row['lost']}负 · "
-                    f"积{odra_table_row['points']}分 · 进{odra_table_row['gf']}球失{odra_table_row['ga']}球 · 净胜{odra_table_row['gd']:+d}"
+                    f"{st['won']}胜 {st['drawn']}平 {st['lost']}负 · "
+                    f"积{st['points']}分 · 进{st['gf']}球失{st['ga']}球 · 净胜{st['gf'] - st['ga']:+d}"
                 )
-                c["stats"] = {
-                    "played": odra_table_row["played"], "won": odra_table_row["won"],
-                    "drawn": odra_table_row["drawn"], "lost": odra_table_row["lost"],
-                    "gf": odra_table_row["gf"], "ga": odra_table_row["ga"], "points": odra_table_row["points"],
-                }
-            c["form"] = [m["result"] for m in odra_completed[-5:]]
-            c["matches"] = {"completed": list(reversed(odra_completed)), "upcoming": odra_upcoming_list}
+                c["stats"] = st
+                c["recent_form"] = cur_s["recent_form"]
+                c["form"] = cur_s["recent_form"]
+                c["matches"] = cur_s["matches"]
+            # 同步清理 dynamics 时间字段为 time (兼容 FollowedClubs.vue 第190行)
+            for d_item in c.get("dynamics", []):
+                if not d_item.get("time") and d_item.get("date"):
+                    d_item["time"] = d_item["date"]
         elif c.get("id") == "virton" and vir_table_row:
             c["rank"] = vir_table_row["position"]
             c["rank_desc"] = f"第 {vir_table_row['position']} 名 ({'降级' if vir_table_row['position'] >= 17 else '保级区'})"

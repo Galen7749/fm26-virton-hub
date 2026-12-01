@@ -82,15 +82,32 @@
             <div class="text-[11px] text-emerald-400 font-bold mt-0.5 inline-flex items-center gap-1">
               <span>{{ activeClub.league_name }}</span>
               <span class="text-slate-500">·</span>
-              <span>{{ activeClub.rank_desc }}</span>
+              <span>{{ displayRankDesc }}</span>
             </div>
           </div>
         </div>
 
-        <!-- 关注状态胶囊 -->
-        <div class="inline-flex items-center gap-1 bg-amber-950/60 border border-amber-800/60 text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">
-          <Icon icon="lucide:star" class="w-3 h-3 fill-amber-400 text-amber-400" />
-          <span>已关注</span>
+        <!-- 右侧：赛季切换器 + 关注状态胶囊 -->
+        <div class="flex flex-col items-end gap-1.5">
+          <div class="inline-flex items-center gap-1 bg-amber-950/60 border border-amber-800/60 text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">
+            <Icon icon="lucide:star" class="w-3 h-3 fill-amber-400 text-amber-400" />
+            <span>已关注</span>
+          </div>
+          <div v-if="activeClub.seasons && activeClub.seasons.length > 1" class="bg-slate-950 p-0.5 rounded-lg border border-slate-800 inline-flex items-center gap-0.5 text-[10px]">
+            <button
+              v-for="s in activeClub.seasons"
+              :key="s.key"
+              @click="selectedSeasonKey = s.key"
+              :class="[
+                'px-2 py-0.5 rounded-md font-bold transition',
+                activeSeasonKey === s.key
+                  ? 'bg-emerald-600 text-white shadow-sm'
+                  : 'text-slate-400 hover:text-white'
+              ]"
+            >
+              {{ s.label }}
+            </button>
+          </div>
         </div>
       </div>
 
@@ -114,9 +131,9 @@
         <!-- 战绩与积分 -->
         <div class="bg-slate-950/70 p-2 rounded-xl border border-slate-850 overflow-hidden min-w-0 flex flex-col justify-center">
           <div class="text-[10px] text-slate-500">联赛战绩积分</div>
-          <div class="font-bold font-mono text-slate-200 mt-0.5 text-[11px] truncate" :title="activeClub.stats.won + '胜 ' + activeClub.stats.drawn + '平 ' + activeClub.stats.lost + '负 (' + activeClub.stats.points + '分)'">
-            <span>{{ activeClub.stats.won }}胜{{ activeClub.stats.drawn }}平{{ activeClub.stats.lost }}负</span>
-            <span class="text-emerald-400 font-bold ml-1">({{ activeClub.stats.points }}分)</span>
+          <div class="font-bold font-mono text-slate-200 mt-0.5 text-[11px] truncate" :title="displayStats.won + '胜 ' + displayStats.drawn + '平 ' + displayStats.lost + '负 (' + displayStats.points + '分)'">
+            <span>{{ displayStats.won }}胜{{ displayStats.drawn }}平{{ displayStats.lost }}负</span>
+            <span class="text-emerald-400 font-bold ml-1">({{ displayStats.points }}分)</span>
           </div>
         </div>
 
@@ -138,7 +155,7 @@
         </span>
         <div class="flex items-center space-x-1.5">
           <span
-            v-for="(res, idx) in activeClub.recent_form"
+            v-for="(res, idx) in displayRecentForm"
             :key="idx"
             :class="[
               'w-5 h-5 rounded-full flex items-center justify-center font-bold text-[10px] font-mono shadow-sm',
@@ -205,13 +222,13 @@
           <div class="flex items-center justify-between text-xs text-slate-300 px-1">
             <span class="font-bold inline-flex items-center gap-1.5">
               <Icon icon="lucide:check-circle" class="w-3.5 h-3.5 text-emerald-400" />
-              <span>已完赛记录 ({{ activeClub.matches.completed.length }} 场)</span>
+              <span>已完赛记录 ({{ displayMatches.completed.length }} 场)</span>
             </span>
             <span class="text-[10px] text-slate-500">点击卡片进入深度战报与阵容</span>
           </div>
 
           <div
-            v-for="m in activeClub.matches.completed"
+            v-for="m in displayMatches.completed"
             :key="'comp-' + m.id"
             @click="$emit('select-match', m.id)"
             class="bg-slate-900 hover:bg-slate-850 border border-slate-800 hover:border-emerald-500/70 rounded-xl p-3 space-y-2 shadow-sm cursor-pointer transition transform hover:-translate-y-0.5 group"
@@ -252,7 +269,7 @@
           </div>
 
           <div
-            v-for="up in activeClub.matches.upcoming"
+            v-for="up in displayMatches.upcoming"
             :key="'up-' + up.id"
             class="bg-slate-900 border border-slate-800 rounded-xl p-3 space-y-2 shadow-sm"
           >
@@ -820,7 +837,7 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, watch } from 'vue'
 import followedClubsRaw from '../../data/followed_clubs.json'
 
 defineEmits(['select-match'])
@@ -829,10 +846,34 @@ const clubs = ref(followedClubsRaw)
 const selectedClubId = ref(clubs.value[0]?.id || 'odra')
 const showAddMoreModal = ref(false)
 const selectedPlayer = ref(null)
+const selectedSeasonKey = ref(null)
 
 const activeClub = computed(() => {
   return clubs.value.find(c => c.id === selectedClubId.value) || clubs.value[0]
 })
+
+watch(activeClub, (club) => {
+  if (club?.seasons?.length) {
+    selectedSeasonKey.value = club.seasons[0].key
+  } else {
+    selectedSeasonKey.value = null
+  }
+}, { immediate: true })
+
+const activeSeasonKey = computed(() => {
+  if (!activeClub.value?.seasons?.length) return null
+  return selectedSeasonKey.value || activeClub.value.seasons[0].key
+})
+
+const activeSeasonData = computed(() => {
+  if (!activeClub.value?.seasons?.length) return null
+  return activeClub.value.seasons.find(s => s.key === activeSeasonKey.value) || activeClub.value.seasons[0]
+})
+
+const displayRankDesc = computed(() => activeSeasonData.value?.rank_desc || activeClub.value?.rank_desc || '')
+const displayStats = computed(() => activeSeasonData.value?.stats || activeClub.value?.stats || { won: 0, drawn: 0, lost: 0, points: 0 })
+const displayRecentForm = computed(() => activeSeasonData.value?.recent_form || activeClub.value?.recent_form || activeClub.value?.form || [])
+const displayMatches = computed(() => activeSeasonData.value?.matches || activeClub.value?.matches || { completed: [], upcoming: [] })
 
 // 4 大核心数据子 Tab
 const subTabs = [
