@@ -3778,406 +3778,406 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2026/27 赛季",
-      "round_info": "第 11 轮 · 大连英博 24分领跑",
+      "season": "2027/28 赛季",
+      "round_info": "第 19 轮 · 大连英博 39分领跑",
       "table": [
         {
           "position": 1,
           "team_name": "大连英博",
-          "played": 11,
-          "won": 7,
-          "drawn": 3,
-          "lost": 1,
-          "gf": 22,
-          "ga": 11,
-          "gd": 11,
-          "points": 24,
+          "played": 19,
+          "won": 11,
+          "drawn": 6,
+          "lost": 2,
+          "gf": 34,
+          "ga": 17,
+          "gd": 17,
+          "points": 39,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "深圳青年人",
-          "played": 11,
-          "won": 7,
-          "drawn": 3,
+          "team_name": "山东泰山",
+          "played": 19,
+          "won": 10,
+          "drawn": 8,
           "lost": 1,
-          "gf": 15,
-          "ga": 5,
+          "gf": 24,
+          "ga": 14,
           "gd": 10,
-          "points": 24,
+          "points": 38,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "山东泰山",
-          "played": 11,
-          "won": 5,
-          "drawn": 6,
-          "lost": 0,
-          "gf": 14,
-          "ga": 8,
-          "gd": 6,
-          "points": 21,
+          "team_name": "深圳青年人",
+          "played": 19,
+          "won": 10,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 25,
+          "ga": 14,
+          "gd": 11,
+          "points": 35,
           "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "石家庄功夫",
-          "played": 11,
-          "won": 6,
-          "drawn": 2,
-          "lost": 3,
-          "gf": 14,
-          "ga": 7,
-          "gd": 7,
-          "points": 20,
+          "team_name": "贵州筑城",
+          "played": 19,
+          "won": 8,
+          "drawn": 4,
+          "lost": 7,
+          "gf": 22,
+          "ga": 20,
+          "gd": 2,
+          "points": 28,
           "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "贵州筑城",
-          "played": 11,
-          "won": 6,
-          "drawn": 1,
-          "lost": 4,
-          "gf": 15,
-          "ga": 12,
-          "gd": 3,
-          "points": 19
+          "team_name": "广东广州豹",
+          "played": 19,
+          "won": 7,
+          "drawn": 6,
+          "lost": 6,
+          "gf": 16,
+          "ga": 15,
+          "gd": 1,
+          "points": 27
         },
         {
           "position": 6,
-          "team_name": "江西定南赣联",
-          "played": 11,
-          "won": 5,
-          "drawn": 2,
-          "lost": 4,
-          "gf": 12,
-          "ga": 13,
-          "gd": -1,
-          "points": 17
+          "team_name": "南通支云",
+          "played": 19,
+          "won": 7,
+          "drawn": 6,
+          "lost": 6,
+          "gf": 18,
+          "ga": 16,
+          "gd": 2,
+          "points": 27
         },
         {
           "position": 7,
-          "team_name": "广东广州豹",
-          "played": 11,
-          "won": 4,
-          "drawn": 4,
-          "lost": 3,
-          "gf": 8,
-          "ga": 8,
-          "gd": 0,
-          "points": 16
+          "team_name": "石家庄功夫",
+          "played": 19,
+          "won": 7,
+          "drawn": 5,
+          "lost": 7,
+          "gf": 19,
+          "ga": 18,
+          "gd": 1,
+          "points": 26
         },
         {
           "position": 8,
           "team_name": "大连鲲城",
-          "played": 11,
-          "won": 4,
-          "drawn": 4,
-          "lost": 3,
-          "gf": 9,
-          "ga": 7,
-          "gd": 2,
-          "points": 16
+          "played": 19,
+          "won": 6,
+          "drawn": 8,
+          "lost": 5,
+          "gf": 18,
+          "ga": 18,
+          "gd": 0,
+          "points": 26
         },
         {
           "position": 9,
-          "team_name": "佛山南狮",
-          "played": 11,
-          "won": 5,
-          "drawn": 1,
-          "lost": 5,
-          "gf": 8,
-          "ga": 9,
-          "gd": -1,
-          "points": 16
+          "team_name": "梅州客家",
+          "played": 19,
+          "won": 7,
+          "drawn": 5,
+          "lost": 7,
+          "gf": 23,
+          "ga": 20,
+          "gd": 3,
+          "points": 26
         },
         {
           "position": 10,
-          "team_name": "延边龙鼎",
-          "played": 11,
-          "won": 4,
-          "drawn": 2,
-          "lost": 5,
-          "gf": 9,
-          "ga": 10,
+          "team_name": "江西定南赣联",
+          "played": 19,
+          "won": 7,
+          "drawn": 4,
+          "lost": 8,
+          "gf": 22,
+          "ga": 23,
           "gd": -1,
-          "points": 14
+          "points": 25
         },
         {
           "position": 11,
-          "team_name": "苏州东吴",
-          "played": 11,
-          "won": 4,
-          "drawn": 2,
-          "lost": 5,
-          "gf": 15,
-          "ga": 17,
+          "team_name": "延边龙鼎",
+          "played": 19,
+          "won": 6,
+          "drawn": 6,
+          "lost": 7,
+          "gf": 17,
+          "ga": 19,
           "gd": -2,
-          "points": 14
+          "points": 24
         },
         {
           "position": 12,
-          "team_name": "南通支云",
-          "played": 11,
-          "won": 3,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 9,
-          "ga": 12,
-          "gd": -3,
-          "points": 12
+          "team_name": "佛山南狮",
+          "played": 19,
+          "won": 7,
+          "drawn": 2,
+          "lost": 10,
+          "gf": 12,
+          "ga": 23,
+          "gd": -11,
+          "points": 23
         },
         {
           "position": 13,
-          "team_name": "梅州客家",
-          "played": 11,
-          "won": 2,
-          "drawn": 4,
-          "lost": 5,
-          "gf": 12,
-          "ga": 13,
-          "gd": -1,
-          "points": 10
+          "team_name": "苏州东吴",
+          "played": 19,
+          "won": 5,
+          "drawn": 6,
+          "lost": 8,
+          "gf": 21,
+          "ga": 24,
+          "gd": -3,
+          "points": 21
         },
         {
           "position": 14,
           "team_name": "无锡吴钩",
-          "played": 11,
-          "won": 2,
-          "drawn": 3,
-          "lost": 6,
-          "gf": 9,
-          "ga": 16,
-          "gd": -7,
-          "points": 9,
+          "played": 19,
+          "won": 4,
+          "drawn": 6,
+          "lost": 9,
+          "gf": 16,
+          "ga": 24,
+          "gd": -8,
+          "points": 18,
           "note": "降级区"
         },
         {
           "position": 15,
           "team_name": "南京城市",
-          "played": 11,
-          "won": 0,
-          "drawn": 5,
-          "lost": 6,
-          "gf": 5,
-          "ga": 14,
-          "gd": -9,
-          "points": 5,
+          "played": 19,
+          "won": 3,
+          "drawn": 8,
+          "lost": 8,
+          "gf": 19,
+          "ga": 24,
+          "gd": -5,
+          "points": 17,
           "note": "降级区"
         },
         {
           "position": 16,
           "team_name": "山西崇德荣海",
-          "played": 11,
-          "won": 0,
-          "drawn": 3,
-          "lost": 8,
-          "gf": 7,
-          "ga": 21,
-          "gd": -14,
-          "points": 3,
+          "played": 19,
+          "won": 2,
+          "drawn": 5,
+          "lost": 12,
+          "gf": 15,
+          "ga": 32,
+          "gd": -17,
+          "points": 11,
           "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
+          "player": "Cryzan",
+          "team": "山东泰山",
+          "goals": 10,
+          "penalties": 1
+        },
+        {
+          "rank": 2,
+          "player": "Ma Chenghao",
+          "team": "梅州客家",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 3,
+          "player": "Erikys",
+          "team": "定南赣联",
+          "goals": 7,
+          "penalties": 1
+        },
+        {
+          "rank": 4,
+          "player": "Sun Xipeng",
+          "team": "延边龙鼎",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 5,
+          "player": "Ling Jie",
+          "team": "贵州筑城",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 6,
+          "player": "Anifa",
+          "team": "石家庄功夫",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 7,
           "player": "Cephas Malele",
           "team": "大连英博",
           "goals": 6,
           "penalties": 1
         },
         {
-          "rank": 2,
-          "player": "Erikys",
-          "team": "定南赣联",
-          "goals": 5,
-          "penalties": 1
-        },
-        {
-          "rank": 3,
-          "player": "Cryzan",
-          "team": "山东泰山",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
-          "rank": 4,
-          "player": "Omar Bugiel",
-          "team": "苏州东吴",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
-          "rank": 5,
-          "player": "Meng Jingchao",
-          "team": "深圳青年人",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
-          "rank": 6,
-          "player": "Lyu Zhuoyi",
-          "team": "大连英博",
-          "goals": 3,
-          "penalties": 0
-        },
-        {
-          "rank": 7,
-          "player": "Su Yuanjie",
-          "team": "深圳青年人",
-          "goals": 3,
-          "penalties": 0
-        },
-        {
           "rank": 8,
-          "player": "Liu Guobo",
-          "team": "贵州筑城",
-          "goals": 3,
+          "player": "Huang Zhenfei",
+          "team": "延边龙鼎",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 9,
-          "player": "Wang Song",
-          "team": "石家庄功夫",
-          "goals": 3,
-          "penalties": 0
+          "player": "Lin Zihao",
+          "team": "大连鲲城",
+          "goals": 5,
+          "penalties": 3
         },
         {
           "rank": 10,
-          "player": "Sun Xipeng",
-          "team": "延边龙鼎",
-          "goals": 3,
+          "player": "Lei Wenjie",
+          "team": "大连鲲城",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 11,
-          "player": "Chen Zhang",
-          "team": "定南赣联",
-          "goals": 3,
+          "player": "Liu Guobo",
+          "team": "贵州筑城",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 12,
-          "player": "Huang Zhenfei",
-          "team": "延边龙鼎",
-          "goals": 3,
+          "player": "Wang Song",
+          "team": "石家庄功夫",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 13,
-          "player": "Wang Wenxuan",
+          "player": "Zhou Pinxi",
           "team": "梅州客家",
-          "goals": 3,
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 14,
-          "player": "Qian Yumiao",
-          "team": "佛山南狮",
-          "goals": 3,
+          "player": "Fan Xulin",
+          "team": "定南赣联",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 15,
-          "player": "Wang Xianjun",
-          "team": "大连英博",
-          "goals": 3,
+          "player": "Nino Noordanus",
+          "team": "无锡吴钩",
+          "goals": 4,
           "penalties": 0
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "Lyu Zhuoyi",
-          "team": "大连英博",
-          "assists": 4
+          "player": "Oskar Buur",
+          "team": "山东泰山",
+          "assists": 6
         },
         {
           "rank": 2,
-          "player": "Wang Sihan",
-          "team": "定南赣联",
-          "assists": 4
+          "player": "Lei Wenjie",
+          "team": "大连鲲城",
+          "assists": 5
         },
         {
           "rank": 3,
+          "player": "Robertinho",
+          "team": "南京城市",
+          "assists": 5
+        },
+        {
+          "rank": 4,
           "player": "Nicolae Stanciu",
+          "team": "大连英博",
+          "assists": 5
+        },
+        {
+          "rank": 5,
+          "player": "Wang Sihan",
+          "team": "定南赣联",
+          "assists": 5
+        },
+        {
+          "rank": 6,
+          "player": "Zhang Yudong",
+          "team": "石家庄功夫",
+          "assists": 5
+        },
+        {
+          "rank": 7,
+          "player": "Huang Ming",
+          "team": "梅州客家",
+          "assists": 5
+        },
+        {
+          "rank": 8,
+          "player": "Su Yuanjie",
+          "team": "深圳青年人",
+          "assists": 4
+        },
+        {
+          "rank": 9,
+          "player": "Liu Guobo",
+          "team": "贵州筑城",
+          "assists": 4
+        },
+        {
+          "rank": 10,
+          "player": "Zhong Haoran",
+          "team": "深圳青年人",
+          "assists": 4
+        },
+        {
+          "rank": 11,
+          "player": "Yao Xuchen",
+          "team": "南京城市",
+          "assists": 4
+        },
+        {
+          "rank": 12,
+          "player": "Wei Zixian",
           "team": "大连英博",
           "assists": 4
         },
         {
-          "rank": 4,
-          "player": "Zhang Yudong",
-          "team": "石家庄功夫",
-          "assists": 4
-        },
-        {
-          "rank": 5,
-          "player": "Oskar Buur",
-          "team": "山东泰山",
-          "assists": 4
-        },
-        {
-          "rank": 6,
-          "player": "Su Yuanjie",
-          "team": "深圳青年人",
-          "assists": 3
-        },
-        {
-          "rank": 7,
-          "player": "Liu Guobo",
-          "team": "贵州筑城",
-          "assists": 3
-        },
-        {
-          "rank": 8,
-          "player": "Zhong Haoran",
-          "team": "深圳青年人",
-          "assists": 3
-        },
-        {
-          "rank": 9,
-          "player": "Zhao Shen'ao",
-          "team": "苏州东吴",
-          "assists": 3
-        },
-        {
-          "rank": 10,
-          "player": "Pan Kui",
-          "team": "苏州东吴",
-          "assists": 3
-        },
-        {
-          "rank": 11,
-          "player": "Li Qiang",
-          "team": "深圳青年人",
-          "assists": 3
-        },
-        {
-          "rank": 12,
-          "player": "Cryzan",
-          "team": "山东泰山",
-          "assists": 2
-        },
-        {
           "rank": 13,
-          "player": "Wang Song",
-          "team": "石家庄功夫",
-          "assists": 2
+          "player": "Liang Xueming",
+          "team": "贵州筑城",
+          "assists": 4
         },
         {
           "rank": 14,
-          "player": "Robertinho",
-          "team": "南京城市",
-          "assists": 2
+          "player": "Oliver Gerbig",
+          "team": "南通支云",
+          "assists": 4
         },
         {
           "rank": 15,
-          "player": "Liang Xueming",
-          "team": "贵州筑城",
-          "assists": 2
+          "player": "Pan Kui",
+          "team": "苏州东吴",
+          "assists": 4
         }
       ],
       "transfers": [

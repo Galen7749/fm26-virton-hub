@@ -1,5 +1,237 @@
 [
   {
+    "id": 202701,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 1,
+    "round_label": "第 1 轮",
+    "date": "2027-07-17 18:00",
+    "date_short": "07-17 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "拉多米亚克",
+    "home_code": "RAD",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 3,
+    "stadium": "拉多米亚克主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      },
+      {
+        "minute": 34,
+        "player": "尼奥·拉普",
+        "player_zh": "拉普"
+      },
+      {
+        "minute": 50,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      },
+      {
+        "minute": 66,
+        "player": "Kacper Sucharski",
+        "player_zh": "Kacper Sucharski"
+      },
+      {
+        "minute": 82,
+        "player": "Sebastian Wójcicki",
+        "player_zh": "Sebastian Wójcicki"
+      }
+    ],
+    "news": {
+      "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
+      "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
+        "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将Jakub Mądrzyk把守最后一关，王钰栋带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 125,
+            "content": "太解气了！一球小胜拿下关键 3 分，王钰栋 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 162,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 199,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 236,
+            "content": "门将 Jakub Mądrzyk 和后防线今晚居功至伟，三分到手比什么都实在！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Miłosz Matysik",
+        "name_zh": "Miłosz Matysik",
+        "name_en": "Miłosz Matysik",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "Jakub Mądrzyk",
+        "name_zh": "Jakub Mądrzyk",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "Artemijus Tutyškinas",
+        "name_zh": "Artemijus Tutyškinas",
+        "name_en": "Artemijus Tutyškinas",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "Michał Gusta",
+        "name_zh": "Michał Gusta",
+        "name_en": "Michał Gusta",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "Kamil Pędzich",
+        "name_zh": "Kamil Pędzich",
+        "name_en": "Kamil Pędzich",
+        "number": 1,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 9.9,
+        "min": 81,
+        "goals": 1,
+        "assists": 2,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "拉普",
+        "name_zh": "尼奥·拉普",
+        "name_en": "Neo Rapoo",
+        "number": 10,
+        "rating": 7.6,
+        "min": 75,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.7,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。"
+  },
+  {
     "id": 1034,
     "league_key": "pol_d1",
     "league_name": "波甲",
@@ -95,18 +327,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DM",
-        "name": "利贝尔",
-        "name_zh": "阿德里安·利贝尔",
-        "name_en": "Adrian Liber",
-        "number": 10,
-        "rating": 6.8,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "ST1",
         "name": "吉耶罗巴",
         "name_zh": "斯坦尼斯瓦夫·吉耶罗巴",
@@ -155,18 +375,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "卡西奥",
-        "name_zh": "卡西奥",
-        "name_en": "Cássio",
-        "number": 10,
-        "rating": 6.5,
-        "min": 70,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DR",
         "name": "铃木淳也",
         "name_zh": "铃木淳也",
@@ -180,12 +388,36 @@
       },
       {
         "pos": "ST2",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
         "number": 10,
-        "rating": 6.6,
-        "min": 47,
+        "rating": 6.4,
+        "min": 43,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 6.7,
+        "min": 20,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "什克林斯基",
+        "name_zh": "希蒙·什克林斯基",
+        "name_en": "Szymon Szkliński",
+        "number": 10,
+        "rating": 6.8,
+        "min": 4,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -319,18 +551,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.8,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DM",
         "name": "伊安诺尼",
         "name_zh": "爱德华多·伊安诺尼",
@@ -355,30 +575,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 6.2,
-        "min": 86,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "利贝尔",
-        "name_zh": "阿德里安·利贝尔",
-        "name_en": "Adrian Liber",
-        "number": 10,
-        "rating": 6.6,
-        "min": 66,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AML",
         "name": "希什",
         "name_zh": "帕特里克·希什",
@@ -386,6 +582,42 @@
         "number": 10,
         "rating": 6.1,
         "min": 66,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 10,
+        "rating": 6.7,
+        "min": 24,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "吉耶罗巴",
+        "name_zh": "斯坦尼斯瓦夫·吉耶罗巴",
+        "name_en": "Stanisław Gieroba",
+        "number": 10,
+        "rating": 6.7,
+        "min": 20,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 4,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -489,18 +721,6 @@
         "name_en": "Jilmar",
         "number": 10,
         "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.6,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -741,18 +961,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 7.1,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DM",
         "name": "Marcin Staś",
         "name_zh": "Marcin Staś",
@@ -794,6 +1002,18 @@
         "name_zh": "Adrian Semmler",
         "name_en": "Adrian Semmler",
         "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "Jakub Klisch",
+        "name_zh": "Jakub Klisch",
+        "name_en": "Jakub Klisch",
+        "number": 10,
         "rating": 6.8,
         "min": 90,
         "goals": 0,
@@ -956,18 +1176,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "Marcel Białowąs",
-        "name_zh": "Marcel Białowąs",
-        "name_en": "Marcel Białowąs",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "巴伦苏埃拉",
         "name_zh": "米尔顿·巴伦苏埃拉",
@@ -992,18 +1200,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMC",
         "name": "王钰栋",
         "name_zh": "王钰栋",
@@ -1013,6 +1209,30 @@
         "min": 90,
         "goals": 0,
         "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "Konrad Kasprzyk",
+        "name_zh": "Konrad Kasprzyk",
+        "name_en": "Konrad Kasprzyk",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
         "is_mvp": false
       }
     ],
@@ -1094,18 +1314,6 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "ST1",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
-        "number": 10,
-        "rating": 8.6,
-        "min": 90,
-        "goals": 2,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
         "pos": "AMR",
         "name": "多恩科尔",
         "name_zh": "贾基·多恩科尔",
@@ -1115,7 +1323,7 @@
         "min": 90,
         "goals": 0,
         "assists": 1,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "MC",
@@ -1167,18 +1375,6 @@
       },
       {
         "pos": "DC1",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 7.1,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
         "name": "希尔马",
         "name_zh": "希尔马",
         "name_en": "Jilmar",
@@ -1202,7 +1398,7 @@
         "is_mvp": false
       },
       {
-        "pos": "ST2",
+        "pos": "ST1",
         "name": "索拉迪奥",
         "name_zh": "乔丹·索拉迪奥",
         "name_en": "Jordy Soladio",
@@ -1215,12 +1411,24 @@
       },
       {
         "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 7.1,
+        "min": 28,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
         "number": 10,
-        "rating": 6.9,
-        "min": 62,
+        "rating": 6.8,
+        "min": 11,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1294,7 +1502,7 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "ST1",
+        "pos": "ST",
         "name": "索拉迪奥",
         "name_zh": "乔丹·索拉迪奥",
         "name_en": "Jordy Soladio",
@@ -1304,18 +1512,6 @@
         "goals": 1,
         "assists": 0,
         "is_mvp": true
-      },
-      {
-        "pos": "ST2",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
       },
       {
         "pos": "AMR",
@@ -1342,18 +1538,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC1",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "MC",
         "name": "皮涅罗",
         "name_zh": "贡萨洛·皮涅罗",
@@ -1361,18 +1545,6 @@
         "number": 10,
         "rating": 6.5,
         "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "利贝尔",
-        "name_zh": "阿德里安·利贝尔",
-        "name_en": "Adrian Liber",
-        "number": 10,
-        "rating": 6.5,
-        "min": 88,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1390,25 +1562,13 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
+        "pos": "DC1",
         "name": "希尔马",
         "name_zh": "希尔马",
         "name_en": "Jilmar",
         "number": 10,
         "rating": 6.3,
         "min": 78,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 6.6,
-        "min": 57,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1421,6 +1581,54 @@
         "number": 10,
         "rating": 6.6,
         "min": 57,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.5,
+        "min": 33,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 10,
+        "rating": 6.4,
+        "min": 33,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 10,
+        "rating": 6.8,
+        "min": 12,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 10,
+        "rating": 6.8,
+        "min": 2,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1511,18 +1719,6 @@
         "is_mvp": false
       },
       {
-        "pos": "ST1",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
-        "number": 10,
-        "rating": 7.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "巴伦苏埃拉",
         "name_zh": "米尔顿·巴伦苏埃拉",
@@ -1547,7 +1743,7 @@
         "is_mvp": false
       },
       {
-        "pos": "ST2",
+        "pos": "ST",
         "name": "索拉迪奥",
         "name_zh": "乔丹·索拉迪奥",
         "name_en": "Jordy Soladio",
@@ -1555,18 +1751,6 @@
         "rating": 7.1,
         "min": 90,
         "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 7.1,
-        "min": 90,
-        "goals": 0,
         "assists": 0,
         "is_mvp": false
       },
@@ -1620,12 +1804,24 @@
       },
       {
         "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 14,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
         "number": 10,
-        "rating": 5.9,
-        "min": 76,
+        "rating": 6.8,
+        "min": 1,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1752,18 +1948,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "Marcel Białowąs",
-        "name_zh": "Marcel Białowąs",
-        "name_en": "Marcel Białowąs",
-        "number": 10,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AML",
         "name": "Oskar Lubański",
         "name_zh": "Oskar Lubański",
@@ -1812,25 +1996,37 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
+        "pos": "DM",
+        "name": "Tomasz Marciniak",
+        "name_zh": "Tomasz Marciniak",
+        "name_en": "Tomasz Marciniak",
         "number": 10,
-        "rating": 6.4,
+        "rating": 6.1,
         "min": 90,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
       },
       {
-        "pos": "ST",
-        "name": "Piotr von Oppeln Bronikowski",
-        "name_zh": "Piotr von Oppeln Bronikowski",
-        "name_en": "Piotr von Oppeln Bronikowski",
+        "pos": "AMR",
+        "name": "Gracjan Sanecki",
+        "name_zh": "Gracjan Sanecki",
+        "name_en": "Gracjan Sanecki",
         "number": 10,
-        "rating": 6.3,
+        "rating": 6.0,
         "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 10,
+        "rating": 6.1,
+        "min": 77,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1934,18 +2130,6 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "ST1",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
-        "number": 10,
-        "rating": 10.0,
-        "min": 90,
-        "goals": 3,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
         "pos": "AML",
         "name": "希什",
         "name_zh": "帕特里克·希什",
@@ -1967,18 +2151,6 @@
         "min": 90,
         "goals": 0,
         "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 8.1,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
         "is_mvp": false
       },
       {
@@ -2018,19 +2190,7 @@
         "is_mvp": true
       },
       {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 9.0,
-        "min": 82,
-        "goals": 0,
-        "assists": 2,
-        "is_mvp": false
-      },
-      {
-        "pos": "ST2",
+        "pos": "ST1",
         "name": "索拉迪奥",
         "name_zh": "乔丹·索拉迪奥",
         "name_en": "Jordy Soladio",
@@ -2055,12 +2215,48 @@
       },
       {
         "pos": "DM",
-        "name": "利贝尔",
-        "name_zh": "阿德里安·利贝尔",
-        "name_en": "Adrian Liber",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 7.5,
+        "min": 26,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
         "number": 10,
         "rating": 6.8,
-        "min": 64,
+        "min": 26,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 7.1,
+        "min": 22,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 8,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2175,18 +2371,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "巴伦苏埃拉",
         "name_zh": "米尔顿·巴伦苏埃拉",
@@ -2211,18 +2395,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.3,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AML",
         "name": "迪奥内",
         "name_zh": "巴巴卡尔·迪奥内",
@@ -2232,7 +2404,7 @@
         "min": 80,
         "goals": 0,
         "assists": 1,
-        "is_mvp": true
+        "is_mvp": false
       },
       {
         "pos": "DM",
@@ -2247,18 +2419,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DM",
-        "name": "利贝尔",
-        "name_zh": "阿德里安·利贝尔",
-        "name_en": "Adrian Liber",
-        "number": 10,
-        "rating": 6.3,
-        "min": 80,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
         "name": "多恩科尔",
         "name_zh": "贾基·多恩科尔",
@@ -2266,6 +2426,42 @@
         "number": 10,
         "rating": 6.0,
         "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 10,
+        "rating": 7.7,
+        "min": 10,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM",
+        "name": "皮尔伊",
+        "name_zh": "马林·皮尔伊",
+        "name_en": "Marin Pilj",
+        "number": 10,
+        "rating": 6.8,
+        "min": 10,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 6.8,
+        "min": 10,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2375,18 +2571,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "巴伦苏埃拉",
         "name_zh": "米尔顿·巴伦苏埃拉",
@@ -2466,6 +2650,18 @@
         "number": 2,
         "rating": 6.7,
         "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 10,
+        "rating": 6.8,
+        "min": 13,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2568,18 +2764,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DC1",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "姆莱奇科",
         "name_zh": "米沃什·姆莱奇科",
@@ -2616,7 +2800,7 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
+        "pos": "DC1",
         "name": "希尔马",
         "name_zh": "希尔马",
         "name_en": "Jilmar",
@@ -2670,6 +2854,18 @@
         "name_en": "Wang Yudong",
         "number": 10,
         "rating": 6.5,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 10,
+        "rating": 6.2,
         "min": 45,
         "goals": 0,
         "assists": 0,
@@ -2749,18 +2945,6 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "GK",
-        "name": "Kacper Jureczko",
-        "name_zh": "Kacper Jureczko",
-        "name_en": "Kacper Jureczko",
-        "number": 1,
-        "rating": 7.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
         "pos": "AMR",
         "name": "Mateusz Nowak",
         "name_zh": "Mateusz Nowak",
@@ -2770,7 +2954,7 @@
         "min": 90,
         "goals": 1,
         "assists": 0,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "DC1",
@@ -2797,18 +2981,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "Alan Sukiennicki",
-        "name_zh": "Alan Sukiennicki",
-        "name_en": "Alan Sukiennicki",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DM",
         "name": "Nikodem Klóska",
         "name_zh": "Nikodem Klóska",
@@ -2821,35 +2993,11 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "Marcel Białowąs",
-        "name_zh": "Marcel Białowąs",
-        "name_en": "Marcel Białowąs",
-        "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "姆莱奇科",
         "name_zh": "米沃什·姆莱奇科",
         "name_en": "Miłosz Mleczko",
         "number": 1,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DL",
-        "name": "Paweł Mróz",
-        "name_zh": "Paweł Mróz",
-        "name_en": "Paweł Mróz",
-        "number": 10,
         "rating": 6.6,
         "min": 90,
         "goals": 0,
@@ -2869,14 +3017,62 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
+        "pos": "DR",
+        "name": "Jakub Michura",
+        "name_zh": "Jakub Michura",
+        "name_en": "Jakub Michura",
         "number": 10,
         "rating": 6.5,
         "min": 90,
         "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Filip Olkowski",
+        "name_zh": "Filip Olkowski",
+        "name_en": "Filip Olkowski",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "Krzysztof Kownacki",
+        "name_zh": "Krzysztof Kownacki",
+        "name_en": "Krzysztof Kownacki",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 10,
+        "rating": 7.1,
+        "min": 83,
+        "goals": 1,
         "assists": 0,
         "is_mvp": false
       }
@@ -2969,18 +3165,6 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "MC",
-        "name": "阿尔贝蒂",
-        "name_zh": "何塞·阿尔贝蒂",
-        "name_en": "José Alberti",
-        "number": 10,
-        "rating": 8.2,
-        "min": 90,
-        "goals": 1,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
         "name": "Gracjan Sanecki",
         "name_zh": "Gracjan Sanecki",
@@ -2993,48 +3177,12 @@
         "is_mvp": false
       },
       {
-        "pos": "DC1",
-        "name": "希尔马",
-        "name_zh": "希尔马",
-        "name_en": "Jilmar",
+        "pos": "DL",
+        "name": "Norbert Kuziemski",
+        "name_zh": "Norbert Kuziemski",
+        "name_en": "Norbert Kuziemski",
         "number": 10,
-        "rating": 7.0,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "伊安诺尼",
-        "name_zh": "爱德华多·伊安诺尼",
-        "name_en": "Edoardo Iannoni",
-        "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "GK",
-        "name": "姆莱奇科",
-        "name_zh": "米沃什·姆莱奇科",
-        "name_en": "Miłosz Mleczko",
-        "number": 1,
-        "rating": 6.7,
+        "rating": 6.8,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -3053,49 +3201,97 @@
         "is_mvp": false
       },
       {
-        "pos": "AMR",
-        "name": "多恩科尔",
-        "name_zh": "贾基·多恩科尔",
-        "name_en": "Jacky Donkor",
+        "pos": "MC",
+        "name": "Hubert Kulpa",
+        "name_zh": "Hubert Kulpa",
+        "name_en": "Hubert Kulpa",
         "number": 10,
-        "rating": 6.3,
-        "min": 90,
-        "goals": 0,
+        "rating": 7.7,
+        "min": 56,
+        "goals": 1,
         "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "ST2",
-        "name": "卡克佩尔",
-        "name_zh": "卡克佩尔·普日比乌科",
-        "name_en": "Kacper Przybyłko",
-        "number": 10,
-        "rating": 9.2,
-        "min": 72,
-        "goals": 2,
-        "assists": 1,
         "is_mvp": true
       },
       {
         "pos": "ST2",
-        "name": "索拉迪奥",
-        "name_zh": "乔丹·索拉迪奥",
-        "name_en": "Jordy Soladio",
+        "name": "Oliwier Butrym",
+        "name_zh": "Oliwier Butrym",
+        "name_en": "Oliwier Butrym",
         "number": 10,
-        "rating": 7.5,
-        "min": 72,
+        "rating": 7.2,
+        "min": 56,
         "goals": 0,
         "assists": 1,
         "is_mvp": false
       },
       {
         "pos": "DL",
-        "name": "巴伦苏埃拉",
-        "name_zh": "米尔顿·巴伦苏埃拉",
-        "name_en": "Milton Valenzuela",
+        "name": "Jakub Michura",
+        "name_zh": "Jakub Michura",
+        "name_en": "Jakub Michura",
+        "number": 10,
+        "rating": 7.1,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Fabian Zaleski",
+        "name_zh": "Fabian Zaleski",
+        "name_en": "Fabian Zaleski",
+        "number": 10,
+        "rating": 7.0,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Tomasz Marciniak",
+        "name_zh": "Tomasz Marciniak",
+        "name_en": "Tomasz Marciniak",
+        "number": 10,
+        "rating": 6.8,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Maksymilian Kwieciński",
+        "name_zh": "Maksymilian Kwieciński",
+        "name_en": "Maksymilian Kwieciński",
+        "number": 10,
+        "rating": 6.6,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Nikodem Klóska",
+        "name_zh": "Nikodem Klóska",
+        "name_en": "Nikodem Klóska",
+        "number": 10,
+        "rating": 7.3,
+        "min": 34,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "Wiktor Paluch",
+        "name_zh": "Wiktor Paluch",
+        "name_en": "Wiktor Paluch",
         "number": 10,
         "rating": 6.9,
-        "min": 72,
+        "min": 28,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -3174,87 +3370,43 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "MC",
-        "name": "伊安诺尼",
-        "name_zh": "爱德华多·伊安诺尼",
-        "name_en": "Edoardo Iannoni",
-        "number": 10,
-        "rating": 7.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": true
-      },
-      {
-        "pos": "AMC",
-        "name": "加伊达",
-        "name_zh": "托马斯·加伊达",
-        "name_en": "Tomasz Gajda",
-        "number": 10,
-        "rating": 7.6,
-        "min": 90,
-        "goals": 1,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "卡西奥",
-        "name_zh": "卡西奥",
-        "name_en": "Cássio",
-        "number": 10,
-        "rating": 7.3,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AML",
-        "name": "迪奥内",
-        "name_zh": "巴巴卡尔·迪奥内",
-        "name_en": "Babacar Dione",
-        "number": 10,
-        "rating": 7.2,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC1",
-        "name": "米尤斯科维奇",
-        "name_zh": "内马尼亚·米尤斯科维奇",
-        "name_en": "Nemanja Mijušković",
-        "number": 10,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "姆莱奇科",
         "name_zh": "米沃什·姆莱奇科",
         "name_en": "Miłosz Mleczko",
         "number": 1,
-        "rating": 6.5,
+        "rating": 6.8,
         "min": 90,
-        "goals": 0,
-        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
         "is_mvp": false
       },
       {
         "pos": "DC2",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 6.5,
-        "min": 80,
-        "goals": 0,
-        "assists": 0,
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
         "is_mvp": false
       },
       {
@@ -3262,23 +3414,9 @@
         "name": "帕拉茨",
         "name_zh": "克里斯蒂安·帕拉茨",
         "name_en": "Krystian Palacz",
-        "number": 10,
-        "rating": 7.0,
-        "min": 73,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 6.7,
-        "min": 73,
-        "goals": 0,
-        "assists": 0,
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
         "is_mvp": false
       },
       {
@@ -3286,24 +3424,60 @@
         "name": "利贝尔",
         "name_zh": "阿德里安·利贝尔",
         "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
         "number": 10,
-        "rating": 6.6,
-        "min": 73,
-        "goals": 0,
-        "assists": 0,
+        "rating": 7.0,
+        "min": 90,
         "is_mvp": false
       },
       {
         "pos": "AMR",
-        "name": "多恩科尔",
-        "name_zh": "贾基·多恩科尔",
-        "name_en": "Jacky Donkor",
-        "number": 10,
-        "rating": 6.4,
-        "min": 73,
-        "goals": 0,
-        "assists": 0,
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
         "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
       }
     ],
     "war_report": "2026/27赛季波甲第19轮，奥波莱奥德拉 2-1 克拉科维亚。本场奥波莱奥德拉最佳球员为爱德华多·伊安诺尼。"
@@ -3384,42 +3558,6 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "DC1",
-        "name": "普里维特",
-        "name_zh": "安德鲁·普里维特",
-        "name_en": "Andrew Privett",
-        "number": 10,
-        "rating": 7.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
-        "pos": "DL",
-        "name": "帕拉茨",
-        "name_zh": "克里斯蒂安·帕拉茨",
-        "name_en": "Krystian Palacz",
-        "number": 10,
-        "rating": 7.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
-        "pos": "MC",
-        "name": "皮尔伊",
-        "name_zh": "马林·皮尔伊",
-        "name_en": "Marin Pilj",
-        "number": 10,
-        "rating": 7.3,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "ST",
         "name": "Kacper Sucharski",
         "name_zh": "Kacper Sucharski",
@@ -3429,67 +3567,7 @@
         "min": 90,
         "goals": 0,
         "assists": 1,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "希尔马",
-        "name_zh": "希尔马",
-        "name_en": "Jilmar",
-        "number": 10,
-        "rating": 7.0,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AMC",
-        "name": "加伊达",
-        "name_zh": "托马斯·加伊达",
-        "name_en": "Tomasz Gajda",
-        "number": 10,
-        "rating": 7.0,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "Michał Gusta",
-        "name_zh": "Michał Gusta",
-        "name_en": "Michał Gusta",
-        "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "GK",
-        "name": "姆莱奇科",
-        "name_zh": "米沃什·姆莱奇科",
-        "name_en": "Miłosz Mleczko",
-        "number": 1,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "斯皮哈瓦",
-        "name_zh": "马特乌什·斯皮哈瓦",
-        "name_en": "Mateusz Spychała",
-        "number": 10,
-        "rating": 6.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "DL",
@@ -3504,12 +3582,24 @@
         "is_mvp": false
       },
       {
-        "pos": "DC2",
+        "pos": "DC1",
         "name": "Michał Sanecki",
         "name_zh": "Michał Sanecki",
         "name_en": "Michał Sanecki",
         "number": 10,
         "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "Oskar Lubański",
+        "name_zh": "Oskar Lubański",
+        "name_en": "Oskar Lubański",
+        "number": 10,
+        "rating": 6.3,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -4331,18 +4421,6 @@
         "name_en": "Maksymilian Walczyk",
         "number": 10,
         "rating": 6.8,
-        "min": 45,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AML",
-        "name": "Oskar Lubański",
-        "name_zh": "Oskar Lubański",
-        "name_en": "Oskar Lubański",
-        "number": 10,
-        "rating": 6.5,
         "min": 45,
         "goals": 0,
         "assists": 0,
@@ -5967,36 +6045,12 @@
     "formation": "4-1-1-4 (双翼齐飞)",
     "lineup": [
       {
-        "pos": "ST1",
-        "name": "Ksawery Wiśniewski",
-        "name_zh": "Ksawery Wiśniewski",
-        "name_en": "Ksawery Wiśniewski",
-        "number": 10,
-        "rating": 6.3,
-        "min": 65,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DC1",
         "name": "Michał Sanecki",
         "name_zh": "Michał Sanecki",
         "name_en": "Michał Sanecki",
         "number": 10,
         "rating": 6.5,
-        "min": 51,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "ST2",
-        "name": "Filip Olkowski",
-        "name_zh": "Filip Olkowski",
-        "name_en": "Filip Olkowski",
-        "number": 10,
-        "rating": 6.4,
         "min": 51,
         "goals": 0,
         "assists": 0,
@@ -6013,18 +6067,6 @@
         "goals": 0,
         "assists": 0,
         "is_mvp": true
-      },
-      {
-        "pos": "DM",
-        "name": "Marcin Staś",
-        "name_zh": "Marcin Staś",
-        "name_en": "Marcin Staś",
-        "number": 10,
-        "rating": 6.3,
-        "min": 45,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
       },
       {
         "pos": "DR",
@@ -6051,7 +6093,7 @@
         "is_mvp": false
       },
       {
-        "pos": "ST2",
+        "pos": "ST",
         "name": "Krzysztof Kownacki",
         "name_zh": "Krzysztof Kownacki",
         "name_en": "Krzysztof Kownacki",

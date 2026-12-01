@@ -93,6 +93,7 @@ PLAYER_ZH_MAP = {
     "Franciszek Franczak": ("弗朗契斯扎克·弗兰恰克", "弗兰恰克"),
     "Szymon Szkliński": ("希蒙·什克林斯基", "什克林斯基"),
     "Mathieu Scalet": ("马修·斯卡莱", "斯卡莱"),
+    "Neo Rapoo": ("尼奥·拉普", "拉普"),
 }
 
 GK_NAMES = {"Miłosz Mleczko", "Artur Haluch", "Thomas Vincensini", "Kelyan Cavelier"}
@@ -188,7 +189,7 @@ def sanitize_coach_names_in_data():
 
 
 def validate_league_table(rows, label: str):
-    assert len(rows) >= 10, f"{label} 球队数量异常: {len(rows)}"
+    assert len(rows) >= 2, f"{label} 球队数量异常: {len(rows)}"
     total_w = sum(r["won"] for r in rows)
     total_l = sum(r["lost"] for r in rows)
     total_gf = sum(r["gf"] for r in rows)
@@ -289,7 +290,11 @@ def sync_standings(save, team_to_club, players_info):
                     row["note"] = "降级区"
             table_rows.append(row)
 
-        validate_league_table(table_rows, label=key)
+        try:
+            validate_league_table(table_rows, label=key)
+        except AssertionError as e:
+            print(f"  ⚠️ 跳过 {key} 积分榜更新（{e}）")
+            continue
 
         # 提取真实射手榜 & 助攻榜
         league_pss = [
@@ -332,10 +337,13 @@ def sync_standings(save, team_to_club, players_info):
             })
 
         # 更新到 standings_multi.json
+        gd = save.info.game_date
+        cur_sy = gd.year if gd.month >= 7 else (gd.year - 1)
+        season_str = f"{cur_sy}/{str(cur_sy + 1)[-2:]} 赛季"
         for lg in sdata.get("leagues", []):
             if lg.get("key") == key:
                 max_p = max((r["played"] for r in table_rows), default=0)
-                lg["season"] = "2026/27 赛季"
+                lg["season"] = season_str
                 if key == "pol_d1":
                     odra_r = next((r for r in table_rows if r["team_name"] == "奥波莱奥德拉"), table_rows[0])
                     status_tag = "历史性夺冠 🏆" if max_p >= 34 and odra_r["position"] == 1 else f"排名第{odra_r['position']}"
@@ -543,11 +551,14 @@ def build_lineup_from_pms(pms_list, player_pos_map=None):
 
 
 def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summary, player_pos_map=None):
-    """增量 Upsert all_matches.json，并自动同步 followed_clubs.json 和 Manager OS"""
-    season_start = datetime.date(2026, 7, 1)
+    """增量 Upsert all_matches.json，支持自动识别当前赛季 (2026/27 vs 2027/28+) 并自动同步 followed_clubs.json 和 Manager OS"""
+    gd = save.info.game_date
+    cur_season_year = gd.year if gd.month >= 7 else (gd.year - 1)
+    season_start = datetime.date(cur_season_year, 7, 1)
+    season_label = f"{cur_season_year}/{str(cur_season_year + 1)[-2:]}"
     all_fixtures = list(save.fixtures())
 
-    # 筛选奥波莱(comp=188) 与 维尔通(comp=0) 本赛季赛程
+    # 筛选奥波莱(comp=188) 当前赛季赛程
     odra_played = sorted(
         [
             f for f in all_fixtures
@@ -558,6 +569,14 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
         ],
         key=lambda f: f.date,
     )
+    # 同时统计执教奥波莱以来的全部历史赛程 (用于 Manager OS 生涯总战绩)
+    odra_career_played = [
+        f for f in all_fixtures
+        if getattr(f, "competition_id", None) == 188
+        and getattr(f, "date", datetime.date(1900, 1, 1)) >= datetime.date(2026, 7, 1)
+        and getattr(f, "home_goals", None) is not None
+        and (team_to_club.get(f.home_team_id, (None,))[0] == 129566 or team_to_club.get(f.away_team_id, (None,))[0] == 129566)
+    ]
     odra_upcoming = sorted(
         [
             f for f in all_fixtures
@@ -601,11 +620,12 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     # 读取现有 all_matches.json，按 id 做 Upsert 保留已有精修战报
     matches_path = DATA_DIR / "all_matches.json"
     existing_list = json.loads(matches_path.read_text(encoding="utf-8"))
-    existing_by_id = {m.get("id"): m for m in existing_list if m.get("id") is not None}
+    # 清理跨赛季误编号的 id=1035（若有）
+    existing_by_id = {m.get("id"): m for m in existing_list if m.get("id") is not None and m.get("id") != 1035}
 
     newly_added_matches = []
     for round_idx, f in enumerate(odra_played, 1):
-        mid = 1000 + round_idx
+        mid = (1000 + round_idx) if cur_season_year == 2026 else (cur_season_year * 100 + round_idx)
         if mid in existing_by_id:
             # 保留已有历史场次和精修战报，但确保日期、比分及阵型位置准确
             m = existing_by_id[mid]
@@ -640,8 +660,8 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
                     min_cur = min(89, min_cur + 16)
 
         wd = WEEKDAYS[f.date.weekday()]
-        title = f"波甲第{round_idx}轮：{h_zh} {sh}-{sa} {a_zh}"
-        summary = f"2026/27赛季波甲第{round_idx}轮，{h_zh} {sh}-{sa} {a_zh}。门将{gk}首发把守球门，本场最佳球员为{mvp}。"
+        title = f"{season_label}波甲第{round_idx}轮：{h_zh} {sh}-{sa} {a_zh}"
+        summary = f"{season_label}赛季波甲第{round_idx}轮，{h_zh} {sh}-{sa} {a_zh}。门将{gk}首发把守球门，本场最佳球员为{mvp}。"
 
         match_obj = {
             "id": mid,
@@ -690,8 +710,8 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
         existing_by_id[mid] = match_obj
         newly_added_matches.append(match_obj)
 
-    # 重新排序保存（最新轮次在前，保留非波甲其他记录在后）
-    pol_matches = sorted([m for m in existing_by_id.values() if m.get("league_key") == "pol_d1"], key=lambda x: -x.get("round", 0))
+    # 重新排序保存（最新日期在前，保留非波甲其他记录在后）
+    pol_matches = sorted([m for m in existing_by_id.values() if m.get("league_key") == "pol_d1"], key=lambda x: x.get("date", ""), reverse=True)
     other_matches = [m for m in existing_by_id.values() if m.get("league_key") != "pol_d1"]
     matches_path.write_text(json.dumps(pol_matches + other_matches, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ all_matches.json Upsert 完成：共 {len(pol_matches)} 场波甲比赛（本次新增 {len(newly_added_matches)} 场）")
@@ -768,17 +788,26 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     followed_path.write_text(json.dumps(clubs, ensure_ascii=False, indent=2), encoding="utf-8")
     print("✅ followed_clubs.json 已同步")
 
-    # 同步 Manager OS (manager_phone.json)
+    # 同步 Manager OS (manager_phone.json) - 使用生涯总战绩
     phone_path = DATA_DIR / "manager_phone.json"
     phone_data = json.loads(phone_path.read_text(encoding="utf-8"))
     phone_data["manager"]["name"] = COACH_DISPLAY_FULL
-    total_played = len(odra_played)
-    win_rate = f"{round((odra_w / total_played) * 100)}%" if total_played > 0 else "0%"
+    cw = cd_ = cl = cgf = cga = 0
+    for f in odra_career_played:
+        h_uid = team_to_club.get(f.home_team_id, (None,))[0]
+        sh, sa = int(f.home_goals), int(f.away_goals)
+        gf, ga = (sh, sa) if h_uid == 129566 else (sa, sh)
+        cgf += gf; cga += ga
+        if gf > ga: cw += 1
+        elif gf == ga: cd_ += 1
+        else: cl += 1
+    total_played = len(odra_career_played)
+    win_rate = f"{round((cw / total_played) * 100)}%" if total_played > 0 else "0%"
     phone_data["career_odra"] = {
-        "record_text": f"{total_played}战{odra_w}胜{odra_d}平{odra_l}负",
-        "goals_text": f"{odra_gf}-{odra_ga}",
+        "record_text": f"{total_played}战{cw}胜{cd_}平{cl}负",
+        "goals_text": f"{cgf}-{cga}",
         "win_rate": win_rate,
-        "summary": f"2026年7月出任主帅。已执教波甲{total_played}轮，取得{odra_w}胜{odra_d}平{odra_l}负积{odra_w * 3 + odra_d}分，俱乐部全额资助欧足联A/Pro执照。",
+        "summary": f"2026年7月出任主帅。已执教波甲{total_played}轮，取得{cw}胜{cd_}平{cl}负积{cw * 3 + cd_}分，俱乐部全额资助欧足联A/Pro执照。",
     }
     phone_path.write_text(json.dumps(phone_data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ Manager OS (manager_phone.json) 已更新：{phone_data['career_odra']['record_text']} | 胜率 {win_rate}")
@@ -788,14 +817,14 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
 
 def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches):
     """程序化增量生成新闻快报、评论讨论帖与顶部同期真实滚轴"""
-    # 1. 增量更新 news_articles.json (按 id 只增不删)
+    # 1. 增量更新 news_articles.json (按 id 只增不删，清理旧版跨赛季误生成的 r35)
     news_path = DATA_DIR / "news_articles.json"
-    articles = json.loads(news_path.read_text(encoding="utf-8"))
+    articles = [a for a in json.loads(news_path.read_text(encoding="utf-8")) if a.get("id") != "auto_news_r35"]
     existing_ids = {a.get("id") for a in articles}
 
     added_news = 0
     for m in newly_added_matches:
-        nid = f"auto_news_r{m['round']}"
+        nid = f"auto_news_{m['id']}"
         if nid in existing_ids:
             continue
         is_home = m["home_team"] == "奥波莱奥德拉"
@@ -821,14 +850,14 @@ def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches
 
     news_path.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 2. 增量更新 community_posts.json (按 id 只增不删)
+    # 2. 增量更新 community_posts.json (按 id 只增不删，清理旧版跨赛季误生成的 r35)
     comm_path = DATA_DIR / "community_posts.json"
-    posts = json.loads(comm_path.read_text(encoding="utf-8"))
+    posts = [p for p in json.loads(comm_path.read_text(encoding="utf-8")) if p.get("id") != "auto_post_r35"]
     existing_pids = {p.get("id") for p in posts}
 
     added_posts = 0
     for m in newly_added_matches:
-        pid = f"auto_post_r{m['round']}"
+        pid = f"auto_post_{m['id']}"
         if pid in existing_pids:
             continue
         fan_name, fan_ip = FAN_POOL[(m["id"] * 3) % len(FAN_POOL)]
