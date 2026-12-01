@@ -255,29 +255,43 @@ const props = defineProps({
 const lineupViewMode = ref('pitch')
 const selectedPlayer = ref(null)
 
-// 动态多阵型坐标映射 (支持 4-1-1-4 双前锋 / 4-1-1-3-1 单前锋 等无缝适配)
+// 通用全阵型球场坐标映射 (支持 4-3-3 / 4-2-3-1 / 4-1-1-4 / 4-4-2 / 3-5-2 等，按实际位置激活占位)
 const formationPlayers = computed(() => {
   if (!props.match?.lineup) return []
   const lineup = props.match.lineup
   const coords = {
     'GK': { top: '89%', left: '50%' },
-    'DL': { top: '70%', left: '16%' },
-    'DC1': { top: '74%', left: '38%' },
-    'DC2': { top: '74%', left: '62%' },
-    'DR': { top: '70%', left: '84%' },
-    'DM': { top: '56%', left: '38%' },
-    'MC': { top: '48%', left: '64%' },
-    'AML': { top: '30%', left: '18%' },
+    'DL': { top: '71%', left: '15%' },
+    'WBL': { top: '59%', left: '14%' },
+    'DC': { top: '75%', left: '50%' },
+    'DC1': { top: '75%', left: '37%' },
+    'DC2': { top: '75%', left: '63%' },
+    'DC3': { top: '75%', left: '50%' },
+    'DR': { top: '71%', left: '85%' },
+    'WBR': { top: '59%', left: '86%' },
+    'DM': { top: '57%', left: '50%' },
+    'DM1': { top: '57%', left: '36%' },
+    'DM2': { top: '57%', left: '64%' },
+    'ML': { top: '45%', left: '15%' },
+    'MC': { top: '45%', left: '50%' },
+    'MC1': { top: '45%', left: '33%' },
+    'MC2': { top: '45%', left: '67%' },
+    'MR': { top: '45%', left: '85%' },
+    'AML': { top: '28%', left: '18%' },
     'AMC': { top: '30%', left: '50%' },
-    'AMR': { top: '30%', left: '82%' },
+    'AMR': { top: '28%', left: '82%' },
     'ST': { top: '12%', left: '50%' },
     'ST1': { top: '13%', left: '36%' },
     'ST2': { top: '13%', left: '64%' }
   }
 
-  const stTotal = lineup.filter(p => p.pos && p.pos.includes('ST')).length
-  let dcCount = 0
-  let stCount = 0
+  const countGroup = (prefix) => lineup.filter(p => p.pos && p.pos.startsWith(prefix)).length
+  const dcTotal = countGroup('DC')
+  const dmTotal = countGroup('DM')
+  const mcTotal = countGroup('MC')
+  const stTotal = countGroup('ST')
+
+  let dcCount = 0, dmCount = 0, mcCount = 0, stCount = 0
 
   return lineup.map((p) => {
     let posKey = p.pos || 'MC'
@@ -285,16 +299,18 @@ const formationPlayers = computed(() => {
     else if (posKey === 'WL') posKey = 'AML'
     else if (posKey === 'AM') posKey = 'MC'
 
-    if (posKey.includes('DC')) {
+    if (posKey.startsWith('DC')) {
       dcCount++
-      posKey = dcCount === 1 ? 'DC1' : 'DC2'
-    } else if (posKey.includes('ST')) {
-      if (stTotal >= 2) {
-        stCount++
-        posKey = stCount === 1 ? 'ST1' : 'ST2'
-      } else {
-        posKey = 'ST'
-      }
+      posKey = dcTotal >= 3 ? `DC${dcCount}` : (dcTotal === 2 ? `DC${dcCount}` : 'DC')
+    } else if (posKey.startsWith('DM')) {
+      dmCount++
+      posKey = dmTotal >= 2 ? `DM${dmCount}` : 'DM'
+    } else if (posKey.startsWith('MC')) {
+      mcCount++
+      posKey = mcTotal >= 2 ? `MC${mcCount}` : 'MC'
+    } else if (posKey.startsWith('ST')) {
+      stCount++
+      posKey = stTotal >= 2 ? `ST${stCount}` : 'ST'
     }
     const coord = coords[posKey] || { top: '50%', left: '50%' }
     return {

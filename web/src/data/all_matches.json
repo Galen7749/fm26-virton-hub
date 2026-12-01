@@ -38,26 +38,16 @@
         "minute": 50,
         "player": "王钰栋",
         "player_zh": "王钰栋"
-      },
-      {
-        "minute": 66,
-        "player": "Kacper Sucharski",
-        "player_zh": "Kacper Sucharski"
-      },
-      {
-        "minute": 82,
-        "player": "Sebastian Wójcicki",
-        "player_zh": "Sebastian Wójcicki"
       }
     ],
     "news": {
       "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
-      "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。",
+      "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
       "reporter": "懂球云自动数据中心",
       "dongqiudi_article": {
         "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
-        "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。",
-        "body": "【比赛焦点】\n2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将Jakub Mądrzyk把守最后一关，王钰栋带领球队完成全场战术部署。",
+        "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，王钰栋带领球队完成全场战术部署。",
         "tags": [
           "波甲",
           "奥波莱奥德拉",
@@ -89,12 +79,12 @@
             "username": "理性看球不喷人",
             "tag": "福建 · 厦门",
             "likes": 236,
-            "content": "门将 Jakub Mądrzyk 和后防线今晚居功至伟，三分到手比什么都实在！"
+            "content": "门将 雅库布·蒙德日克 和后防线今晚居功至伟，三分到手比什么都实在！"
           }
         ]
       }
     },
-    "formation": "4-1-1-4 (双翼齐飞)",
+    "formation": "4-3-3 (单后腰双中前卫)",
     "lineup": [
       {
         "pos": "ST",
@@ -110,8 +100,8 @@
       },
       {
         "pos": "DC1",
-        "name": "Miłosz Matysik",
-        "name_zh": "Miłosz Matysik",
+        "name": "马蒂西克",
+        "name_zh": "米沃什·马蒂西克",
         "name_en": "Miłosz Matysik",
         "number": 10,
         "rating": 7.0,
@@ -122,8 +112,8 @@
       },
       {
         "pos": "GK",
-        "name": "Jakub Mądrzyk",
-        "name_zh": "Jakub Mądrzyk",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
         "name_en": "Jakub Mądrzyk",
         "number": 1,
         "rating": 7.0,
@@ -134,23 +124,11 @@
       },
       {
         "pos": "DC2",
-        "name": "Artemijus Tutyškinas",
-        "name_zh": "Artemijus Tutyškinas",
+        "name": "图蒂什基纳斯",
+        "name_zh": "阿尔特米尤斯·图蒂什基纳斯",
         "name_en": "Artemijus Tutyškinas",
         "number": 10,
         "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "MC",
-        "name": "Michał Gusta",
-        "name_zh": "Michał Gusta",
-        "name_en": "Michał Gusta",
-        "number": 10,
-        "rating": 6.8,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -174,18 +152,6 @@
         "name_zh": "希尔马",
         "name_en": "Jilmar",
         "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "GK",
-        "name": "Kamil Pędzich",
-        "name_zh": "Kamil Pędzich",
-        "name_en": "Kamil Pędzich",
-        "number": 1,
         "rating": 6.7,
         "min": 90,
         "goals": 0,
@@ -217,7 +183,7 @@
         "is_mvp": false
       },
       {
-        "pos": "DM",
+        "pos": "MC1",
         "name": "阿尔贝蒂",
         "name_zh": "何塞·阿尔贝蒂",
         "name_en": "José Alberti",
@@ -227,9 +193,33 @@
         "goals": 0,
         "assists": 0,
         "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.6,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 6.4,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
       }
     ],
-    "war_report": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将Jakub Mądrzyk首发把守球门，本场最佳球员为王钰栋。"
+    "war_report": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。"
   },
   {
     "id": 1034,

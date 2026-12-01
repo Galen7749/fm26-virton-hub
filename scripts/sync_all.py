@@ -94,9 +94,18 @@ PLAYER_ZH_MAP = {
     "Szymon Szkliński": ("希蒙·什克林斯基", "什克林斯基"),
     "Mathieu Scalet": ("马修·斯卡莱", "斯卡莱"),
     "Neo Rapoo": ("尼奥·拉普", "拉普"),
+    "Gyrano Kerk": ("吉拉诺·克尔克", "克尔克"),
+    "Sahmkou Camara": ("萨姆库·卡马拉", "卡马拉"),
+    "Reggie Walsh": ("雷吉·沃尔什", "沃尔什"),
+    "Jakub Mądrzyk": ("雅库布·蒙德日克", "蒙德日克"),
+    "Miłosz Matysik": ("米沃什·马蒂西克", "马蒂西克"),
+    "Artemijus Tutyškinas": ("阿尔特米尤斯·图蒂什基纳斯", "图蒂什基纳斯"),
+    "Amadou Danté": ("阿马杜·丹特", "丹特"),
+    "Michał Gusta": ("米哈乌·古斯塔", "古斯塔"),
+    "Kamil Pędzich": ("卡米尔·彭齐赫", "彭齐赫"),
 }
 
-GK_NAMES = {"Miłosz Mleczko", "Artur Haluch", "Thomas Vincensini", "Kelyan Cavelier"}
+GK_NAMES = {"Miłosz Mleczko", "Artur Haluch", "Jakub Mądrzyk", "Kamil Pędzich", "Thomas Vincensini", "Kelyan Cavelier"}
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 
 # 18 个差异化球迷昵称与 IP 属地池
@@ -454,32 +463,36 @@ def build_lineup_from_pms(pms_list, player_pos_map=None):
     raw_positions = [RAW_POS_MAP.get(p.get("pos_raw", 0)) for p in starters]
     if all(rp is not None for rp in raw_positions):
         dc_idx = 0
+        dm_count = sum(1 for rp in raw_positions if rp == "DM")
+        dm_idx = 0
+        mc_count = sum(1 for rp in raw_positions if rp == "MC")
+        mc_idx = 0
         st_count = sum(1 for rp in raw_positions if rp == "ST")
         st_idx = 0
-        mc_idx = 0
         lineup = []
         for p, rp in zip(starters, raw_positions):
             slot = rp
-            if rp == "WBR":
-                slot = "DR"
-            elif rp == "WBL":
-                slot = "DL"
-            elif rp == "MR":
-                slot = "AMR"
-            elif rp == "ML":
-                slot = "AML"
-            elif rp == "DC":
+            if rp == "DC":
                 dc_idx += 1
-                slot = f"DC{dc_idx}" if dc_idx <= 2 else "DC2"
+                slot = f"DC{dc_idx}" if dc_idx <= 3 else "DC2"
+            elif rp == "DM":
+                if dm_count >= 2:
+                    dm_idx += 1
+                    slot = f"DM{dm_idx}" if dm_idx <= 2 else "DM2"
+                else:
+                    slot = "DM"
+            elif rp == "MC":
+                if mc_count >= 2:
+                    mc_idx += 1
+                    slot = f"MC{mc_idx}" if mc_idx <= 2 else "MC2"
+                else:
+                    slot = "MC"
             elif rp == "ST":
                 if st_count >= 2:
                     st_idx += 1
                     slot = f"ST{st_idx}" if st_idx <= 2 else "ST2"
                 else:
                     slot = "ST"
-            elif rp == "MC":
-                mc_idx += 1
-                slot = "MC" if mc_idx == 1 else "DM"
 
             zh, short = PLAYER_ZH_MAP.get(p["name"], (p["name"], p["name"]))
             lineup.append({
@@ -550,6 +563,22 @@ def build_lineup_from_pms(pms_list, player_pos_map=None):
     return lineup
 
 
+def infer_formation_label(lineup):
+    """根据实际出场阵型位置自动推断标准阵型名称"""
+    dm_c = sum(1 for x in lineup if str(x.get("pos", "")).startswith("DM"))
+    mc_c = sum(1 for x in lineup if str(x.get("pos", "")).startswith("MC"))
+    amc_c = sum(1 for x in lineup if x.get("pos") == "AMC")
+    wing_c = sum(1 for x in lineup if x.get("pos") in ("AML", "AMR", "ML", "MR"))
+    st_c = sum(1 for x in lineup if str(x.get("pos", "")).startswith("ST"))
+    if st_c == 1 and dm_c == 1 and mc_c == 2 and wing_c == 2:
+        return "4-3-3 (单后腰双中前卫)"
+    if st_c == 1 and dm_c == 2 and amc_c == 1:
+        return "4-2-3-1"
+    if st_c >= 2 and dm_c == 1 and mc_c == 1:
+        return "4-1-1-4 (双翼齐飞)"
+    return f"4-{dm_c + mc_c}-{amc_c + wing_c}-{st_c}"
+
+
 def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summary, player_pos_map=None):
     """增量 Upsert all_matches.json，支持自动识别当前赛季 (2026/27 vs 2027/28+) 并自动同步 followed_clubs.json 和 Manager OS"""
     gd = save.info.game_date
@@ -604,7 +633,7 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     odra_pids = {uid for uid, (_, cid) in players_info.items() if cid == 129566}
     pms_by_date = {}
     for pms in save.player_match_stats():
-        if pms.date in odra_dates and pms.player_uid in odra_pids:
+        if getattr(pms, "competition_id", None) == 188 and pms.date in odra_dates and pms.player_uid in odra_pids:
             mins = int(getattr(pms, "minutes", 0) or 0)
             if mins > 0:
                 pms_by_date.setdefault(str(pms.date), []).append({
@@ -620,8 +649,8 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     # 读取现有 all_matches.json，按 id 做 Upsert 保留已有精修战报
     matches_path = DATA_DIR / "all_matches.json"
     existing_list = json.loads(matches_path.read_text(encoding="utf-8"))
-    # 清理跨赛季误编号的 id=1035（若有）
-    existing_by_id = {m.get("id"): m for m in existing_list if m.get("id") is not None and m.get("id") != 1035}
+    # 清理跨赛季误编号或需重刷的 id=1035 / 202701（若有）
+    existing_by_id = {m.get("id"): m for m in existing_list if m.get("id") is not None and m.get("id") not in (1035, 202701)}
 
     newly_added_matches = []
     for round_idx, f in enumerate(odra_played, 1):
@@ -634,6 +663,7 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
             pms_list_cur = pms_by_date.get(str(f.date), [])
             if pms_list_cur or round_idx >= 8:
                 m["lineup"] = build_lineup_from_pms(pms_list_cur, player_pos_map)
+                m["formation"] = infer_formation_label(m["lineup"])
             continue
 
         h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
@@ -703,7 +733,7 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
                     "comments": pick_comments(mid, outcome, "奥波莱奥德拉", mvp, gk, count=4),
                 },
             },
-            "formation": "4-1-1-4 (双翼齐飞)",
+            "formation": infer_formation_label(lineup),
             "lineup": lineup,
             "war_report": summary,
         }
