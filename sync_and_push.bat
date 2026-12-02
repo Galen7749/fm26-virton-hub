@@ -12,7 +12,7 @@ if not exist "venv\Scripts\python.exe" (
     exit /b 1
 )
 
-echo [1/4] Running scripts\sync_all.py ...
+echo [1/4] Running scripts\sync_all.py (takes ~90s to parse FM save, please wait)...
 .\venv\Scripts\python.exe scripts\sync_all.py
 if %errorlevel% neq 0 (
     echo [ERROR] sync_all.py failed!

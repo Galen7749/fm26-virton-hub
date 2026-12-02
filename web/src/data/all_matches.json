@@ -1,5 +1,1089 @@
 [
   {
+    "id": 202706,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 6,
+    "round_label": "第 6 轮",
+    "date": "2027-08-21 18:00",
+    "date_short": "08-21 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "KGHM卢宾扎格列比",
+    "away_code": "LUB",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2027/28波甲第6轮：奥波莱奥德拉 0-1 KGHM卢宾扎格列比",
+      "summary": "2027/28赛季波甲第6轮，奥波莱奥德拉 0-1 KGHM卢宾扎格列比。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第6轮：奥波莱奥德拉 0-1 KGHM卢宾扎格列比",
+        "summary": "2027/28赛季波甲第6轮，奥波莱奥德拉 0-1 KGHM卢宾扎格列比。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第6轮，奥波莱奥德拉 0-1 KGHM卢宾扎格列比。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，吉拉诺·克尔克带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第6轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 295,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 332,
+            "content": "虽然结果不如意，但 吉拉诺·克尔克 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 369,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 86,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3 (单后腰双中前卫)",
+    "lineup": [
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DR",
+        "name": "Shinnosuke Fukuda",
+        "name_zh": "Shinnosuke Fukuda",
+        "name_en": "Shinnosuke Fukuda",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "卡马拉",
+        "name_zh": "萨姆库·卡马拉",
+        "name_en": "Sahmkou Camara",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "马蒂西克",
+        "name_zh": "米沃什·马蒂西克",
+        "name_en": "Miłosz Matysik",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Lukas Nmecha",
+        "name_zh": "Lukas Nmecha",
+        "name_en": "Lukas Nmecha",
+        "number": 10,
+        "rating": 6.0,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.7,
+        "min": 83,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 6.5,
+        "min": 83,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "拉普",
+        "name_zh": "尼奥·拉普",
+        "name_en": "Neo Rapoo",
+        "number": 10,
+        "rating": 7.0,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 6.6,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第6轮，奥波莱奥德拉 0-1 KGHM卢宾扎格列比。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。"
+  },
+  {
+    "id": 202705,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 5,
+    "round_label": "第 5 轮",
+    "date": "2027-08-15 18:00",
+    "date_short": "08-15 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "格但斯克莱吉亚",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 2,
+    "stadium": "格但斯克莱吉亚主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Lukas Nmecha",
+        "player_zh": "Lukas Nmecha"
+      },
+      {
+        "minute": 34,
+        "player": "吉拉诺·克尔克",
+        "player_zh": "克尔克"
+      }
+    ],
+    "news": {
+      "title": "2027/28波甲第5轮：格但斯克莱吉亚 0-2 奥波莱奥德拉",
+      "summary": "2027/28赛季波甲第5轮，格但斯克莱吉亚 0-2 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第5轮：格但斯克莱吉亚 0-2 奥波莱奥德拉",
+        "summary": "2027/28赛季波甲第5轮，格但斯克莱吉亚 0-2 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第5轮，格但斯克莱吉亚 0-2 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，吉拉诺·克尔克带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第5轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 243,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 280,
+            "content": "门将 雅库布·蒙德日克 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 317,
+            "content": "太解气了！一球小胜拿下关键 3 分，吉拉诺·克尔克 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 354,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-2-2",
+    "lineup": [
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 8.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "GK",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "Lukas Nmecha",
+        "name_zh": "Lukas Nmecha",
+        "name_en": "Lukas Nmecha",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "卡马拉",
+        "name_zh": "萨姆库·卡马拉",
+        "name_en": "Sahmkou Camara",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "丹特",
+        "name_zh": "阿马杜·丹特",
+        "name_en": "Amadou Danté",
+        "number": 10,
+        "rating": 6.9,
+        "min": 84,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Shinnosuke Fukuda",
+        "name_zh": "Shinnosuke Fukuda",
+        "name_en": "Shinnosuke Fukuda",
+        "number": 10,
+        "rating": 6.9,
+        "min": 84,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 10,
+        "rating": 6.6,
+        "min": 65,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.5,
+        "min": 65,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 7.7,
+        "min": 53,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 10,
+        "rating": 6.7,
+        "min": 37,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第5轮，格但斯克莱吉亚 0-2 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为吉拉诺·克尔克。"
+  },
+  {
+    "id": 202704,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 4,
+    "round_label": "第 4 轮",
+    "date": "2027-08-08 18:00",
+    "date_short": "08-08 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "维彻兹塔克拉库瓦",
+    "away_code": "WIE",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      },
+      {
+        "minute": 34,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      }
+    ],
+    "news": {
+      "title": "2027/28波甲第4轮：奥波莱奥德拉 2-0 维彻兹塔克拉库瓦",
+      "summary": "2027/28赛季波甲第4轮，奥波莱奥德拉 2-0 维彻兹塔克拉库瓦。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第4轮：奥波莱奥德拉 2-0 维彻兹塔克拉库瓦",
+        "summary": "2027/28赛季波甲第4轮，奥波莱奥德拉 2-0 维彻兹塔克拉库瓦。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第4轮，奥波莱奥德拉 2-0 维彻兹塔克拉库瓦。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，王钰栋带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第4轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 141,
+            "content": "太解气了！一球小胜拿下关键 3 分，王钰栋 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 178,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 215,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 252,
+            "content": "门将 雅库布·蒙德日克 和后防线今晚居功至伟，三分到手比什么都实在！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3 (单后腰双中前卫)",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "马蒂西克",
+        "name_zh": "米沃什·马蒂西克",
+        "name_en": "Miłosz Matysik",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "皮涅罗",
+        "name_zh": "贡萨洛·皮涅罗",
+        "name_en": "Gonzalo Piñeiro",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "卡马拉",
+        "name_zh": "萨姆库·卡马拉",
+        "name_en": "Sahmkou Camara",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Lukas Nmecha",
+        "name_zh": "Lukas Nmecha",
+        "name_en": "Lukas Nmecha",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 8.5,
+        "min": 75,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 7.1,
+        "min": 75,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "拉普",
+        "name_zh": "尼奥·拉普",
+        "name_en": "Neo Rapoo",
+        "number": 10,
+        "rating": 6.9,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Shinnosuke Fukuda",
+        "name_zh": "Shinnosuke Fukuda",
+        "name_en": "Shinnosuke Fukuda",
+        "number": 10,
+        "rating": 6.5,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第4轮，奥波莱奥德拉 2-0 维彻兹塔克拉库瓦。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。"
+  },
+  {
+    "id": 202703,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 3,
+    "round_label": "第 3 轮",
+    "date": "2027-07-30 18:00",
+    "date_short": "07-30 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "波兹南莱赫",
+    "home_code": "LEC",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "波兹南莱赫主场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Lukas Nmecha",
+        "player_zh": "Lukas Nmecha"
+      }
+    ],
+    "news": {
+      "title": "2027/28波甲第3轮：波兹南莱赫 2-1 奥波莱奥德拉",
+      "summary": "2027/28赛季波甲第3轮，波兹南莱赫 2-1 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第3轮：波兹南莱赫 2-1 奥波莱奥德拉",
+        "summary": "2027/28赛季波甲第3轮，波兹南莱赫 2-1 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第3轮，波兹南莱赫 2-1 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，王钰栋带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 382,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 99,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 136,
+            "content": "虽然结果不如意，但 王钰栋 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 173,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "AMR",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "卡马拉",
+        "name_zh": "萨姆库·卡马拉",
+        "name_en": "Sahmkou Camara",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "图蒂什基纳斯",
+        "name_zh": "阿尔特米尤斯·图蒂什基纳斯",
+        "name_en": "Artemijus Tutyškinas",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "Shinnosuke Fukuda",
+        "name_zh": "Shinnosuke Fukuda",
+        "name_en": "Shinnosuke Fukuda",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 6.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Lukas Nmecha",
+        "name_zh": "Lukas Nmecha",
+        "name_en": "Lukas Nmecha",
+        "number": 10,
+        "rating": 6.9,
+        "min": 79,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.8,
+        "min": 79,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "拉普",
+        "name_zh": "尼奥·拉普",
+        "name_en": "Neo Rapoo",
+        "number": 10,
+        "rating": 6.3,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.2,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 6.4,
+        "min": 65,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "多恩科尔",
+        "name_zh": "贾基·多恩科尔",
+        "name_en": "Jacky Donkor",
+        "number": 10,
+        "rating": 6.4,
+        "min": 25,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第3轮，波兹南莱赫 2-1 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。"
+  },
+  {
+    "id": 202702,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 2,
+    "round_label": "第 2 轮",
+    "date": "2027-07-24 18:00",
+    "date_short": "07-24 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "GKS卡托维兹",
+    "away_code": "KAT",
+    "score_home": 5,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "乔丹·索拉迪奥",
+        "player_zh": "索拉迪奥"
+      },
+      {
+        "minute": 34,
+        "player": "贾基·多恩科尔",
+        "player_zh": "多恩科尔"
+      },
+      {
+        "minute": 50,
+        "player": "吉拉诺·克尔克",
+        "player_zh": "克尔克"
+      },
+      {
+        "minute": 66,
+        "player": "尼奥·拉普",
+        "player_zh": "拉普"
+      },
+      {
+        "minute": 82,
+        "player": "王钰栋",
+        "player_zh": "王钰栋"
+      }
+    ],
+    "news": {
+      "title": "2027/28波甲第2轮：奥波莱奥德拉 5-0 GKS卡托维兹",
+      "summary": "2027/28赛季波甲第2轮，奥波莱奥德拉 5-0 GKS卡托维兹。门将雅库布·蒙德日克首发把守球门，本场最佳球员为尼奥·拉普。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2027/28波甲第2轮：奥波莱奥德拉 5-0 GKS卡托维兹",
+        "summary": "2027/28赛季波甲第2轮，奥波莱奥德拉 5-0 GKS卡托维兹。门将雅库布·蒙德日克首发把守球门，本场最佳球员为尼奥·拉普。",
+        "body": "【比赛焦点】\n2027/28赛季波甲第2轮，奥波莱奥德拉 5-0 GKS卡托维兹。门将雅库布·蒙德日克首发把守球门，本场最佳球员为尼奥·拉普。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，尼奥·拉普带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 299,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 336,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 373,
+            "content": "这比分简直降维打击！奥波莱奥德拉 今天前场配合太流畅了，尼奥·拉普 状态火热得发烫！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 90,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 雅库布·蒙德日克 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3 (单后腰双中前卫)",
+    "lineup": [
+      {
+        "pos": "DM",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "丹特",
+        "name_zh": "阿马杜·丹特",
+        "name_en": "Amadou Danté",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "马蒂西克",
+        "name_zh": "米沃什·马蒂西克",
+        "name_en": "Miłosz Matysik",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "蒙德日克",
+        "name_zh": "雅库布·蒙德日克",
+        "name_en": "Jakub Mądrzyk",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "图蒂什基纳斯",
+        "name_zh": "阿尔特米尤斯·图蒂什基纳斯",
+        "name_en": "Artemijus Tutyškinas",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "王钰栋",
+        "name_zh": "王钰栋",
+        "name_en": "Wang Yudong",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "拉普",
+        "name_zh": "尼奥·拉普",
+        "name_en": "Neo Rapoo",
+        "number": 10,
+        "rating": 8.7,
+        "min": 82,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "沃尔什",
+        "name_zh": "雷吉·沃尔什",
+        "name_en": "Reggie Walsh",
+        "number": 10,
+        "rating": 6.5,
+        "min": 82,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 7.2,
+        "min": 72,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "阿尔贝蒂",
+        "name_zh": "何塞·阿尔贝蒂",
+        "name_en": "José Alberti",
+        "number": 10,
+        "rating": 6.6,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2027/28赛季波甲第2轮，奥波莱奥德拉 5-0 GKS卡托维兹。门将雅库布·蒙德日克首发把守球门，本场最佳球员为尼奥·拉普。"
+  },
+  {
     "id": 202701,
     "league_key": "pol_d1",
     "league_name": "波甲",
@@ -84,7 +1168,7 @@
         ]
       }
     },
-    "formation": "4-3-3 (单后腰双中前卫)",
+    "formation": "4-3-2-1",
     "lineup": [
       {
         "pos": "ST",
@@ -140,18 +1224,6 @@
         "name_zh": "铃木淳也",
         "name_en": "Junya Suzuki",
         "number": 2,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DM",
-        "name": "希尔马",
-        "name_zh": "希尔马",
-        "name_en": "Jilmar",
-        "number": 10,
         "rating": 6.7,
         "min": 90,
         "goals": 0,
@@ -216,6 +1288,18 @@
         "min": 70,
         "goals": 0,
         "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "伊安诺尼",
+        "name_zh": "爱德华多·伊安诺尼",
+        "name_en": "Edoardo Iannoni",
+        "number": 10,
+        "rating": 7.3,
+        "min": 20,
+        "goals": 0,
+        "assists": 1,
         "is_mvp": false
       }
     ],
