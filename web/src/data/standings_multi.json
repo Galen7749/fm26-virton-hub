@@ -2052,454 +2052,454 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2027/28 赛季",
-      "round_info": "第 3 轮 · 毕尔巴鄂竞技 9分领跑",
+      "season": "2028/29 赛季",
+      "round_info": "第 16 轮 · 皇家马德里 38分领跑",
       "table": [
         {
           "position": 1,
-          "team_name": "毕尔巴鄂竞技",
-          "played": 3,
-          "won": 3,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 5,
-          "ga": 1,
-          "gd": 4,
-          "points": 9,
+          "team_name": "皇家马德里",
+          "played": 15,
+          "won": 12,
+          "drawn": 2,
+          "lost": 1,
+          "gf": 33,
+          "ga": 14,
+          "gd": 19,
+          "points": 38,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "皇家马德里",
-          "played": 3,
-          "won": 2,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 5,
-          "ga": 2,
-          "gd": 3,
-          "points": 7,
+          "team_name": "巴塞罗那",
+          "played": 16,
+          "won": 11,
+          "drawn": 2,
+          "lost": 3,
+          "gf": 29,
+          "ga": 8,
+          "gd": 21,
+          "points": 35,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "巴塞罗那",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 5,
-          "ga": 1,
-          "gd": 4,
-          "points": 6,
+          "team_name": "毕尔巴鄂竞技",
+          "played": 14,
+          "won": 10,
+          "drawn": 2,
+          "lost": 2,
+          "gf": 22,
+          "ga": 10,
+          "gd": 12,
+          "points": 32,
           "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "潘普洛纳竞技",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 5,
-          "ga": 2,
-          "gd": 3,
-          "points": 6,
+          "team_name": "皇家圣塞瓦斯蒂安",
+          "played": 14,
+          "won": 9,
+          "drawn": 3,
+          "lost": 2,
+          "gf": 25,
+          "ga": 14,
+          "gd": 11,
+          "points": 30,
           "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "西班牙人",
-          "played": 3,
-          "won": 1,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 4,
-          "ga": 4,
-          "gd": 0,
-          "points": 4
+          "team_name": "赫罗纳",
+          "played": 16,
+          "won": 7,
+          "drawn": 4,
+          "lost": 5,
+          "gf": 20,
+          "ga": 18,
+          "gd": 2,
+          "points": 25
         },
         {
           "position": 6,
-          "team_name": "塞维利亚",
-          "played": 3,
-          "won": 1,
+          "team_name": "瓦伦西亚",
+          "played": 15,
+          "won": 8,
           "drawn": 1,
-          "lost": 1,
-          "gf": 2,
-          "ga": 4,
-          "gd": -2,
-          "points": 4
+          "lost": 6,
+          "gf": 23,
+          "ga": 21,
+          "gd": 2,
+          "points": 25
         },
         {
           "position": 7,
-          "team_name": "瓦伦西亚",
-          "played": 3,
-          "won": 1,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 4,
-          "ga": 3,
-          "gd": 1,
-          "points": 4
+          "team_name": "比利亚雷亚尔",
+          "played": 15,
+          "won": 6,
+          "drawn": 6,
+          "lost": 3,
+          "gf": 22,
+          "ga": 15,
+          "gd": 7,
+          "points": 24
         },
         {
           "position": 8,
-          "team_name": "比利亚雷亚尔",
-          "played": 2,
-          "won": 1,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 3,
-          "ga": 2,
+          "team_name": "马德里竞技",
+          "played": 15,
+          "won": 6,
+          "drawn": 3,
+          "lost": 6,
+          "gf": 17,
+          "ga": 16,
           "gd": 1,
-          "points": 4
+          "points": 21
         },
         {
           "position": 9,
-          "team_name": "维戈塞尔塔",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 4,
-          "ga": 3,
-          "gd": 1,
-          "points": 3
+          "team_name": "皇家西斯帕里斯",
+          "played": 15,
+          "won": 5,
+          "drawn": 6,
+          "lost": 4,
+          "gf": 21,
+          "ga": 19,
+          "gd": 2,
+          "points": 21
         },
         {
           "position": 10,
-          "team_name": "马德里竞技",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 4,
-          "ga": 3,
-          "gd": 1,
-          "points": 3
+          "team_name": "希洪竞技",
+          "played": 15,
+          "won": 5,
+          "drawn": 6,
+          "lost": 4,
+          "gf": 12,
+          "ga": 15,
+          "gd": -3,
+          "points": 21
         },
         {
           "position": 11,
-          "team_name": "巴列卡诺",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 2,
-          "ga": 1,
-          "gd": 1,
-          "points": 3
+          "team_name": "塞维利亚",
+          "played": 14,
+          "won": 6,
+          "drawn": 1,
+          "lost": 7,
+          "gf": 14,
+          "ga": 19,
+          "gd": -5,
+          "points": 19
         },
         {
           "position": 12,
-          "team_name": "赫塔菲",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 1,
-          "ga": 1,
-          "gd": 0,
-          "points": 3
+          "team_name": "维戈塞尔塔",
+          "played": 15,
+          "won": 5,
+          "drawn": 3,
+          "lost": 7,
+          "gf": 16,
+          "ga": 15,
+          "gd": 1,
+          "points": 18
         },
         {
           "position": 13,
-          "team_name": "希洪竞技",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 1,
-          "ga": 3,
-          "gd": -2,
-          "points": 3
+          "team_name": "赫塔菲",
+          "played": 15,
+          "won": 4,
+          "drawn": 6,
+          "lost": 5,
+          "gf": 14,
+          "ga": 17,
+          "gd": -3,
+          "points": 18
         },
         {
           "position": 14,
-          "team_name": "皇家桑坦德竞技",
-          "played": 3,
-          "won": 0,
-          "drawn": 2,
-          "lost": 1,
-          "gf": 3,
-          "ga": 5,
-          "gd": -2,
-          "points": 2
+          "team_name": "西班牙人",
+          "played": 14,
+          "won": 5,
+          "drawn": 3,
+          "lost": 6,
+          "gf": 17,
+          "ga": 21,
+          "gd": -4,
+          "points": 18
         },
         {
           "position": 15,
-          "team_name": "巴拉多利德",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 1,
-          "ga": 2,
-          "gd": -1,
-          "points": 1
+          "team_name": "马拉加",
+          "played": 16,
+          "won": 3,
+          "drawn": 6,
+          "lost": 7,
+          "gf": 15,
+          "ga": 22,
+          "gd": -7,
+          "points": 15
         },
         {
           "position": 16,
-          "team_name": "皇家西斯帕里斯",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 2,
-          "ga": 4,
-          "gd": -2,
-          "points": 1
+          "team_name": "巴列卡诺",
+          "played": 15,
+          "won": 3,
+          "drawn": 4,
+          "lost": 8,
+          "gf": 9,
+          "ga": 16,
+          "gd": -7,
+          "points": 13
         },
         {
           "position": 17,
-          "team_name": "赫罗纳",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 2,
-          "ga": 4,
-          "gd": -2,
-          "points": 1
+          "team_name": "拉科鲁尼亚",
+          "played": 15,
+          "won": 2,
+          "drawn": 6,
+          "lost": 7,
+          "gf": 9,
+          "ga": 22,
+          "gd": -13,
+          "points": 12
         },
         {
           "position": 18,
-          "team_name": "拉科鲁尼亚",
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 1,
-          "ga": 3,
-          "gd": -2,
-          "points": 0,
+          "team_name": "潘普洛纳竞技",
+          "played": 15,
+          "won": 2,
+          "drawn": 4,
+          "lost": 9,
+          "gf": 8,
+          "ga": 20,
+          "gd": -12,
+          "points": 10,
           "note": "降级区"
         },
         {
           "position": 19,
-          "team_name": "阿拉维斯",
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 3,
-          "ga": 6,
-          "gd": -3,
-          "points": 0,
+          "team_name": "埃尔切",
+          "played": 15,
+          "won": 2,
+          "drawn": 3,
+          "lost": 10,
+          "gf": 7,
+          "ga": 21,
+          "gd": -14,
+          "points": 9,
           "note": "降级区"
         },
         {
           "position": 20,
-          "team_name": "皇家圣塞瓦斯蒂安",
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 1,
-          "ga": 4,
-          "gd": -3,
-          "points": 0,
+          "team_name": "布尔戈斯",
+          "played": 16,
+          "won": 1,
+          "drawn": 5,
+          "lost": 10,
+          "gf": 16,
+          "ga": 26,
+          "gd": -10,
+          "points": 8,
           "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
-          "player": "Julián Álvarez",
-          "team": "马德里竞技",
-          "goals": 3,
+          "player": "Kylian Mbappé",
+          "team": "皇家马德里",
+          "goals": 11,
           "penalties": 0
         },
         {
           "rank": 2,
-          "player": "Ante Budimir",
-          "team": "潘普洛纳竞技",
-          "goals": 3,
-          "penalties": 2
+          "player": "Abel Ruiz",
+          "team": "赫罗纳",
+          "goals": 9,
+          "penalties": 1
         },
         {
           "rank": 3,
-          "player": "Hugo Duro",
-          "team": "瓦伦西亚",
-          "goals": 2,
+          "player": "Raphinha",
+          "team": "巴塞罗那",
+          "goals": 8,
           "penalties": 0
         },
         {
           "rank": 4,
-          "player": "Raphinha",
-          "team": "巴塞罗那",
-          "goals": 2,
-          "penalties": 0
+          "player": "Cucho Hernández",
+          "team": "皇家西斯帕里斯",
+          "goals": 8,
+          "penalties": 3
         },
         {
           "rank": 5,
-          "player": "Vinícius Júnior",
-          "team": "皇家马德里",
-          "goals": 2,
+          "player": "Umar Sadiq",
+          "team": "瓦伦西亚",
+          "goals": 7,
           "penalties": 0
         },
         {
           "rank": 6,
-          "player": "Íñigo Vicente",
-          "team": "皇家桑坦德竞技",
-          "goals": 2,
-          "penalties": 0
+          "player": "Jon Karrikaburu",
+          "team": "布尔戈斯",
+          "goals": 7,
+          "penalties": 2
         },
         {
           "rank": 7,
-          "player": "Roberto Fernández",
-          "team": "西班牙人",
-          "goals": 2,
+          "player": "Yan Diomandé",
+          "team": "皇家马德里",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 8,
-          "player": "Filip Ugrinić",
-          "team": "西班牙人",
-          "goals": 2,
-          "penalties": 1
+          "player": "Alexander Sørloth",
+          "team": "皇家圣塞瓦斯蒂安",
+          "goals": 6,
+          "penalties": 0
         },
         {
           "rank": 9,
-          "player": "Lamine Yamal",
-          "team": "巴塞罗那",
-          "goals": 2,
+          "player": "Vinícius Júnior",
+          "team": "皇家马德里",
+          "goals": 6,
           "penalties": 1
         },
         {
           "rank": 10,
-          "player": "Kang-In Lee",
+          "player": "Julián Álvarez",
           "team": "马德里竞技",
-          "goals": 1,
-          "penalties": 0
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 11,
-          "player": "Yan Diomandé",
-          "team": "皇家马德里",
-          "goals": 1,
-          "penalties": 0
+          "player": "Chupete",
+          "team": "马拉加",
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 12,
-          "player": "Jayden Oosterwolde",
-          "team": "潘普洛纳竞技",
-          "goals": 1,
-          "penalties": 0
+          "player": "Manex Lozano",
+          "team": "毕尔巴鄂",
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 13,
-          "player": "Abel Ruiz",
-          "team": "赫罗纳",
-          "goals": 1,
+          "player": "Aron Dønnum",
+          "team": "塞维利亚",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 14,
-          "player": "Oihan Sancet",
-          "team": "毕尔巴鄂",
-          "goals": 1,
+          "player": "Roberto Fernández",
+          "team": "西班牙人",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 15,
-          "player": "Alberto Moleiro",
-          "team": "比利亚雷尔",
-          "goals": 1,
+          "player": "Joel Pohjanpalo",
+          "team": "希洪竞技",
+          "goals": 5,
           "penalties": 0
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "Hugo Duro",
-          "team": "瓦伦西亚",
-          "assists": 2
+          "player": "Yan Diomandé",
+          "team": "皇家马德里",
+          "assists": 5
         },
         {
           "rank": 2,
-          "player": "Kang-In Lee",
-          "team": "马德里竞技",
-          "assists": 2
+          "player": "Aron Dønnum",
+          "team": "塞维利亚",
+          "assists": 5
         },
         {
           "rank": 3,
-          "player": "Yan Diomandé",
-          "team": "皇家马德里",
-          "assists": 2
+          "player": "Andreas Nibe",
+          "team": "瓦伦西亚",
+          "assists": 5
         },
         {
           "rank": 4,
-          "player": "Aleix Febas",
-          "team": "维戈塞尔塔",
-          "assists": 2
+          "player": "Lamine Yamal",
+          "team": "巴塞罗那",
+          "assists": 4
         },
         {
           "rank": 5,
-          "player": "Iván Martín",
-          "team": "皇家桑坦德竞技",
-          "assists": 2
+          "player": "Beñat Turrientes",
+          "team": "皇家圣塞瓦斯蒂安",
+          "assists": 4
         },
         {
           "rank": 6,
-          "player": "Ilaix Moriba",
-          "team": "维戈塞尔塔",
-          "assists": 2
+          "player": "Mikel Jauregizar",
+          "team": "毕尔巴鄂",
+          "assists": 4
         },
         {
           "rank": 7,
-          "player": "Filip Ugrinić",
-          "team": "西班牙人",
-          "assists": 1
+          "player": "Damián",
+          "team": "维戈塞尔塔",
+          "assists": 4
         },
         {
           "rank": 8,
-          "player": "Lamine Yamal",
-          "team": "巴塞罗那",
-          "assists": 1
+          "player": "Jude Bellingham",
+          "team": "皇家马德里",
+          "assists": 4
         },
         {
           "rank": 9,
-          "player": "Jayden Oosterwolde",
-          "team": "潘普洛纳竞技",
-          "assists": 1
+          "player": "Marc Roca",
+          "team": "皇家西斯帕里斯",
+          "assists": 4
         },
         {
           "rank": 10,
-          "player": "Abel Ruiz",
-          "team": "赫罗纳",
-          "assists": 1
+          "player": "Kylian Mbappé",
+          "team": "皇家马德里",
+          "assists": 3
         },
         {
           "rank": 11,
-          "player": "Oihan Sancet",
-          "team": "毕尔巴鄂",
-          "assists": 1
+          "player": "Alexander Sørloth",
+          "team": "皇家圣塞瓦斯蒂安",
+          "assists": 3
         },
         {
           "rank": 12,
-          "player": "Alberto Moleiro",
-          "team": "比利亚雷尔",
-          "assists": 1
+          "player": "Roberto Fernández",
+          "team": "西班牙人",
+          "assists": 3
         },
         {
           "rank": 13,
-          "player": "Ilias Akhomach",
-          "team": "比利亚雷尔",
-          "assists": 1
+          "player": "Álex Baena",
+          "team": "马德里竞技",
+          "assists": 3
         },
         {
           "rank": 14,
-          "player": "Pathé Ciss",
-          "team": "瓦勒卡诺",
-          "assists": 1
+          "player": "Álvaro Fidalgo",
+          "team": "皇家西斯帕里斯",
+          "assists": 3
         },
         {
           "rank": 15,
-          "player": "Jude Bellingham",
-          "team": "皇家马德里",
-          "assists": 1
+          "player": "Santi Comesaña",
+          "team": "比利亚雷尔",
+          "assists": 3
         }
       ],
       "transfers": [
@@ -2530,324 +2530,454 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2025/26 赛季",
-      "round_info": "第 38 轮 赛季收官",
+      "season": "2028/29 赛季",
+      "round_info": "第 13 轮 · 罗马 31分领跑",
       "table": [
         {
           "position": 1,
-          "team_name": "国际米兰",
-          "played": 38,
-          "won": 29,
-          "drawn": 7,
+          "team_name": "罗马",
+          "played": 13,
+          "won": 10,
+          "drawn": 1,
           "lost": 2,
-          "gf": 89,
-          "ga": 22,
-          "gd": 67,
-          "points": 94,
-          "note": "意甲冠军 · 欧冠正赛"
+          "gf": 27,
+          "ga": 8,
+          "gd": 19,
+          "points": 31,
+          "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "AC米兰",
-          "played": 38,
-          "won": 22,
-          "drawn": 9,
-          "lost": 7,
-          "gf": 76,
-          "ga": 49,
-          "gd": 27,
-          "points": 75,
-          "note": "欧冠正赛"
+          "team_name": "国际米兰",
+          "played": 13,
+          "won": 10,
+          "drawn": 1,
+          "lost": 2,
+          "gf": 20,
+          "ga": 9,
+          "gd": 11,
+          "points": 31,
+          "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "尤文图斯",
-          "played": 38,
-          "won": 19,
-          "drawn": 14,
-          "lost": 5,
-          "gf": 54,
-          "ga": 31,
-          "gd": 23,
-          "points": 71,
-          "note": "欧冠正赛"
+          "team_name": "AC米兰",
+          "played": 13,
+          "won": 9,
+          "drawn": 2,
+          "lost": 2,
+          "gf": 20,
+          "ga": 8,
+          "gd": 12,
+          "points": 29,
+          "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "亚特兰大",
-          "played": 38,
-          "won": 21,
-          "drawn": 6,
-          "lost": 11,
-          "gf": 72,
-          "ga": 42,
-          "gd": 30,
-          "points": 69,
-          "note": "欧冠正赛"
+          "team_name": "尤文图斯",
+          "played": 13,
+          "won": 7,
+          "drawn": 3,
+          "lost": 3,
+          "gf": 24,
+          "ga": 13,
+          "gd": 11,
+          "points": 24,
+          "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "博洛尼亚",
-          "played": 38,
-          "won": 18,
-          "drawn": 14,
-          "lost": 6,
-          "gf": 54,
-          "ga": 32,
-          "gd": 22,
-          "points": 68,
-          "note": "欧冠正赛 (意甲欧战红利)"
+          "team_name": "科莫1907",
+          "played": 12,
+          "won": 6,
+          "drawn": 5,
+          "lost": 1,
+          "gf": 16,
+          "ga": 10,
+          "gd": 6,
+          "points": 23
         },
         {
           "position": 6,
-          "team_name": "罗马",
-          "played": 38,
-          "won": 18,
-          "drawn": 9,
-          "lost": 11,
-          "gf": 65,
-          "ga": 46,
-          "gd": 19,
-          "points": 63,
-          "note": "欧联正赛"
+          "team_name": "帕耳忒诺珀",
+          "played": 12,
+          "won": 7,
+          "drawn": 0,
+          "lost": 5,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 21
         },
         {
           "position": 7,
           "team_name": "拉齐奥",
-          "played": 38,
-          "won": 18,
-          "drawn": 7,
-          "lost": 13,
-          "gf": 49,
-          "ga": 39,
-          "gd": 10,
-          "points": 61,
-          "note": "欧联正赛"
+          "played": 12,
+          "won": 6,
+          "drawn": 2,
+          "lost": 4,
+          "gf": 13,
+          "ga": 9,
+          "gd": 4,
+          "points": 20
         },
         {
           "position": 8,
-          "team_name": "佛罗伦萨",
-          "played": 38,
-          "won": 17,
-          "drawn": 9,
-          "lost": 12,
-          "gf": 61,
-          "ga": 46,
-          "gd": 15,
-          "points": 60,
-          "note": "欧协联附加赛"
+          "team_name": "卡利亚里",
+          "played": 13,
+          "won": 6,
+          "drawn": 1,
+          "lost": 6,
+          "gf": 16,
+          "ga": 17,
+          "gd": -1,
+          "points": 19
         },
         {
           "position": 9,
-          "team_name": "都灵",
-          "played": 38,
-          "won": 13,
-          "drawn": 14,
-          "lost": 11,
-          "gf": 36,
-          "ga": 36,
+          "team_name": "桑普多利亚足球联盟俱乐部",
+          "played": 12,
+          "won": 5,
+          "drawn": 2,
+          "lost": 5,
+          "gf": 18,
+          "ga": 18,
           "gd": 0,
-          "points": 53
+          "points": 17
         },
         {
           "position": 10,
-          "team_name": "那不勒斯",
-          "played": 38,
-          "won": 13,
-          "drawn": 14,
-          "lost": 11,
-          "gf": 55,
-          "ga": 48,
-          "gd": 7,
-          "points": 53
+          "team_name": "乌迪内斯",
+          "played": 12,
+          "won": 4,
+          "drawn": 4,
+          "lost": 4,
+          "gf": 13,
+          "ga": 12,
+          "gd": 1,
+          "points": 16
         },
         {
           "position": 11,
-          "team_name": "热那亚",
-          "played": 38,
-          "won": 12,
-          "drawn": 13,
-          "lost": 13,
-          "gf": 45,
-          "ga": 45,
-          "gd": 0,
-          "points": 49
+          "team_name": "佛罗伦萨",
+          "played": 12,
+          "won": 4,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 13,
+          "ga": 16,
+          "gd": -3,
+          "points": 15
         },
         {
           "position": 12,
-          "team_name": "蒙扎",
-          "played": 38,
-          "won": 11,
-          "drawn": 12,
-          "lost": 15,
-          "gf": 39,
-          "ga": 51,
-          "gd": -12,
-          "points": 45
+          "team_name": "巴勒莫",
+          "played": 12,
+          "won": 4,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 12,
+          "ga": 14,
+          "gd": -2,
+          "points": 15
         },
         {
           "position": 13,
-          "team_name": "维罗纳",
-          "played": 38,
-          "won": 9,
-          "drawn": 11,
-          "lost": 18,
-          "gf": 38,
-          "ga": 51,
-          "gd": -13,
-          "points": 38
+          "team_name": "亚特兰大",
+          "played": 12,
+          "won": 4,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 13,
+          "ga": 14,
+          "gd": -1,
+          "points": 15
         },
         {
           "position": 14,
-          "team_name": "莱切",
-          "played": 38,
-          "won": 8,
-          "drawn": 14,
-          "lost": 16,
-          "gf": 32,
-          "ga": 54,
-          "gd": -22,
-          "points": 38
+          "team_name": "热那亚板球与",
+          "played": 12,
+          "won": 4,
+          "drawn": 2,
+          "lost": 6,
+          "gf": 11,
+          "ga": 12,
+          "gd": -1,
+          "points": 14
         },
         {
           "position": 15,
-          "team_name": "乌迪内斯",
-          "played": 38,
-          "won": 6,
-          "drawn": 19,
-          "lost": 13,
-          "gf": 37,
-          "ga": 53,
-          "gd": -16,
-          "points": 37
+          "team_name": "博洛尼亚1909",
+          "played": 12,
+          "won": 4,
+          "drawn": 2,
+          "lost": 6,
+          "gf": 12,
+          "ga": 14,
+          "gd": -2,
+          "points": 14
         },
         {
           "position": 16,
-          "team_name": "卡利亚里",
-          "played": 38,
-          "won": 8,
-          "drawn": 12,
-          "lost": 18,
-          "gf": 42,
-          "ga": 68,
-          "gd": -26,
-          "points": 36
+          "team_name": "萨索洛体育联盟",
+          "played": 13,
+          "won": 3,
+          "drawn": 2,
+          "lost": 8,
+          "gf": 9,
+          "ga": 20,
+          "gd": -11,
+          "points": 11
         },
         {
           "position": 17,
-          "team_name": "恩波利",
-          "played": 38,
-          "won": 9,
-          "drawn": 9,
-          "lost": 20,
-          "gf": 29,
-          "ga": 54,
-          "gd": -25,
-          "points": 36
+          "team_name": "莱切体育联盟",
+          "played": 12,
+          "won": 2,
+          "drawn": 4,
+          "lost": 6,
+          "gf": 10,
+          "ga": 13,
+          "gd": -3,
+          "points": 10
         },
         {
           "position": 18,
-          "team_name": "弗罗西诺内",
-          "played": 38,
-          "won": 8,
-          "drawn": 11,
-          "lost": 19,
-          "gf": 44,
-          "ga": 69,
-          "gd": -25,
-          "points": 35,
-          "note": "降入意乙"
+          "team_name": "帕尔马1913",
+          "played": 12,
+          "won": 2,
+          "drawn": 3,
+          "lost": 7,
+          "gf": 8,
+          "ga": 20,
+          "gd": -12,
+          "points": 9,
+          "note": "降级区"
         },
         {
           "position": 19,
-          "team_name": "萨索洛",
-          "played": 38,
-          "won": 7,
-          "drawn": 9,
-          "lost": 22,
-          "gf": 43,
-          "ga": 75,
-          "gd": -32,
-          "points": 30,
-          "note": "降入意乙"
+          "team_name": "维罗纳",
+          "played": 13,
+          "won": 2,
+          "drawn": 2,
+          "lost": 9,
+          "gf": 10,
+          "ga": 25,
+          "gd": -15,
+          "points": 8,
+          "note": "降级区"
         },
         {
           "position": 20,
-          "team_name": "萨勒尼塔纳",
-          "played": 38,
-          "won": 2,
-          "drawn": 11,
-          "lost": 25,
-          "gf": 32,
-          "ga": 81,
-          "gd": -49,
-          "points": 17,
-          "note": "降入意乙"
+          "team_name": "克雷莫纳体育联盟",
+          "played": 13,
+          "won": 1,
+          "drawn": 3,
+          "lost": 9,
+          "gf": 6,
+          "ga": 23,
+          "gd": -17,
+          "points": 6,
+          "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
-          "player": "劳塔罗·马丁内斯",
-          "team": "国际米兰",
-          "goals": 24,
-          "penalties": 2,
-          "matches": 33
+          "player": "Thiago Almada",
+          "team": "AS罗马",
+          "goals": 10,
+          "penalties": 2
         },
         {
           "rank": 2,
-          "player": "弗拉霍维奇",
-          "team": "尤文图斯",
-          "goals": 16,
-          "penalties": 2,
-          "matches": 33
+          "player": "Nicolò Tresoldi",
+          "team": "AC米兰",
+          "goals": 9,
+          "penalties": 0
         },
         {
           "rank": 3,
-          "player": "奥斯梅恩",
-          "team": "那不勒斯",
-          "goals": 15,
-          "penalties": 3,
-          "matches": 25
+          "player": "Gennaro Borrelli",
+          "team": "卡利亚里",
+          "goals": 9,
+          "penalties": 1
         },
         {
           "rank": 4,
-          "player": "吉鲁",
-          "team": "AC米兰",
-          "goals": 15,
-          "penalties": 4,
-          "matches": 35
+          "player": "Lautaro Martínez",
+          "team": "国际米兰",
+          "goals": 6,
+          "penalties": 0
         },
         {
           "rank": 5,
-          "player": "古德蒙德森",
+          "player": "Gonçalo Ramos",
+          "team": "AC米兰",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 6,
+          "player": "Marcus Thuram",
+          "team": "国际米兰",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "rank": 7,
+          "player": "Francesco Pio Esposito",
+          "team": "国际米兰",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "rank": 8,
+          "player": "Gaetano Oristanio",
+          "team": "乌迪内斯",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "rank": 9,
+          "player": "Amin Sarr",
           "team": "热那亚",
-          "goals": 14,
-          "penalties": 4,
-          "matches": 35
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "rank": 10,
+          "player": "Loïs Openda",
+          "team": "尤文图斯",
+          "goals": 5,
+          "penalties": 1
+        },
+        {
+          "rank": 11,
+          "player": "Isaac Romero",
+          "team": "科莫",
+          "goals": 5,
+          "penalties": 1
+        },
+        {
+          "rank": 12,
+          "player": "Riccardo Orsolini",
+          "team": "博洛尼亚",
+          "goals": 4,
+          "penalties": 0
+        },
+        {
+          "rank": 13,
+          "player": "Kenan Yıldız",
+          "team": "尤文图斯",
+          "goals": 4,
+          "penalties": 0
+        },
+        {
+          "rank": 14,
+          "player": "Mohammed Kudus",
+          "team": "帕耳忒诺珀",
+          "goals": 4,
+          "penalties": 0
+        },
+        {
+          "rank": 15,
+          "player": "Rodrigo Mora",
+          "team": "AS罗马",
+          "goals": 4,
+          "penalties": 0
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "迪巴拉",
-          "team": "罗马",
-          "assists": 9,
-          "matches": 28
+          "player": "Christ Inao Oulaï",
+          "team": "佛罗伦萨",
+          "assists": 5
         },
         {
           "rank": 2,
-          "player": "莱奥",
-          "team": "AC米兰",
-          "assists": 9,
-          "matches": 34
+          "player": "Riccardo Orsolini",
+          "team": "博洛尼亚",
+          "assists": 4
         },
         {
           "rank": 3,
-          "player": "姆希塔良",
+          "player": "Kenan Yıldız",
+          "team": "尤文图斯",
+          "assists": 4
+        },
+        {
+          "rank": 4,
+          "player": "Conor Gallagher",
+          "team": "佛罗伦萨",
+          "assists": 4
+        },
+        {
+          "rank": 5,
+          "player": "Matheus Nunes",
           "team": "国际米兰",
-          "assists": 8,
-          "matches": 36
+          "assists": 4
+        },
+        {
+          "rank": 6,
+          "player": "Matteo Prati",
+          "team": "AC米兰",
+          "assists": 4
+        },
+        {
+          "rank": 7,
+          "player": "Leonardo Mendicino",
+          "team": "桑普多利亚",
+          "assists": 4
+        },
+        {
+          "rank": 8,
+          "player": "Bence Dárdai",
+          "team": "卡利亚里",
+          "assists": 4
+        },
+        {
+          "rank": 9,
+          "player": "Mikael Egill Ellertsson",
+          "team": "热那亚",
+          "assists": 4
+        },
+        {
+          "rank": 10,
+          "player": "Carlos Baleba",
+          "team": "AS罗马",
+          "assists": 4
+        },
+        {
+          "rank": 11,
+          "player": "Alieu Fadera",
+          "team": "萨索洛",
+          "assists": 3
+        },
+        {
+          "rank": 12,
+          "player": "Matías Soulé",
+          "team": "AS罗马",
+          "assists": 3
+        },
+        {
+          "rank": 13,
+          "player": "Rasmus Højlund",
+          "team": "帕耳忒诺珀",
+          "assists": 3
+        },
+        {
+          "rank": 14,
+          "player": "Emanuele Valeri",
+          "team": "乌迪内斯",
+          "assists": 3
+        },
+        {
+          "rank": 15,
+          "player": "Giacomo Raspadori",
+          "team": "帕耳忒诺珀",
+          "assists": 3
         }
       ],
       "transfers": [
@@ -2870,6 +3000,466 @@
       ]
     },
     {
+      "key": "serie_b",
+      "name": "意大利乙级联赛 (意乙)",
+      "label": "意乙",
+      "short_name": "意乙",
+      "flag_icon": "circle-flags:it",
+      "group": "european",
+      "group_label": "欧洲主要联赛",
+      "has_live_data": true,
+      "season": "2028/29 赛季",
+      "round_info": "第 16 轮 战罢 · 威尼斯 13胜2平1负积41分 排名第1",
+      "table": [
+        {
+          "position": 1,
+          "team_name": "威尼斯",
+          "played": 16,
+          "won": 13,
+          "drawn": 2,
+          "lost": 1,
+          "gf": 53,
+          "ga": 9,
+          "gd": 44,
+          "points": 41,
+          "note": "榜首 / 冠军区"
+        },
+        {
+          "position": 2,
+          "team_name": "布雷西亚",
+          "played": 16,
+          "won": 9,
+          "drawn": 5,
+          "lost": 2,
+          "gf": 31,
+          "ga": 18,
+          "gd": 13,
+          "points": 32,
+          "note": "欧冠区"
+        },
+        {
+          "position": 3,
+          "team_name": "弗洛西诺内",
+          "played": 16,
+          "won": 8,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 22,
+          "ga": 24,
+          "gd": -2,
+          "points": 27,
+          "note": "欧冠区"
+        },
+        {
+          "position": 4,
+          "team_name": "比萨",
+          "played": 16,
+          "won": 7,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 27,
+          "ga": 12,
+          "gd": 15,
+          "points": 26,
+          "note": "欧冠区"
+        },
+        {
+          "position": 5,
+          "team_name": "南蒂罗尔",
+          "played": 16,
+          "won": 8,
+          "drawn": 2,
+          "lost": 6,
+          "gf": 19,
+          "ga": 17,
+          "gd": 2,
+          "points": 26
+        },
+        {
+          "position": 6,
+          "team_name": "卡坦扎罗1929",
+          "played": 16,
+          "won": 7,
+          "drawn": 4,
+          "lost": 5,
+          "gf": 29,
+          "ga": 25,
+          "gd": 4,
+          "points": 25
+        },
+        {
+          "position": 7,
+          "team_name": "切塞纳",
+          "played": 16,
+          "won": 7,
+          "drawn": 3,
+          "lost": 6,
+          "gf": 31,
+          "ga": 28,
+          "gd": 3,
+          "points": 24
+        },
+        {
+          "position": 8,
+          "team_name": "摩德纳2018有限责任公司",
+          "played": 16,
+          "won": 6,
+          "drawn": 6,
+          "lost": 4,
+          "gf": 25,
+          "ga": 19,
+          "gd": 6,
+          "points": 24
+        },
+        {
+          "position": 9,
+          "team_name": "雷吉亚纳",
+          "played": 16,
+          "won": 6,
+          "drawn": 6,
+          "lost": 4,
+          "gf": 22,
+          "ga": 16,
+          "gd": 6,
+          "points": 24
+        },
+        {
+          "position": 10,
+          "team_name": "斯佩齐亚",
+          "played": 16,
+          "won": 6,
+          "drawn": 5,
+          "lost": 5,
+          "gf": 23,
+          "ga": 23,
+          "gd": 0,
+          "points": 23
+        },
+        {
+          "position": 11,
+          "team_name": "阿韦利诺1912体育联合会",
+          "played": 16,
+          "won": 5,
+          "drawn": 7,
+          "lost": 4,
+          "gf": 23,
+          "ga": 22,
+          "gd": 1,
+          "points": 22
+        },
+        {
+          "position": 12,
+          "team_name": "都灵",
+          "played": 16,
+          "won": 5,
+          "drawn": 5,
+          "lost": 6,
+          "gf": 17,
+          "ga": 21,
+          "gd": -4,
+          "points": 20
+        },
+        {
+          "position": 13,
+          "team_name": "蒙扎",
+          "played": 16,
+          "won": 5,
+          "drawn": 4,
+          "lost": 7,
+          "gf": 17,
+          "ga": 24,
+          "gd": -7,
+          "points": 19
+        },
+        {
+          "position": 14,
+          "team_name": "亚特兰大",
+          "played": 16,
+          "won": 4,
+          "drawn": 6,
+          "lost": 6,
+          "gf": 13,
+          "ga": 21,
+          "gd": -8,
+          "points": 18
+        },
+        {
+          "position": 15,
+          "team_name": "国际米兰",
+          "played": 16,
+          "won": 5,
+          "drawn": 3,
+          "lost": 8,
+          "gf": 26,
+          "ga": 35,
+          "gd": -9,
+          "points": 18
+        },
+        {
+          "position": 16,
+          "team_name": "萨勒尼塔纳1919体育联盟",
+          "played": 16,
+          "won": 4,
+          "drawn": 5,
+          "lost": 7,
+          "gf": 17,
+          "ga": 23,
+          "gd": -6,
+          "points": 17
+        },
+        {
+          "position": 17,
+          "team_name": "佩斯卡拉德尔菲诺",
+          "played": 16,
+          "won": 3,
+          "drawn": 6,
+          "lost": 7,
+          "gf": 10,
+          "ga": 19,
+          "gd": -9,
+          "points": 15
+        },
+        {
+          "position": 18,
+          "team_name": "维琴察",
+          "played": 16,
+          "won": 4,
+          "drawn": 2,
+          "lost": 10,
+          "gf": 14,
+          "ga": 34,
+          "gd": -20,
+          "points": 14,
+          "note": "降级区"
+        },
+        {
+          "position": 19,
+          "team_name": "贝内文托",
+          "played": 16,
+          "won": 2,
+          "drawn": 5,
+          "lost": 9,
+          "gf": 15,
+          "ga": 26,
+          "gd": -11,
+          "points": 11,
+          "note": "降级区"
+        },
+        {
+          "position": 20,
+          "team_name": "曼托瓦1911",
+          "played": 16,
+          "won": 2,
+          "drawn": 4,
+          "lost": 10,
+          "gf": 10,
+          "ga": 28,
+          "gd": -18,
+          "points": 10,
+          "note": "降级区"
+        }
+      ],
+      "scorers": [
+        {
+          "rank": 1,
+          "player": "阿科尔·亚当斯",
+          "team": "威尼斯",
+          "goals": 16,
+          "penalties": 3
+        },
+        {
+          "rank": 2,
+          "player": "Valerio Crespi",
+          "team": "布雷西亚",
+          "goals": 13,
+          "penalties": 2
+        },
+        {
+          "rank": 3,
+          "player": "Frank Tsadjout",
+          "team": "US阿韦利诺",
+          "goals": 9,
+          "penalties": 0
+        },
+        {
+          "rank": 4,
+          "player": "Henrik Meister",
+          "team": "比萨",
+          "goals": 9,
+          "penalties": 0
+        },
+        {
+          "rank": 5,
+          "player": "Sergio Camello",
+          "team": "比萨",
+          "goals": 9,
+          "penalties": 2
+        },
+        {
+          "rank": 6,
+          "player": "马泰奥·特拉莫尼",
+          "team": "威尼斯",
+          "goals": 8,
+          "penalties": 0
+        },
+        {
+          "rank": 7,
+          "player": "俵积田晃太",
+          "team": "威尼斯",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 8,
+          "player": "路易斯·金特罗",
+          "team": "威尼斯",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 9,
+          "player": "Claudio Cassano",
+          "team": "卡坦扎罗",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 10,
+          "player": "Jaric Prat",
+          "team": "摩德纳F.C.",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 11,
+          "player": "Nikola Štulić",
+          "team": "都灵",
+          "goals": 7,
+          "penalties": 1
+        },
+        {
+          "rank": 12,
+          "player": "Tommaso Fumagalli",
+          "team": "切塞纳FC",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 13,
+          "player": "Niklas Pyyhtiä",
+          "team": "切塞纳FC",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 14,
+          "player": "Ali Jassim",
+          "team": "斯佩齐亚",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 15,
+          "player": "Oskar Zawada",
+          "team": "维琴察",
+          "goals": 6,
+          "penalties": 0
+        }
+      ],
+      "assists": [
+        {
+          "rank": 1,
+          "player": "俵积田晃太",
+          "team": "威尼斯",
+          "assists": 8
+        },
+        {
+          "rank": 2,
+          "player": "Samuel Giovane",
+          "team": "布雷西亚",
+          "assists": 7
+        },
+        {
+          "rank": 3,
+          "player": "马泰奥·特拉莫尼",
+          "team": "威尼斯",
+          "assists": 6
+        },
+        {
+          "rank": 4,
+          "player": "路易斯·金特罗",
+          "team": "威尼斯",
+          "assists": 6
+        },
+        {
+          "rank": 5,
+          "player": "Tommaso Fumagalli",
+          "team": "切塞纳FC",
+          "assists": 6
+        },
+        {
+          "rank": 6,
+          "player": "Costantino Favasuli",
+          "team": "卡坦扎罗",
+          "assists": 6
+        },
+        {
+          "rank": 7,
+          "player": "Mehdi Léris",
+          "team": "弗罗西诺内",
+          "assists": 6
+        },
+        {
+          "rank": 8,
+          "player": "John Yeboah",
+          "team": "比萨",
+          "assists": 6
+        },
+        {
+          "rank": 9,
+          "player": "沃伦·邦多",
+          "team": "威尼斯",
+          "assists": 6
+        },
+        {
+          "rank": 10,
+          "player": "Tommaso Biasci",
+          "team": "US阿韦利诺",
+          "assists": 5
+        },
+        {
+          "rank": 11,
+          "player": "Davide Del Sante",
+          "team": "斯佩齐亚",
+          "assists": 5
+        },
+        {
+          "rank": 12,
+          "player": "Stredair Appuah Owusu",
+          "team": "布雷西亚",
+          "assists": 5
+        },
+        {
+          "rank": 13,
+          "player": "Sergio Camello",
+          "team": "比萨",
+          "assists": 4
+        },
+        {
+          "rank": 14,
+          "player": "Alessandro Sersanti",
+          "team": "摩德纳F.C.",
+          "assists": 4
+        },
+        {
+          "rank": 15,
+          "player": "Agustín Álvarez",
+          "team": "斯佩齐亚",
+          "assists": 4
+        }
+      ]
+    },
+    {
       "key": "bundesliga",
       "name": "德国足球甲级联赛 (德甲)",
       "label": "德甲",
@@ -2878,430 +3468,430 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2027/28 赛季",
-      "round_info": "第 2 轮 · 斯图加特 6分领跑",
+      "season": "2028/29 赛季",
+      "round_info": "第 15 轮 · 拜仁慕尼黑 33分领跑",
       "table": [
         {
           "position": 1,
-          "team_name": "斯图加特",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 3,
-          "ga": 1,
-          "gd": 2,
-          "points": 6,
+          "team_name": "拜仁慕尼黑",
+          "played": 14,
+          "won": 10,
+          "drawn": 3,
+          "lost": 1,
+          "gf": 29,
+          "ga": 4,
+          "gd": 25,
+          "points": 33,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "云达不莱梅",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 2,
-          "ga": 0,
-          "gd": 2,
-          "points": 6,
+          "team_name": "斯图加特",
+          "played": 14,
+          "won": 9,
+          "drawn": 2,
+          "lost": 3,
+          "gf": 19,
+          "ga": 12,
+          "gd": 7,
+          "points": 29,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "拜耳04勒沃库森",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 2,
-          "ga": 0,
-          "gd": 2,
-          "points": 6,
+          "team_name": "法兰克福",
+          "played": 14,
+          "won": 7,
+          "drawn": 4,
+          "lost": 3,
+          "gf": 25,
+          "ga": 16,
+          "gd": 9,
+          "points": 25,
           "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "多特蒙德普",
-          "played": 2,
-          "won": 1,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 3,
-          "ga": 0,
-          "gd": 3,
-          "points": 4,
+          "team_name": "霍芬海姆1899体操与体育协会",
+          "played": 14,
+          "won": 7,
+          "drawn": 3,
+          "lost": 4,
+          "gf": 16,
+          "ga": 10,
+          "gd": 6,
+          "points": 24,
           "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "莱比锡红牛",
-          "played": 2,
-          "won": 1,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 2,
-          "ga": 1,
-          "gd": 1,
-          "points": 4
+          "team_name": "多特蒙德普",
+          "played": 14,
+          "won": 7,
+          "drawn": 3,
+          "lost": 4,
+          "gf": 16,
+          "ga": 12,
+          "gd": 4,
+          "points": 24
         },
         {
           "position": 6,
-          "team_name": "凯泽斯劳滕第一",
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 3,
-          "ga": 0,
-          "gd": 3,
-          "points": 3
+          "team_name": "莱比锡红牛",
+          "played": 13,
+          "won": 6,
+          "drawn": 4,
+          "lost": 3,
+          "gf": 17,
+          "ga": 10,
+          "gd": 7,
+          "points": 22
         },
         {
           "position": 7,
-          "team_name": "美因茨05第一",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 2,
-          "ga": 2,
+          "team_name": "奥格斯堡",
+          "played": 14,
+          "won": 6,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 16,
+          "ga": 16,
           "gd": 0,
-          "points": 3
+          "points": 21
         },
         {
           "position": 8,
           "team_name": "弗赖堡",
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 1,
-          "ga": 1,
-          "gd": 0,
-          "points": 3
+          "played": 14,
+          "won": 6,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 12,
+          "ga": 17,
+          "gd": -5,
+          "points": 21
         },
         {
           "position": 9,
-          "team_name": "科隆第一",
-          "played": 2,
-          "won": 0,
-          "drawn": 2,
-          "lost": 0,
-          "gf": 0,
-          "ga": 0,
-          "gd": 0,
-          "points": 2
+          "team_name": "云达不莱梅",
+          "played": 14,
+          "won": 5,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 20,
+          "ga": 17,
+          "gd": 3,
+          "points": 20
         },
         {
           "position": 10,
-          "team_name": "门兴格拉德巴赫",
-          "played": 2,
-          "won": 0,
-          "drawn": 2,
-          "lost": 0,
-          "gf": 0,
-          "ga": 0,
+          "team_name": "拜耳04勒沃库森",
+          "played": 15,
+          "won": 5,
+          "drawn": 5,
+          "lost": 5,
+          "gf": 18,
+          "ga": 18,
           "gd": 0,
-          "points": 2
+          "points": 20
         },
         {
           "position": 11,
-          "team_name": "拜仁慕尼黑",
-          "played": 1,
-          "won": 0,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 1,
-          "ga": 1,
-          "gd": 0,
-          "points": 1
+          "team_name": "荷尔斯泰因基尔",
+          "played": 14,
+          "won": 5,
+          "drawn": 4,
+          "lost": 5,
+          "gf": 19,
+          "ga": 21,
+          "gd": -2,
+          "points": 19
         },
         {
           "position": 12,
-          "team_name": "霍芬海姆1899体操与体育协会",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 1,
-          "ga": 2,
-          "gd": -1,
-          "points": 1
+          "team_name": "汉堡",
+          "played": 14,
+          "won": 4,
+          "drawn": 4,
+          "lost": 6,
+          "gf": 15,
+          "ga": 18,
+          "gd": -3,
+          "points": 16
         },
         {
           "position": 13,
-          "team_name": "柏林赫塔",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 1,
-          "ga": 2,
-          "gd": -1,
-          "points": 1
+          "team_name": "门兴格拉德巴赫",
+          "played": 14,
+          "won": 3,
+          "drawn": 6,
+          "lost": 5,
+          "gf": 12,
+          "ga": 17,
+          "gd": -5,
+          "points": 15
         },
         {
           "position": 14,
-          "team_name": "荷尔斯泰因基尔",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 0,
-          "ga": 1,
-          "gd": -1,
-          "points": 1
+          "team_name": "凯泽斯劳滕第一",
+          "played": 14,
+          "won": 2,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 13,
+          "ga": 18,
+          "gd": -5,
+          "points": 13
         },
         {
           "position": 15,
-          "team_name": "法兰克福",
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 1,
-          "ga": 2,
-          "gd": -1,
-          "points": 0
+          "team_name": "科隆第一",
+          "played": 14,
+          "won": 2,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 10,
+          "ga": 16,
+          "gd": -6,
+          "points": 13
         },
         {
           "position": 16,
-          "team_name": "沃尔夫斯堡",
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 1,
-          "ga": 3,
-          "gd": -2,
-          "points": 0,
+          "team_name": "汉诺威96",
+          "played": 14,
+          "won": 1,
+          "drawn": 7,
+          "lost": 6,
+          "gf": 13,
+          "ga": 22,
+          "gd": -9,
+          "points": 10,
           "note": "降级区"
         },
         {
           "position": 17,
-          "team_name": "柏林联盟第一",
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 0,
-          "ga": 3,
-          "gd": -3,
-          "points": 0,
+          "team_name": "沃尔夫斯堡",
+          "played": 14,
+          "won": 2,
+          "drawn": 3,
+          "lost": 9,
+          "gf": 11,
+          "ga": 22,
+          "gd": -11,
+          "points": 9,
           "note": "降级区"
         },
         {
           "position": 18,
-          "team_name": "奥格斯堡",
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 0,
-          "ga": 4,
-          "gd": -4,
-          "points": 0,
+          "team_name": "美因茨05第一",
+          "played": 14,
+          "won": 1,
+          "drawn": 3,
+          "lost": 10,
+          "gf": 9,
+          "ga": 24,
+          "gd": -15,
+          "points": 6,
           "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
-          "player": "Maximilian Beier",
-          "team": "多特蒙德",
-          "goals": 2,
-          "penalties": 0
+          "player": "Jonathan Burkardt",
+          "team": "法兰克福",
+          "goals": 8,
+          "penalties": 2
         },
         {
           "rank": 2,
-          "player": "Vitor Roque",
-          "team": "拜耳04勒沃库森",
-          "goals": 2,
+          "player": "Nico Paz",
+          "team": "拜仁慕尼黑",
+          "goals": 7,
           "penalties": 0
         },
         {
           "rank": 3,
-          "player": "Otto Stange",
-          "team": "凯泽斯劳滕",
-          "goals": 2,
-          "penalties": 0
+          "player": "Maximilian Beier",
+          "team": "多特蒙德",
+          "goals": 7,
+          "penalties": 1
         },
         {
           "rank": 4,
-          "player": "Deniz Undav",
-          "team": "VfB斯图加特",
-          "goals": 1,
+          "player": "Igor Jesus",
+          "team": "云达不莱梅",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 5,
-          "player": "Santiago Pierotti",
-          "team": "法兰克福",
-          "goals": 1,
-          "penalties": 0
+          "player": "Bilal El Khannouss",
+          "team": "VfB斯图加特",
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 6,
-          "player": "Christoph Baumgartner",
-          "team": "莱比锡RB",
-          "goals": 1,
-          "penalties": 0
+          "player": "Ilyas Ansah",
+          "team": "TSG霍芬海姆",
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 7,
-          "player": "Samuel Mbangula",
-          "team": "云达不莱梅",
-          "goals": 1,
+          "player": "Luis Díaz",
+          "team": "拜仁慕尼黑",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 8,
-          "player": "Igor Jesus",
-          "team": "云达不莱梅",
-          "goals": 1,
-          "penalties": 0
+          "player": "Michael Olise",
+          "team": "拜仁慕尼黑",
+          "goals": 5,
+          "penalties": 1
         },
         {
           "rank": 9,
-          "player": "Sota Kawasaki",
-          "team": "美因茨05",
-          "goals": 1,
-          "penalties": 0
+          "player": "Shuto Machino",
+          "team": "FC奥格斯堡",
+          "goals": 5,
+          "penalties": 1
         },
         {
           "rank": 10,
-          "player": "Julian Ryerson",
-          "team": "多特蒙德",
-          "goals": 1,
+          "player": "Franck Honorat",
+          "team": "云达不莱梅",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 11,
-          "player": "Ermedin Demirović",
+          "player": "Jamie Leweling",
           "team": "VfB斯图加特",
-          "goals": 1,
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 12,
-          "player": "Luca Schuler",
-          "team": "柏林赫塔",
-          "goals": 1,
+          "player": "Thijs Dallinga",
+          "team": "科隆一队",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 13,
-          "player": "Merlin Röhl",
-          "team": "TSG霍芬海姆",
-          "goals": 1,
+          "player": "Assan Ouédraogo",
+          "team": "莱比锡RB",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 14,
-          "player": "Ransford Königsdörffer",
-          "team": "美因茨05",
-          "goals": 1,
+          "player": "Fraser Hornby",
+          "team": "沃尔夫斯堡",
+          "goals": 4,
           "penalties": 0
         },
         {
           "rank": 15,
-          "player": "Tom Bischof",
-          "team": "拜仁慕尼黑",
-          "goals": 1,
+          "player": "Moussa Diaby",
+          "team": "拜耳04勒沃库森",
+          "goals": 4,
           "penalties": 0
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "Deniz Undav",
-          "team": "VfB斯图加特",
-          "assists": 1
+          "player": "Nico Paz",
+          "team": "拜仁慕尼黑",
+          "assists": 8
         },
         {
           "rank": 2,
-          "player": "Josip Brekalo",
-          "team": "柏林赫塔",
-          "assists": 1
+          "player": "Can Uzun",
+          "team": "法兰克福",
+          "assists": 6
         },
         {
           "rank": 3,
-          "player": "Naatan Skyttä",
-          "team": "凯泽斯劳滕",
-          "assists": 1
+          "player": "Franck Honorat",
+          "team": "云达不莱梅",
+          "assists": 4
         },
         {
           "rank": 4,
-          "player": "Nicola Zalewski",
-          "team": "多特蒙德",
-          "assists": 1
+          "player": "Kasper Davidsen",
+          "team": "荷尔斯泰因基尔",
+          "assists": 4
         },
         {
           "rank": 5,
-          "player": "Aleix García",
-          "team": "拜耳04勒沃库森",
-          "assists": 1
+          "player": "Paul Joly",
+          "team": "凯泽斯劳滕",
+          "assists": 4
         },
         {
           "rank": 6,
-          "player": "Yukhym Konoplia",
-          "team": "美因茨05",
-          "assists": 1
+          "player": "Jan Thielmann",
+          "team": "FC奥格斯堡",
+          "assists": 4
         },
         {
           "rank": 7,
-          "player": "Juan David Cabal",
-          "team": "法兰克福",
-          "assists": 1
+          "player": "Joshua Kimmich",
+          "team": "拜仁慕尼黑",
+          "assists": 4
         },
         {
           "rank": 8,
-          "player": "Lucas Höler",
-          "team": "凯泽斯劳滕",
-          "assists": 1
+          "player": "Christos Mouzakitis",
+          "team": "莱比锡RB",
+          "assists": 4
         },
         {
           "rank": 9,
-          "player": "Robin Fellhauer",
+          "player": "Jamie Leweling",
           "team": "VfB斯图加特",
-          "assists": 1
+          "assists": 3
         },
         {
           "rank": 10,
-          "player": "Malik Tillman",
-          "team": "拜耳04勒沃库森",
-          "assists": 1
+          "player": "Andu Kelati",
+          "team": "荷尔斯泰因基尔",
+          "assists": 3
         },
         {
           "rank": 11,
-          "player": "Paul Nebel",
-          "team": "美因茨05",
-          "assists": 1
+          "player": "Ezechiel Banzuzi",
+          "team": "FC奥格斯堡",
+          "assists": 3
         },
         {
           "rank": 12,
-          "player": "Yannik Engelhardt",
-          "team": "VfB斯图加特",
-          "assists": 1
+          "player": "Yoshinori Yamaguchi",
+          "team": "云达不莱梅",
+          "assists": 3
         },
         {
           "rank": 13,
-          "player": "Philipp Sander",
-          "team": "云达不莱梅",
-          "assists": 1
+          "player": "Morten Frendrup",
+          "team": "法兰克福",
+          "assists": 3
         },
         {
           "rank": 14,
-          "player": "Antonio Nusa",
-          "team": "莱比锡RB",
-          "assists": 1
+          "player": "Jeff Chabot",
+          "team": "VfB斯图加特",
+          "assists": 3
         },
         {
           "rank": 15,
-          "player": "Patrice Čović",
-          "team": "云达不莱梅",
-          "assists": 1
+          "player": "Alexander Bernhardsson",
+          "team": "沃尔夫斯堡",
+          "assists": 3
         }
       ],
       "transfers": [
@@ -3332,230 +3922,230 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2027/28 赛季",
-      "round_info": "第 4 轮 · 奥林匹克里昂 12分领跑",
+      "season": "2028/29 赛季",
+      "round_info": "第 16 轮 · 巴黎圣日耳曼 46分领跑",
       "table": [
         {
           "position": 1,
-          "team_name": "奥林匹克里昂",
-          "played": 4,
-          "won": 4,
-          "drawn": 0,
+          "team_name": "巴黎圣日耳曼",
+          "played": 16,
+          "won": 15,
+          "drawn": 1,
           "lost": 0,
-          "gf": 6,
-          "ga": 1,
-          "gd": 5,
-          "points": 12,
+          "gf": 38,
+          "ga": 6,
+          "gd": 32,
+          "points": 46,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "巴黎圣日耳曼",
-          "played": 4,
-          "won": 3,
+          "team_name": "尼斯",
+          "played": 15,
+          "won": 12,
           "drawn": 0,
-          "lost": 1,
-          "gf": 9,
-          "ga": 2,
-          "gd": 7,
-          "points": 9,
+          "lost": 3,
+          "gf": 23,
+          "ga": 9,
+          "gd": 14,
+          "points": 36,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "斯特拉斯堡竞赛俱乐部",
-          "played": 3,
-          "won": 3,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 4,
-          "ga": 1,
-          "gd": 3,
-          "points": 9,
+          "team_name": "马赛奥林匹克",
+          "played": 15,
+          "won": 9,
+          "drawn": 3,
+          "lost": 3,
+          "gf": 25,
+          "ga": 13,
+          "gd": 12,
+          "points": 30,
           "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "里尔奥林匹克",
-          "played": 3,
-          "won": 2,
-          "drawn": 0,
-          "lost": 1,
-          "gf": 5,
-          "ga": 2,
-          "gd": 3,
-          "points": 6,
+          "team_name": "摩纳哥",
+          "played": 16,
+          "won": 8,
+          "drawn": 5,
+          "lost": 3,
+          "gf": 23,
+          "ga": 17,
+          "gd": 6,
+          "points": 29,
           "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "摩纳哥",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 4,
-          "ga": 1,
-          "gd": 3,
-          "points": 6
+          "team_name": "里尔奥林匹克",
+          "played": 16,
+          "won": 8,
+          "drawn": 4,
+          "lost": 4,
+          "gf": 26,
+          "ga": 19,
+          "gd": 7,
+          "points": 28
         },
         {
           "position": 6,
-          "team_name": "马赛奥林匹克",
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "gf": 2,
-          "ga": 0,
-          "gd": 2,
-          "points": 6
+          "team_name": "奥林匹克里昂",
+          "played": 16,
+          "won": 7,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 21,
+          "ga": 15,
+          "gd": 6,
+          "points": 26
         },
         {
           "position": 7,
-          "team_name": "昂热",
-          "played": 3,
-          "won": 1,
+          "team_name": "斯特拉斯堡竞赛俱乐部",
+          "played": 15,
+          "won": 7,
           "drawn": 2,
-          "lost": 0,
-          "gf": 2,
-          "ga": 1,
-          "gd": 1,
-          "points": 5
+          "lost": 6,
+          "gf": 23,
+          "ga": 20,
+          "gd": 3,
+          "points": 23
         },
         {
           "position": 8,
-          "team_name": "特鲁瓦",
-          "played": 2,
-          "won": 1,
-          "drawn": 1,
-          "lost": 0,
-          "gf": 2,
-          "ga": 1,
+          "team_name": "圣埃蒂安",
+          "played": 15,
+          "won": 6,
+          "drawn": 2,
+          "lost": 7,
+          "gf": 20,
+          "ga": 19,
           "gd": 1,
-          "points": 4
+          "points": 20
         },
         {
           "position": 9,
-          "team_name": "洛里昂",
-          "played": 3,
-          "won": 1,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 5,
-          "ga": 5,
-          "gd": 0,
-          "points": 4
+          "team_name": "雷恩",
+          "played": 16,
+          "won": 6,
+          "drawn": 2,
+          "lost": 8,
+          "gf": 14,
+          "ga": 20,
+          "gd": -6,
+          "points": 20
         },
         {
           "position": 10,
-          "team_name": "布雷斯特",
-          "played": 3,
-          "won": 1,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 3,
-          "ga": 3,
-          "gd": 0,
-          "points": 3
+          "team_name": "朗斯",
+          "played": 16,
+          "won": 4,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 16,
+          "ga": 15,
+          "gd": 1,
+          "points": 19
         },
         {
           "position": 11,
-          "team_name": "雷恩",
-          "played": 3,
-          "won": 1,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 3,
-          "ga": 4,
-          "gd": -1,
-          "points": 3
+          "team_name": "布雷斯特",
+          "played": 15,
+          "won": 5,
+          "drawn": 3,
+          "lost": 7,
+          "gf": 18,
+          "ga": 21,
+          "gd": -3,
+          "points": 18
         },
         {
           "position": 12,
-          "team_name": "朗斯",
-          "played": 3,
-          "won": 1,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 3,
-          "ga": 6,
-          "gd": -3,
-          "points": 3
+          "team_name": "图卢兹",
+          "played": 15,
+          "won": 5,
+          "drawn": 2,
+          "lost": 8,
+          "gf": 10,
+          "ga": 18,
+          "gd": -8,
+          "points": 17
         },
         {
           "position": 13,
-          "team_name": "尼斯",
-          "played": 4,
-          "won": 1,
-          "drawn": 0,
-          "lost": 3,
-          "gf": 2,
-          "ga": 6,
-          "gd": -4,
-          "points": 3
+          "team_name": "巴黎",
+          "played": 15,
+          "won": 5,
+          "drawn": 1,
+          "lost": 9,
+          "gf": 17,
+          "ga": 22,
+          "gd": -5,
+          "points": 16
         },
         {
           "position": 14,
-          "team_name": "兰斯",
-          "played": 3,
-          "won": 0,
-          "drawn": 1,
-          "lost": 2,
-          "gf": 4,
-          "ga": 6,
-          "gd": -2,
-          "points": 1
+          "team_name": "昂热",
+          "played": 16,
+          "won": 4,
+          "drawn": 3,
+          "lost": 9,
+          "gf": 13,
+          "ga": 27,
+          "gd": -14,
+          "points": 15
         },
         {
           "position": 15,
-          "team_name": "勒阿弗尔",
-          "played": 2,
-          "won": 0,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 0,
-          "ga": 2,
-          "gd": -2,
-          "points": 1
+          "team_name": "兰斯",
+          "played": 15,
+          "won": 3,
+          "drawn": 5,
+          "lost": 7,
+          "gf": 12,
+          "ga": 18,
+          "gd": -6,
+          "points": 14
         },
         {
           "position": 16,
-          "team_name": "巴黎",
-          "played": 3,
-          "won": 0,
+          "team_name": "南特",
+          "played": 15,
+          "won": 4,
           "drawn": 1,
-          "lost": 2,
-          "gf": 4,
-          "ga": 7,
-          "gd": -3,
-          "points": 1,
+          "lost": 10,
+          "gf": 12,
+          "ga": 25,
+          "gd": -13,
+          "points": 13,
           "note": "降级区"
         },
         {
           "position": 17,
-          "team_name": "欧塞尔",
-          "played": 4,
-          "won": 0,
-          "drawn": 1,
-          "lost": 3,
-          "gf": 2,
-          "ga": 8,
-          "gd": -6,
-          "points": 1,
+          "team_name": "勒阿弗尔",
+          "played": 16,
+          "won": 3,
+          "drawn": 3,
+          "lost": 10,
+          "gf": 10,
+          "ga": 23,
+          "gd": -13,
+          "points": 12,
           "note": "降级区"
         },
         {
           "position": 18,
-          "team_name": "圣埃蒂安",
-          "played": 3,
-          "won": 0,
-          "drawn": 0,
-          "lost": 3,
-          "gf": 0,
-          "ga": 4,
-          "gd": -4,
-          "points": 0,
+          "team_name": "洛里昂",
+          "played": 15,
+          "won": 3,
+          "drawn": 1,
+          "lost": 11,
+          "gf": 8,
+          "ga": 22,
+          "gd": -14,
+          "points": 10,
           "note": "降级区"
         }
       ],
@@ -3564,198 +4154,198 @@
           "rank": 1,
           "player": "Bukayo Saka",
           "team": "巴黎圣日耳曼",
-          "goals": 4,
-          "penalties": 0
+          "goals": 9,
+          "penalties": 1
         },
         {
           "rank": 2,
-          "player": "Kasper Dolberg",
-          "team": "里昂",
-          "goals": 4,
+          "player": "Joaquín Panichelli",
+          "team": "RC斯特拉斯堡",
+          "goals": 8,
           "penalties": 0
         },
         {
           "rank": 3,
-          "player": "Ousmane Dembélé",
+          "player": "Erling Haaland",
           "team": "巴黎圣日耳曼",
-          "goals": 3,
-          "penalties": 0
+          "goals": 8,
+          "penalties": 1
         },
         {
           "rank": 4,
-          "player": "Álex Calatrava",
-          "team": "RC朗斯",
-          "goals": 2,
-          "penalties": 0
+          "player": "Folarin Balogun",
+          "team": "AS摩纳哥",
+          "goals": 8,
+          "penalties": 1
         },
         {
           "rank": 5,
-          "player": "Timothy Weah",
+          "player": "Amine Gouiri",
           "team": "马赛",
-          "goals": 2,
-          "penalties": 0
+          "goals": 8,
+          "penalties": 2
         },
         {
           "rank": 6,
-          "player": "Victor Hugo",
-          "team": "FC洛里昂",
-          "goals": 2,
+          "player": "Jackson Muleka",
+          "team": "圣埃蒂安",
+          "goals": 7,
           "penalties": 0
         },
         {
           "rank": 7,
-          "player": "Marius Broholm",
-          "team": "里尔SC",
-          "goals": 2,
-          "penalties": 0
+          "player": "Crysencio Summerville",
+          "team": "尼斯",
+          "goals": 7,
+          "penalties": 1
         },
         {
           "rank": 8,
-          "player": "Arthur Avom Ebong",
-          "team": "FC洛里昂",
-          "goals": 2,
+          "player": "José Manuel López",
+          "team": "马赛",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 9,
-          "player": "Lorenzo Colombo",
-          "team": "RC斯特拉斯堡",
-          "goals": 2,
-          "penalties": 1
+          "player": "Mama Baldé",
+          "team": "布雷斯特",
+          "goals": 6,
+          "penalties": 0
         },
         {
           "rank": 10,
-          "player": "Lassine Sinayoko",
-          "team": "巴黎FC",
-          "goals": 2,
-          "penalties": 1
+          "player": "Ousmane Dembélé",
+          "team": "巴黎圣日耳曼",
+          "goals": 6,
+          "penalties": 0
         },
         {
           "rank": 11,
-          "player": "Romeo Vermant",
-          "team": "布雷斯特",
-          "goals": 2,
-          "penalties": 1
+          "player": "Kasper Dolberg",
+          "team": "里昂",
+          "goals": 6,
+          "penalties": 0
         },
         {
           "rank": 12,
-          "player": "Ahmed Yasser Rayan",
-          "team": "布雷斯特",
-          "goals": 1,
+          "player": "Mao Hosoya",
+          "team": "巴黎FC",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 13,
-          "player": "Agustín Canobbio",
-          "team": "里昂",
-          "goals": 1,
+          "player": "Esteban Lepaul",
+          "team": "雷恩",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 14,
-          "player": "Lion Lauberbach",
-          "team": "FC洛里昂",
-          "goals": 1,
-          "penalties": 0
+          "player": "Marius Broholm",
+          "team": "里尔SC",
+          "goals": 6,
+          "penalties": 1
         },
         {
           "rank": 15,
-          "player": "Stanis Idumbo",
-          "team": "AS摩纳哥",
-          "goals": 1,
+          "player": "Sam Amo-Ameyaw",
+          "team": "RC斯特拉斯堡",
+          "goals": 5,
           "penalties": 0
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "Martin Ødegaard",
-          "team": "巴黎圣日耳曼",
-          "assists": 3
+          "player": "Hákon Arnar Haraldsson",
+          "team": "里尔SC",
+          "assists": 7
         },
         {
           "rank": 2,
-          "player": "Tanner Tessmann",
-          "team": "里昂",
-          "assists": 3
+          "player": "Yusuf Yazıcı",
+          "team": "布雷斯特",
+          "assists": 6
         },
         {
           "rank": 3,
-          "player": "Bukayo Saka",
-          "team": "巴黎圣日耳曼",
-          "assists": 2
+          "player": "Pierre Ekwah",
+          "team": "圣埃蒂安",
+          "assists": 6
         },
         {
           "rank": 4,
-          "player": "Mandela Keita",
+          "player": "Ngal'Ayel Mukau",
           "team": "里尔SC",
-          "assists": 2
+          "assists": 6
         },
         {
           "rank": 5,
-          "player": "Abdou Harroui",
-          "team": "兰斯",
-          "assists": 2
+          "player": "Erling Haaland",
+          "team": "巴黎圣日耳曼",
+          "assists": 5
         },
         {
           "rank": 6,
-          "player": "Oussama El Azzouzi",
-          "team": "FC洛里昂",
-          "assists": 2
+          "player": "Maxime Lopez",
+          "team": "巴黎FC",
+          "assists": 5
         },
         {
           "rank": 7,
-          "player": "Mao Hosoya",
-          "team": "巴黎FC",
-          "assists": 2
+          "player": "Vitinha",
+          "team": "巴黎圣日耳曼",
+          "assists": 5
         },
         {
           "rank": 8,
-          "player": "Vitinha",
-          "team": "巴黎圣日耳曼",
-          "assists": 2
+          "player": "Amine Gouiri",
+          "team": "马赛",
+          "assists": 4
         },
         {
           "rank": 9,
-          "player": "Lorenzo Colombo",
+          "player": "Sam Amo-Ameyaw",
           "team": "RC斯特拉斯堡",
-          "assists": 1
+          "assists": 4
         },
         {
           "rank": 10,
-          "player": "Álex Calatrava",
-          "team": "RC朗斯",
-          "assists": 1
+          "player": "Mike Trésor",
+          "team": "圣埃蒂安",
+          "assists": 4
         },
         {
           "rank": 11,
-          "player": "Ahmed Yasser Rayan",
-          "team": "布雷斯特",
-          "assists": 1
+          "player": "David Brooks",
+          "team": "AS摩纳哥",
+          "assists": 4
         },
         {
           "rank": 12,
-          "player": "Agustín Canobbio",
-          "team": "里昂",
-          "assists": 1
+          "player": "Hicham Boudaoui",
+          "team": "尼斯",
+          "assists": 4
         },
         {
           "rank": 13,
-          "player": "Lion Lauberbach",
-          "team": "FC洛里昂",
-          "assists": 1
+          "player": "Bartosz Slisz",
+          "team": "巴黎FC",
+          "assists": 4
         },
         {
           "rank": 14,
-          "player": "Stanis Idumbo",
-          "team": "AS摩纳哥",
-          "assists": 1
+          "player": "Joaquín Panichelli",
+          "team": "RC斯特拉斯堡",
+          "assists": 3
         },
         {
           "rank": 15,
-          "player": "Mohamed Amoura",
-          "team": "里尔SC",
-          "assists": 1
+          "player": "Crysencio Summerville",
+          "team": "尼斯",
+          "assists": 3
         }
       ],
       "transfers": [
@@ -3778,406 +4368,406 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2027/28 赛季",
-      "round_info": "第 24 轮 · 山东泰山 51分领跑",
+      "season": "2028/29 赛季",
+      "round_info": "第 30 轮 · 北京国安 59分领跑",
       "table": [
         {
           "position": 1,
-          "team_name": "山东泰山",
-          "played": 24,
-          "won": 14,
-          "drawn": 9,
-          "lost": 1,
-          "gf": 35,
-          "ga": 17,
-          "gd": 18,
-          "points": 51,
+          "team_name": "北京国安",
+          "played": 30,
+          "won": 16,
+          "drawn": 11,
+          "lost": 3,
+          "gf": 47,
+          "ga": 26,
+          "gd": 21,
+          "points": 59,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "大连英博",
-          "played": 23,
+          "team_name": "浙江",
+          "played": 30,
           "won": 14,
-          "drawn": 6,
-          "lost": 3,
-          "gf": 39,
-          "ga": 19,
-          "gd": 20,
-          "points": 48,
+          "drawn": 9,
+          "lost": 7,
+          "gf": 41,
+          "ga": 29,
+          "gd": 12,
+          "points": 51,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "深圳青年人",
-          "played": 24,
-          "won": 12,
-          "drawn": 7,
-          "lost": 5,
-          "gf": 29,
-          "ga": 17,
-          "gd": 12,
-          "points": 43,
+          "team_name": "成都蓉城",
+          "played": 30,
+          "won": 13,
+          "drawn": 10,
+          "lost": 7,
+          "gf": 36,
+          "ga": 31,
+          "gd": 5,
+          "points": 49,
           "note": "欧冠区"
         },
         {
           "position": 4,
-          "team_name": "南通支云",
-          "played": 24,
-          "won": 9,
-          "drawn": 8,
+          "team_name": "上海海港",
+          "played": 30,
+          "won": 13,
+          "drawn": 10,
           "lost": 7,
-          "gf": 24,
-          "ga": 20,
-          "gd": 4,
-          "points": 35,
+          "gf": 50,
+          "ga": 38,
+          "gd": 12,
+          "points": 49,
           "note": "欧冠区"
         },
         {
           "position": 5,
-          "team_name": "广东广州豹",
-          "played": 24,
-          "won": 8,
-          "drawn": 9,
+          "team_name": "河南",
+          "played": 30,
+          "won": 13,
+          "drawn": 10,
           "lost": 7,
-          "gf": 22,
-          "ga": 21,
-          "gd": 1,
-          "points": 33
+          "gf": 44,
+          "ga": 30,
+          "gd": 14,
+          "points": 49
         },
         {
           "position": 6,
-          "team_name": "延边龙鼎",
-          "played": 24,
-          "won": 8,
-          "drawn": 8,
+          "team_name": "上海绿地申花",
+          "played": 30,
+          "won": 13,
+          "drawn": 9,
           "lost": 8,
-          "gf": 23,
-          "ga": 25,
-          "gd": -2,
-          "points": 32
+          "gf": 44,
+          "ga": 31,
+          "gd": 13,
+          "points": 48
         },
         {
           "position": 7,
-          "team_name": "梅州客家",
-          "played": 24,
-          "won": 8,
+          "team_name": "云南玉昆",
+          "played": 30,
+          "won": 12,
           "drawn": 8,
-          "lost": 8,
-          "gf": 26,
-          "ga": 24,
-          "gd": 2,
-          "points": 32
+          "lost": 10,
+          "gf": 56,
+          "ga": 44,
+          "gd": 12,
+          "points": 44
         },
         {
           "position": 8,
-          "team_name": "石家庄功夫",
-          "played": 24,
-          "won": 8,
-          "drawn": 7,
-          "lost": 9,
-          "gf": 22,
-          "ga": 22,
-          "gd": 0,
-          "points": 31
+          "team_name": "深圳新鹏城",
+          "played": 30,
+          "won": 10,
+          "drawn": 12,
+          "lost": 8,
+          "gf": 40,
+          "ga": 35,
+          "gd": 5,
+          "points": 42
         },
         {
           "position": 9,
-          "team_name": "贵州筑城",
-          "played": 23,
-          "won": 8,
-          "drawn": 6,
-          "lost": 9,
-          "gf": 26,
-          "ga": 28,
-          "gd": -2,
-          "points": 30
+          "team_name": "天津津门虎",
+          "played": 30,
+          "won": 10,
+          "drawn": 9,
+          "lost": 11,
+          "gf": 34,
+          "ga": 38,
+          "gd": -4,
+          "points": 39
         },
         {
           "position": 10,
-          "team_name": "江西定南赣联",
-          "played": 24,
-          "won": 8,
-          "drawn": 6,
-          "lost": 10,
-          "gf": 27,
-          "ga": 28,
-          "gd": -1,
-          "points": 30
+          "team_name": "武汉三镇",
+          "played": 30,
+          "won": 9,
+          "drawn": 10,
+          "lost": 11,
+          "gf": 42,
+          "ga": 38,
+          "gd": 4,
+          "points": 37
         },
         {
           "position": 11,
-          "team_name": "大连鲲城",
-          "played": 24,
-          "won": 6,
-          "drawn": 11,
-          "lost": 7,
-          "gf": 21,
-          "ga": 24,
-          "gd": -3,
-          "points": 29
+          "team_name": "青岛海牛",
+          "played": 30,
+          "won": 8,
+          "drawn": 12,
+          "lost": 10,
+          "gf": 38,
+          "ga": 37,
+          "gd": 1,
+          "points": 36
         },
         {
           "position": 12,
-          "team_name": "佛山南狮",
-          "played": 24,
-          "won": 8,
-          "drawn": 5,
-          "lost": 11,
-          "gf": 17,
-          "ga": 28,
-          "gd": -11,
-          "points": 29
+          "team_name": "长春亚泰",
+          "played": 30,
+          "won": 7,
+          "drawn": 14,
+          "lost": 9,
+          "gf": 27,
+          "ga": 34,
+          "gd": -7,
+          "points": 35
         },
         {
           "position": 13,
-          "team_name": "南京城市",
-          "played": 24,
-          "won": 6,
-          "drawn": 9,
-          "lost": 9,
-          "gf": 25,
-          "ga": 26,
-          "gd": -1,
-          "points": 27
+          "team_name": "山东泰山",
+          "played": 30,
+          "won": 7,
+          "drawn": 11,
+          "lost": 12,
+          "gf": 31,
+          "ga": 39,
+          "gd": -8,
+          "points": 32
         },
         {
           "position": 14,
-          "team_name": "苏州东吴",
-          "played": 24,
-          "won": 6,
-          "drawn": 7,
-          "lost": 11,
-          "gf": 26,
-          "ga": 31,
-          "gd": -5,
-          "points": 25,
+          "team_name": "陕西联合",
+          "played": 30,
+          "won": 7,
+          "drawn": 9,
+          "lost": 14,
+          "gf": 32,
+          "ga": 47,
+          "gd": -15,
+          "points": 30,
           "note": "降级区"
         },
         {
           "position": 15,
-          "team_name": "无锡吴钩",
-          "played": 23,
-          "won": 4,
-          "drawn": 7,
-          "lost": 12,
-          "gf": 17,
-          "ga": 32,
-          "gd": -15,
-          "points": 19,
+          "team_name": "大连英博",
+          "played": 30,
+          "won": 7,
+          "drawn": 2,
+          "lost": 21,
+          "gf": 22,
+          "ga": 58,
+          "gd": -36,
+          "points": 23,
           "note": "降级区"
         },
         {
           "position": 16,
-          "team_name": "山西崇德荣海",
-          "played": 23,
-          "won": 4,
-          "drawn": 5,
-          "lost": 14,
+          "team_name": "青岛西海岸",
+          "played": 30,
+          "won": 3,
+          "drawn": 10,
+          "lost": 17,
           "gf": 20,
-          "ga": 37,
-          "gd": -17,
-          "points": 17,
+          "ga": 49,
+          "gd": -29,
+          "points": 19,
           "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
-          "player": "Cryzan",
-          "team": "山东泰山",
-          "goals": 13,
-          "penalties": 1
+          "player": "Tobías Cervera",
+          "team": "浙江队",
+          "goals": 15,
+          "penalties": 2
         },
         {
           "rank": 2,
-          "player": "Cephas Malele",
-          "team": "大连英博",
-          "goals": 10,
-          "penalties": 1
+          "player": "Cléber",
+          "team": "云南玉昆",
+          "goals": 15,
+          "penalties": 6
         },
         {
           "rank": 3,
-          "player": "Erikys",
-          "team": "定南赣联",
-          "goals": 8,
-          "penalties": 1
+          "player": "Makhtar Guèye",
+          "team": "上海申花",
+          "goals": 13,
+          "penalties": 3
         },
         {
           "rank": 4,
-          "player": "Ma Chenghao",
-          "team": "梅州客家",
-          "goals": 7,
+          "player": "Santiago González",
+          "team": "青岛海牛",
+          "goals": 11,
           "penalties": 0
         },
         {
           "rank": 5,
-          "player": "Anifa",
-          "team": "石家庄功夫",
-          "goals": 7,
+          "player": "Yago Santiago",
+          "team": "河南队",
+          "goals": 11,
           "penalties": 0
         },
         {
           "rank": 6,
-          "player": "Sun Xipeng",
-          "team": "延边龙鼎",
-          "goals": 6,
+          "player": "Leonardo",
+          "team": "上海海港",
+          "goals": 11,
           "penalties": 0
         },
         {
           "rank": 7,
-          "player": "Huang Zhenfei",
-          "team": "延边龙鼎",
-          "goals": 6,
-          "penalties": 0
+          "player": "Jhonder Cádiz",
+          "team": "武汉三镇",
+          "goals": 11,
+          "penalties": 3
         },
         {
           "rank": 8,
-          "player": "Liang Weipeng",
-          "team": "贵州筑城",
-          "goals": 6,
-          "penalties": 0
+          "player": "Cryzan",
+          "team": "山东泰山",
+          "goals": 11,
+          "penalties": 5
         },
         {
           "rank": 9,
-          "player": "Ling Jie",
-          "team": "贵州筑城",
-          "goals": 6,
+          "player": "Oscar Maritu",
+          "team": "云南玉昆",
+          "goals": 10,
           "penalties": 0
         },
         {
           "rank": 10,
-          "player": "Xiang Zhang",
-          "team": "山东泰山",
-          "goals": 6,
+          "player": "Ryan Leijten",
+          "team": "上海申花",
+          "goals": 10,
           "penalties": 0
         },
         {
           "rank": 11,
-          "player": "Liu Guobo",
-          "team": "贵州筑城",
-          "goals": 5,
-          "penalties": 0
+          "player": "Astrit Selmani",
+          "team": "陕西联合",
+          "goals": 10,
+          "penalties": 2
         },
         {
           "rank": 12,
-          "player": "Yao Xuchen",
-          "team": "南京城市",
-          "goals": 5,
+          "player": "Fábio Abreu",
+          "team": "北京国安",
+          "goals": 9,
           "penalties": 0
         },
         {
           "rank": 13,
-          "player": "Yu Yao-hsing",
-          "team": "山西崇德荣海",
-          "goals": 5,
+          "player": "Abdul Aziz Yakubu",
+          "team": "上海海港",
+          "goals": 9,
           "penalties": 0
         },
         {
           "rank": 14,
-          "player": "Nino Noordanus",
-          "team": "无锡吴钩",
-          "goals": 5,
+          "player": "Zhang Yuning",
+          "team": "北京国安",
+          "goals": 8,
           "penalties": 0
         },
         {
           "rank": 15,
-          "player": "Chen Kerui",
-          "team": "南通支云",
-          "goals": 5,
-          "penalties": 0
+          "player": "Gabrielzinho",
+          "team": "上海海港",
+          "goals": 8,
+          "penalties": 1
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "Lei Wenjie",
-          "team": "大连鲲城",
-          "assists": 7
+          "player": "Óscar Melendo",
+          "team": "上海海港",
+          "assists": 9
         },
         {
           "rank": 2,
-          "player": "Joaquim Domingos",
-          "team": "延边龙鼎",
-          "assists": 7
+          "player": "Vicente Poggi",
+          "team": "上海申花",
+          "assists": 9
         },
         {
           "rank": 3,
-          "player": "Oskar Buur",
-          "team": "山东泰山",
-          "assists": 7
+          "player": "Boubacar Konté",
+          "team": "北京国安",
+          "assists": 9
         },
         {
           "rank": 4,
-          "player": "Robertinho",
-          "team": "南京城市",
-          "assists": 6
+          "player": "Xadas",
+          "team": "天津津门虎",
+          "assists": 8
         },
         {
           "rank": 5,
-          "player": "Zhong Haoran",
-          "team": "深圳青年人",
-          "assists": 6
+          "player": "John Hou Sæter",
+          "team": "云南玉昆",
+          "assists": 8
         },
         {
           "rank": 6,
-          "player": "Wang Sihan",
-          "team": "定南赣联",
-          "assists": 6
+          "player": "Lucas Ramos",
+          "team": "深圳新鹏城",
+          "assists": 8
         },
         {
           "rank": 7,
-          "player": "Tang Shi",
-          "team": "定南赣联",
-          "assists": 6
+          "player": "Lucas Soto",
+          "team": "浙江队",
+          "assists": 8
         },
         {
           "rank": 8,
-          "player": "Nicolae Stanciu",
+          "player": "Lucas Kal",
+          "team": "上海海港",
+          "assists": 8
+        },
+        {
+          "rank": 9,
+          "player": "Matheus Índio",
+          "team": "成都蓉城",
+          "assists": 8
+        },
+        {
+          "rank": 10,
+          "player": "Park Jin-Seob",
+          "team": "浙江队",
+          "assists": 8
+        },
+        {
+          "rank": 11,
+          "player": "Mateus Vital",
+          "team": "上海海港",
+          "assists": 7
+        },
+        {
+          "rank": 12,
+          "player": "Juan José Cardozo",
+          "team": "武汉三镇",
+          "assists": 7
+        },
+        {
+          "rank": 13,
+          "player": "Santiago González",
+          "team": "青岛海牛",
+          "assists": 6
+        },
+        {
+          "rank": 14,
+          "player": "Cephas Malele",
           "team": "大连英博",
           "assists": 6
         },
         {
-          "rank": 9,
-          "player": "Zhang Yudong",
-          "team": "石家庄功夫",
-          "assists": 6
-        },
-        {
-          "rank": 10,
-          "player": "Wu Wei",
-          "team": "贵州筑城",
-          "assists": 5
-        },
-        {
-          "rank": 11,
-          "player": "Guilherme Madruga",
-          "team": "山东泰山",
-          "assists": 5
-        },
-        {
-          "rank": 12,
-          "player": "Huang Ming",
-          "team": "梅州客家",
-          "assists": 5
-        },
-        {
-          "rank": 13,
-          "player": "Luo Hongbao",
-          "team": "梅州客家",
-          "assists": 5
-        },
-        {
-          "rank": 14,
-          "player": "Cryzan",
-          "team": "山东泰山",
-          "assists": 4
-        },
-        {
           "rank": 15,
-          "player": "Liu Guobo",
-          "team": "贵州筑城",
-          "assists": 4
+          "player": "Pedro Maranhão",
+          "team": "河南队",
+          "assists": 6
         }
       ],
       "transfers": [
@@ -4200,432 +4790,432 @@
       "group": "european",
       "group_label": "欧洲主要联赛",
       "has_live_data": true,
-      "season": "2027/28 赛季",
-      "round_info": "第 7 轮 战罢 · 奥波莱奥德拉 4胜0平2负积12分 排名第5",
+      "season": "2028/29 赛季",
+      "round_info": "第 19 轮 战罢 · 奥波莱奥德拉 8胜6平5负积30分 排名第3",
       "table": [
         {
           "position": 1,
           "team_name": "琴斯托霍瓦",
-          "played": 7,
-          "won": 5,
+          "played": 19,
+          "won": 14,
           "drawn": 1,
-          "lost": 1,
-          "gf": 13,
-          "ga": 9,
-          "gd": 4,
-          "points": 16,
+          "lost": 4,
+          "gf": 31,
+          "ga": 15,
+          "gd": 16,
+          "points": 43,
           "note": "直接升级区"
         },
         {
           "position": 2,
-          "team_name": "弗罗茨瓦夫西里西亚",
-          "played": 6,
-          "won": 4,
+          "team_name": "乔治罗尼亚比亚韦斯托克",
+          "played": 19,
+          "won": 12,
           "drawn": 2,
-          "lost": 0,
-          "gf": 11,
-          "ga": 4,
-          "gd": 7,
-          "points": 14,
+          "lost": 5,
+          "gf": 19,
+          "ga": 8,
+          "gd": 11,
+          "points": 38,
           "note": "直接升级区"
         },
         {
           "position": 3,
-          "team_name": "波兹南莱赫",
-          "played": 6,
-          "won": 4,
-          "drawn": 1,
-          "lost": 1,
-          "gf": 11,
-          "ga": 7,
-          "gd": 4,
-          "points": 13,
-          "note": "升级附加赛"
+          "team_name": "奥波莱奥德拉",
+          "played": 19,
+          "won": 8,
+          "drawn": 6,
+          "lost": 5,
+          "gf": 18,
+          "ga": 13,
+          "gd": 5,
+          "points": 30,
+          "note": "直接升级区 · 关注主队 🇨🇳"
         },
         {
           "position": 4,
-          "team_name": "KGHM卢宾扎格列比",
-          "played": 7,
-          "won": 4,
-          "drawn": 1,
-          "lost": 2,
-          "gf": 10,
-          "ga": 8,
-          "gd": 2,
-          "points": 13,
+          "team_name": "波兹南莱赫",
+          "played": 19,
+          "won": 8,
+          "drawn": 5,
+          "lost": 6,
+          "gf": 19,
+          "ga": 20,
+          "gd": -1,
+          "points": 29,
           "note": "升级附加赛"
         },
         {
           "position": 5,
-          "team_name": "奥波莱奥德拉",
-          "played": 6,
-          "won": 4,
-          "drawn": 0,
-          "lost": 2,
-          "gf": 13,
-          "ga": 4,
-          "gd": 9,
-          "points": 12,
-          "note": "直接升级区 · 关注主队 🇨🇳"
+          "team_name": "华沙莱吉亚",
+          "played": 19,
+          "won": 7,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 27,
+          "ga": 19,
+          "gd": 8,
+          "points": 28,
+          "note": "升级附加赛"
         },
         {
           "position": 6,
-          "team_name": "维斯拉克拉科",
-          "played": 6,
-          "won": 3,
-          "drawn": 2,
-          "lost": 1,
-          "gf": 8,
-          "ga": 5,
-          "gd": 3,
-          "points": 11,
+          "team_name": "弗罗茨瓦夫西里西亚",
+          "played": 19,
+          "won": 7,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 15,
+          "ga": 16,
+          "gd": -1,
+          "points": 28,
           "note": "升级附加赛"
         },
         {
           "position": 7,
-          "team_name": "华沙莱吉亚",
-          "played": 6,
-          "won": 3,
-          "drawn": 1,
-          "lost": 2,
-          "gf": 8,
-          "ga": 4,
-          "gd": 4,
-          "points": 10
+          "team_name": "扎布热戈尔尼克",
+          "played": 19,
+          "won": 7,
+          "drawn": 7,
+          "lost": 5,
+          "gf": 18,
+          "ga": 15,
+          "gd": 3,
+          "points": 28
         },
         {
           "position": 8,
-          "team_name": "克拉科维亚",
-          "played": 6,
-          "won": 2,
-          "drawn": 3,
-          "lost": 1,
-          "gf": 9,
-          "ga": 6,
-          "gd": 3,
-          "points": 9
+          "team_name": "KGHM卢宾扎格列比",
+          "played": 19,
+          "won": 7,
+          "drawn": 6,
+          "lost": 6,
+          "gf": 18,
+          "ga": 17,
+          "gd": 1,
+          "points": 27
         },
         {
           "position": 9,
-          "team_name": "维彻兹塔克拉库瓦",
-          "played": 6,
-          "won": 3,
-          "drawn": 0,
-          "lost": 3,
-          "gf": 7,
-          "ga": 11,
-          "gd": -4,
-          "points": 9
+          "team_name": "阿尔卡格丁尼亚",
+          "played": 19,
+          "won": 7,
+          "drawn": 5,
+          "lost": 7,
+          "gf": 17,
+          "ga": 19,
+          "gd": -2,
+          "points": 26
         },
         {
           "position": 10,
-          "team_name": "乔治罗尼亚比亚韦斯托克",
-          "played": 6,
-          "won": 2,
-          "drawn": 2,
-          "lost": 2,
-          "gf": 10,
-          "ga": 9,
-          "gd": 1,
-          "points": 8
+          "team_name": "凯尔采科罗纳",
+          "played": 19,
+          "won": 7,
+          "drawn": 4,
+          "lost": 8,
+          "gf": 18,
+          "ga": 20,
+          "gd": -2,
+          "points": 25
         },
         {
           "position": 11,
           "team_name": "莫托路宾",
-          "played": 7,
-          "won": 2,
-          "drawn": 2,
-          "lost": 3,
-          "gf": 8,
-          "ga": 13,
-          "gd": -5,
-          "points": 8
+          "played": 19,
+          "won": 6,
+          "drawn": 7,
+          "lost": 6,
+          "gf": 16,
+          "ga": 18,
+          "gd": -2,
+          "points": 25
         },
         {
           "position": 12,
-          "team_name": "格但斯克莱吉亚",
-          "played": 6,
-          "won": 2,
-          "drawn": 1,
-          "lost": 3,
-          "gf": 7,
-          "ga": 7,
-          "gd": 0,
-          "points": 7
+          "team_name": "罗兹维泽夫",
+          "played": 19,
+          "won": 5,
+          "drawn": 9,
+          "lost": 5,
+          "gf": 16,
+          "ga": 14,
+          "gd": 2,
+          "points": 24
         },
         {
           "position": 13,
-          "team_name": "罗兹维泽夫",
-          "played": 6,
-          "won": 2,
-          "drawn": 0,
-          "lost": 4,
-          "gf": 8,
-          "ga": 10,
+          "team_name": "什切青波贡",
+          "played": 19,
+          "won": 5,
+          "drawn": 8,
+          "lost": 6,
+          "gf": 14,
+          "ga": 16,
           "gd": -2,
-          "points": 6
+          "points": 23
         },
         {
           "position": 14,
-          "team_name": "拉多米亚克",
-          "played": 7,
-          "won": 2,
-          "drawn": 0,
-          "lost": 5,
-          "gf": 13,
-          "ga": 17,
-          "gd": -4,
-          "points": 6
+          "team_name": "梅莱茨钢铁",
+          "played": 19,
+          "won": 6,
+          "drawn": 5,
+          "lost": 8,
+          "gf": 19,
+          "ga": 20,
+          "gd": -1,
+          "points": 23
         },
         {
           "position": 15,
-          "team_name": "凯尔采科罗纳",
-          "played": 6,
-          "won": 1,
-          "drawn": 2,
-          "lost": 3,
-          "gf": 4,
-          "ga": 7,
-          "gd": -3,
-          "points": 5
+          "team_name": "克拉科维亚",
+          "played": 19,
+          "won": 5,
+          "drawn": 6,
+          "lost": 8,
+          "gf": 16,
+          "ga": 18,
+          "gd": -2,
+          "points": 21
         },
         {
           "position": 16,
-          "team_name": "阿尔卡格丁尼亚",
-          "played": 6,
-          "won": 1,
-          "drawn": 2,
-          "lost": 3,
-          "gf": 4,
-          "ga": 9,
+          "team_name": "维斯拉克拉科",
+          "played": 19,
+          "won": 4,
+          "drawn": 6,
+          "lost": 9,
+          "gf": 17,
+          "ga": 22,
           "gd": -5,
-          "points": 5,
+          "points": 18,
           "note": "降级区"
         },
         {
           "position": 17,
-          "team_name": "扎布热戈尔尼克",
-          "played": 6,
-          "won": 1,
-          "drawn": 1,
-          "lost": 4,
-          "gf": 4,
-          "ga": 6,
-          "gd": -2,
-          "points": 4,
+          "team_name": "维彻兹塔克拉库瓦",
+          "played": 19,
+          "won": 4,
+          "drawn": 4,
+          "lost": 11,
+          "gf": 17,
+          "ga": 30,
+          "gd": -13,
+          "points": 16,
           "note": "降级区"
         },
         {
           "position": 18,
-          "team_name": "GKS卡托维兹",
-          "played": 6,
-          "won": 0,
-          "drawn": 1,
-          "lost": 5,
-          "gf": 3,
-          "ga": 15,
-          "gd": -12,
-          "points": 1,
+          "team_name": "ŁKS洛迪兹",
+          "played": 19,
+          "won": 2,
+          "drawn": 5,
+          "lost": 12,
+          "gf": 12,
+          "ga": 27,
+          "gd": -15,
+          "points": 11,
           "note": "降级区"
         }
       ],
       "scorers": [
         {
           "rank": 1,
-          "player": "Fernand Gouré",
-          "team": "拉多米亚克",
-          "goals": 5,
-          "penalties": 0
+          "player": "Rwan Cruz",
+          "team": "琴斯托霍瓦",
+          "goals": 10,
+          "penalties": 1
         },
         {
           "rank": 2,
-          "player": "Brian White",
-          "team": "乔治罗尼亚比亚韦斯托克",
-          "goals": 4,
+          "player": "Álex Alemán",
+          "team": "阿尔卡",
+          "goals": 9,
           "penalties": 0
         },
         {
           "rank": 3,
-          "player": "Pablo Rodríguez",
-          "team": "波兹南莱赫",
-          "goals": 4,
+          "player": "Janis Antiste",
+          "team": "扎布热戈尔尼克",
+          "goals": 8,
           "penalties": 0
         },
         {
           "rank": 4,
-          "player": "Fábio Ronaldo",
-          "team": "莫托路宾",
-          "goals": 4,
+          "player": "Jérémy Guillemenot",
+          "team": "维斯拉克拉科",
+          "goals": 7,
           "penalties": 0
         },
         {
           "rank": 5,
-          "player": "Alexandre Stanić",
-          "team": "弗罗茨瓦夫西里西亚",
-          "goals": 4,
+          "player": "Matthew Amoah Jr.",
+          "team": "华沙莱吉亚",
+          "goals": 6,
           "penalties": 0
         },
         {
           "rank": 6,
-          "player": "Frederico Duarte",
-          "team": "格但斯克莱吉亚",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
-          "rank": 7,
-          "player": "Vinko Rozić",
-          "team": "琴斯托霍瓦",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
-          "rank": 8,
-          "player": "王钰栋",
-          "team": "奥波莱奥德拉",
-          "goals": 4,
+          "player": "Lucas Román",
+          "team": "KGHM卢宾扎格列比",
+          "goals": 6,
           "penalties": 1
         },
         {
+          "rank": 7,
+          "player": "Vladislav Blănuţă",
+          "team": "克拉科维亚",
+          "goals": 6,
+          "penalties": 1
+        },
+        {
+          "rank": 8,
+          "player": "Kristian Fućak",
+          "team": "梅莱茨钢铁",
+          "goals": 6,
+          "penalties": 2
+        },
+        {
           "rank": 9,
-          "player": "Grzegorz Tomasiewicz",
-          "team": "弗罗茨瓦夫西里西亚",
-          "goals": 3,
+          "player": "Chema Núñez",
+          "team": "维彻兹塔克拉库瓦",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 10,
-          "player": "Romário Baró",
-          "team": "拉多米亚克",
-          "goals": 3,
+          "player": "Koki Hinokio",
+          "team": "ŁKS洛迪兹",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 11,
-          "player": "Karol Świderski",
-          "team": "罗兹维泽夫",
-          "goals": 3,
+          "player": "Ousmane Sow",
+          "team": "乔治罗尼亚比亚韦斯托克",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 12,
-          "player": "Mateusz Praszelik",
-          "team": "克拉科维亚",
-          "goals": 3,
+          "player": "Stjepan Davidović",
+          "team": "凯尔采科罗纳",
+          "goals": 5,
           "penalties": 0
         },
         {
           "rank": 13,
-          "player": "Aleksander Wyganowski",
-          "team": "华沙莱吉亚",
-          "goals": 3,
-          "penalties": 0
+          "player": "吉拉诺·克尔克",
+          "team": "奥波莱奥德拉",
+          "goals": 5,
+          "penalties": 1
         },
         {
           "rank": 14,
-          "player": "Efthymis Koulouris",
-          "team": "维彻兹塔克拉库瓦",
-          "goals": 3,
-          "penalties": 0
+          "player": "Yanis Begraoui",
+          "team": "乔治罗尼亚比亚韦斯托克",
+          "goals": 5,
+          "penalties": 1
         },
         {
           "rank": 15,
-          "player": "Ángel Rodado",
-          "team": "维斯拉克拉科",
-          "goals": 3,
-          "penalties": 0
+          "player": "Daniel Hanslik",
+          "team": "弗罗茨瓦夫西里西亚",
+          "goals": 5,
+          "penalties": 1
         }
       ],
       "assists": [
         {
           "rank": 1,
-          "player": "王钰栋",
-          "team": "奥波莱奥德拉",
+          "player": "Lucas Román",
+          "team": "KGHM卢宾扎格列比",
           "assists": 4
         },
         {
           "rank": 2,
-          "player": "Tomasz Pieńko",
-          "team": "琴斯托霍瓦",
+          "player": "Jan Kuchta",
+          "team": "华沙莱吉亚",
           "assists": 4
         },
         {
           "rank": 3,
-          "player": "Stipe Biuk",
-          "team": "维彻兹塔克拉库瓦",
+          "player": "Miguel Román",
+          "team": "奥波莱奥德拉",
           "assists": 4
         },
         {
           "rank": 4,
-          "player": "Fernand Gouré",
-          "team": "拉多米亚克",
-          "assists": 3
+          "player": "Berkan Taz",
+          "team": "波兹南莱赫",
+          "assists": 4
         },
         {
           "rank": 5,
-          "player": "Tiago Dias",
-          "team": "乔治罗尼亚比亚韦斯托克",
-          "assists": 3
+          "player": "Mohammed Odriss",
+          "team": "什切青波贡",
+          "assists": 4
         },
         {
           "rank": 6,
-          "player": "Vladislav Blănuţă",
-          "team": "克拉科维亚",
-          "assists": 3
+          "player": "Kaio Henrique",
+          "team": "阿尔卡",
+          "assists": 4
         },
         {
           "rank": 7,
-          "player": "Luquinhas",
-          "team": "拉多米亚克",
+          "player": "Emil Kornvig",
+          "team": "罗兹维泽夫",
           "assists": 3
         },
         {
           "rank": 8,
-          "player": "Noah Ljøen Bye",
-          "team": "阿尔卡",
+          "player": "Robin Kalem",
+          "team": "弗罗茨瓦夫西里西亚",
           "assists": 3
         },
         {
           "rank": 9,
-          "player": "Brian White",
-          "team": "乔治罗尼亚比亚韦斯托克",
-          "assists": 2
+          "player": "Gabriel Veron",
+          "team": "维斯拉克拉科",
+          "assists": 3
         },
         {
           "rank": 10,
-          "player": "Grzegorz Tomasiewicz",
-          "team": "弗罗茨瓦夫西里西亚",
-          "assists": 2
+          "player": "Filip Przybyłko",
+          "team": "琴斯托霍瓦",
+          "assists": 3
         },
         {
           "rank": 11,
-          "player": "Élie Youan",
-          "team": "弗罗茨瓦夫西里西亚",
-          "assists": 2
+          "player": "Tonio Teklić",
+          "team": "凯尔采科罗纳",
+          "assists": 3
         },
         {
           "rank": 12,
-          "player": "Lucas Román",
-          "team": "KGHM卢宾扎格列比",
-          "assists": 2
+          "player": "Ondřej Zmrzlý",
+          "team": "琴斯托霍瓦",
+          "assists": 3
         },
         {
           "rank": 13,
-          "player": "Dawid Drachal",
-          "team": "乔治罗尼亚比亚韦斯托克",
-          "assists": 2
+          "player": "Aleksander Wyganowski",
+          "team": "华沙莱吉亚",
+          "assists": 3
         },
         {
           "rank": 14,
-          "player": "Robin Kalem",
-          "team": "弗罗茨瓦夫西里西亚",
-          "assists": 2
+          "player": "雷吉·沃尔什",
+          "team": "奥波莱奥德拉",
+          "assists": 3
         },
         {
           "rank": 15,
-          "player": "Mateusz Łęgowski",
-          "team": "莫托路宾",
-          "assists": 2
+          "player": "Marquinhos",
+          "team": "华沙莱吉亚",
+          "assists": 3
         }
       ],
       "transfers": [

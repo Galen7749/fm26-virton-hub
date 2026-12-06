@@ -14,7 +14,9 @@ import glob
 import hashlib
 import json
 import os
+import shutil
 import sys
+import tempfile
 from pathlib import Path
 import fmsave
 
@@ -54,6 +56,17 @@ CLUB_ZH_MAP = {
     2000028448: ("维彻兹塔克拉库瓦", "WIE"),
     1460: ("罗切霍茹夫", "RUC"),
     710013: ("莱格尼察铜业", "MIE"),
+    # 意乙/意甲核心
+    1179: ("威尼斯", "VEN"),
+    2000477989: ("布雷西亚", "BRE"),
+    2215: ("比萨", "PIS"),
+    829172: ("南蒂罗尔", "SUD"),
+    1164: ("雷吉亚纳", "REG"),
+    1135: ("国际米兰", "INT"),
+    1099: ("AC米兰", "MIL"),
+    1139: ("尤文图斯", "JUV"),
+    1106: ("亚特兰大", "ATA"),
+    2201: ("维罗纳", "VER"),
     # 比甲核心
     292: ("维尔通精英", "VIR"),
     186: ("皇家布鲁日", "BRU"),
@@ -103,9 +116,36 @@ PLAYER_ZH_MAP = {
     "Amadou Danté": ("阿马杜·丹特", "丹特"),
     "Michał Gusta": ("米哈乌·古斯塔", "古斯塔"),
     "Kamil Pędzich": ("卡米尔·彭齐赫", "彭齐赫"),
+    # Venezia FC
+    "Silas Huber": ("西拉斯·胡贝尔", "胡贝尔"),
+    "Kota Tawaratsumida": ("俵积田晃太", "俵积田"),
+    "Akor Adams": ("阿科尔·亚当斯", "亚当斯"),
+    "Armel Bella-Kotchap": ("阿梅尔·贝拉-科查普", "科查普"),
+    "Luis Quintero": ("路易斯·金特罗", "金特罗"),
+    "Warren Bondo": ("沃伦·邦多", "邦多"),
+    "Gianluca Busio": ("詹卢卡·布西奥", "布西奥"),
+    "Mattéo Tramoni": ("马泰奥·特拉莫尼", "特拉莫尼"),
+    "Albion Rrahmani": ("阿尔比恩·拉赫马尼", "拉赫马尼"),
+    "Almugera Kabar": ("阿尔穆格拉·卡巴尔", "卡巴尔"),
+    "Elijah Dijkstra": ("伊莱贾·代克斯特拉", "代克斯特拉"),
+    "Vasco Moreira": ("瓦斯科·莫雷拉", "莫雷拉"),
+    "Lamine Fanne": ("拉明·范内", "范内"),
+    "Andrea Adorante": ("安德烈亚·阿多兰特", "阿多兰特"),
+    "Marin Šverko": ("马林·什韦尔科", "什韦尔科"),
+    "Max Arfsten": ("马克斯·阿夫斯滕", "阿夫斯滕"),
+    "Þórir Jóhann Helgason": ("索里尔·赫尔加松", "赫尔加松"),
+    "Przemysław Frankowski": ("普热梅斯瓦夫·弗兰科夫斯基", "弗兰科夫斯基"),
+    "Michael Venturi": ("迈克尔·文图里", "文图里"),
+    "Matteo Dagasso": ("马泰奥·达加索", "达加索"),
+    "Marko Farji": ("马尔科·法尔吉", "法尔吉"),
+    "Edoardo Mariani": ("爱德华多·马里亚尼", "马里亚尼"),
+    "Redouane Halhal": ("里杜安·哈尔哈尔", "哈尔哈尔"),
+    "Davide Donadei": ("达维德·多纳代伊", "多纳代伊"),
+    "Yevgen Morozov": ("叶夫根·莫罗佐夫", "莫罗佐夫"),
+    "Mario Perlingieri": ("马里奥·佩林吉耶里", "佩林吉耶里"),
 }
 
-GK_NAMES = {"Miłosz Mleczko", "Artur Haluch", "Jakub Mądrzyk", "Kamil Pędzich", "Thomas Vincensini", "Kelyan Cavelier"}
+GK_NAMES = {"Miłosz Mleczko", "Artur Haluch", "Jakub Mądrzyk", "Kamil Pędzich", "Silas Huber", "Thomas Vincensini", "Kelyan Cavelier"}
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 
 # 18 个差异化球迷昵称与 IP 属地池
@@ -224,6 +264,8 @@ def sync_standings(save, team_to_club, players_info):
         names_str = "|".join(team_to_club.get(r.team_id, (None, ""))[1] for r in lt.rows)
         n = len(lt.rows)
         comp = getattr(lt, "competition_id", None)
+        if comp == 23 and 1179 in cid_set and n >= 18:
+            return "serie_b"
         if comp == 188 and 129566 in cid_set and n == 18:
             return "pol_d1"
         if comp == 0 and 292 in cid_set and n == 18:
@@ -353,7 +395,13 @@ def sync_standings(save, team_to_club, players_info):
             if lg.get("key") == key:
                 max_p = max((r["played"] for r in table_rows), default=0)
                 lg["season"] = season_str
-                if key == "pol_d1":
+                if key == "serie_b":
+                    ven_r = next((r for r in table_rows if r["team_name"] == "威尼斯"), table_rows[0])
+                    lg["round_info"] = (
+                        f"第 {max_p} 轮 战罢 · 威尼斯 "
+                        f"{ven_r['won']}胜{ven_r['drawn']}平{ven_r['lost']}负积{ven_r['points']}分 排名第{ven_r['position']}"
+                    )
+                elif key == "pol_d1":
                     odra_r = next((r for r in table_rows if r["team_name"] == "奥波莱奥德拉"), table_rows[0])
                     status_tag = "历史性夺冠 🏆" if max_p >= 34 and odra_r["position"] == 1 else f"排名第{odra_r['position']}"
                     lg["round_info"] = (
@@ -628,6 +676,44 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
         key=lambda f: f.date,
     )
 
+    # 同时抽取威尼斯 (club_uid=1179, comp=23) 本赛季意乙赛程与 pms
+    ven_played = sorted(
+        [
+            f for f in all_fixtures
+            if getattr(f, "competition_id", None) == 23
+            and getattr(f, "date", datetime.date(1900, 1, 1)) >= season_start
+            and getattr(f, "home_goals", None) is not None
+            and (team_to_club.get(f.home_team_id, (None,))[0] == 1179 or team_to_club.get(f.away_team_id, (None,))[0] == 1179)
+        ],
+        key=lambda f: f.date,
+    )
+    ven_upcoming = sorted(
+        [
+            f for f in all_fixtures
+            if getattr(f, "competition_id", None) == 23
+            and getattr(f, "date", datetime.date(1900, 1, 1)) >= save.info.game_date
+            and getattr(f, "home_goals", None) is None
+            and (team_to_club.get(f.home_team_id, (None,))[0] == 1179 or team_to_club.get(f.away_team_id, (None,))[0] == 1179)
+        ],
+        key=lambda f: f.date,
+    )
+    ven_dates = {f.date for f in ven_played}
+    ven_pids = {uid for uid, (_, cid) in players_info.items() if cid == 1179}
+    ven_pms_by_date = {}
+    for pms in save.player_match_stats():
+        if getattr(pms, "competition_id", None) == 23 and pms.date in ven_dates and pms.player_uid in ven_pids:
+            mins = int(getattr(pms, "minutes", 0) or 0)
+            if mins > 0:
+                ven_pms_by_date.setdefault(str(pms.date), []).append({
+                    "uid": pms.player_uid,
+                    "name": players_info[pms.player_uid][0],
+                    "mins": mins,
+                    "rating": float(getattr(pms, "rating", 0) or 0),
+                    "goals": int(getattr(pms, "goals", 0) or 0),
+                    "assists": int(getattr(pms, "assists", 0) or 0),
+                    "pos_raw": int(getattr(getattr(pms, "position", None), "raw", 0) or 0),
+                })
+
     # 收集 Odra 近期 pms
     odra_dates = {f.date for f in odra_played}
     odra_pids = {uid for uid, (_, cid) in players_info.items() if cid == 129566}
@@ -740,11 +826,94 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
         existing_by_id[mid] = match_obj
         newly_added_matches.append(match_obj)
 
-    # 重新排序保存（最新日期在前，保留非波甲其他记录在后）
-    pol_matches = sorted([m for m in existing_by_id.values() if m.get("league_key") == "pol_d1"], key=lambda x: x.get("date", ""), reverse=True)
-    other_matches = [m for m in existing_by_id.values() if m.get("league_key") != "pol_d1"]
-    matches_path.write_text(json.dumps(pol_matches + other_matches, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"✅ all_matches.json Upsert 完成：共 {len(pol_matches)} 场波甲比赛（本次新增 {len(newly_added_matches)} 场）")
+    # Upsert 威尼斯 (serie_b) 比赛记录 (id = 300000 + round)
+    for round_idx, f in enumerate(ven_played, 1):
+        mid = 300000 + round_idx
+        h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
+        a_uid, a_raw = team_to_club.get(f.away_team_id, (None, "?"))
+        h_zh, h_code = clean_club_name(h_uid, h_raw)
+        a_zh, a_code = clean_club_name(a_uid, a_raw)
+        sh, sa = int(f.home_goals), int(f.away_goals)
+        is_home = (h_uid == 1179)
+        diff = (sh - sa) if is_home else (sa - sh)
+        outcome = "big_win" if diff >= 3 else ("narrow_win" if diff > 0 else ("draw" if diff == 0 else "loss"))
+        pms_list = ven_pms_by_date.get(str(f.date), [])
+
+        if mid in existing_by_id:
+            m = existing_by_id[mid]
+            m["score_home"] = sh
+            m["score_away"] = sa
+            if pms_list:
+                m["lineup"] = build_lineup_from_pms(pms_list, player_pos_map)
+                m["formation"] = infer_formation_label(m["lineup"])
+            continue
+
+        lineup = build_lineup_from_pms(pms_list, player_pos_map)
+        mvp = next((l["name_zh"] for l in lineup if l.get("is_mvp")), "全队")
+        gk = next((l["name_zh"] for l in lineup if l.get("pos") == "GK"), "西拉斯·胡贝尔")
+        scorers = []
+        min_cur = 18
+        for p in pms_list:
+            if p["goals"] > 0:
+                zh, short = PLAYER_ZH_MAP.get(p["name"], (p["name"], p["name"]))
+                for _ in range(p["goals"]):
+                    scorers.append({"minute": min_cur, "player": zh, "player_zh": short})
+                    min_cur = min(89, min_cur + 16)
+        wd = WEEKDAYS[f.date.weekday()]
+        title = f"{season_label}意乙第{round_idx}轮：{h_zh} {sh}-{sa} {a_zh}"
+        summary = f"{season_label}赛季意乙第{round_idx}轮，{h_zh} {sh}-{sa} {a_zh}。门将{gk}把守球门，本场最佳球员为{mvp}。"
+        match_obj = {
+            "id": mid,
+            "league_key": "serie_b",
+            "league_name": "意乙",
+            "league_badge": "意乙",
+            "league_flag": "circle-flags:it",
+            "round": round_idx,
+            "round_label": f"第 {round_idx} 轮",
+            "date": f"{f.date} 20:00",
+            "date_short": f"{str(f.date)[5:]} {wd}",
+            "status": "FT",
+            "status_label": "完赛",
+            "is_overseas": True,
+            "home_team": h_zh,
+            "home_code": h_code,
+            "away_team": a_zh,
+            "away_code": a_code,
+            "score_home": sh,
+            "score_away": sa,
+            "stadium": "彭佐球场" if is_home else f"{h_zh}主场",
+            "xg": "1.85 - 0.90" if diff >= 0 else "1.05 - 1.60",
+            "shots": "16",
+            "shots_on_target": "7",
+            "distance_km": "114.0",
+            "scorers": scorers,
+            "news": {
+                "title": title,
+                "summary": summary,
+                "reporter": "懂球云意大利特派",
+                "dongqiudi_article": {
+                    "title": title,
+                    "summary": summary,
+                    "body": f"【比赛焦点】\n{summary}\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将{gk}稳守防线，{mvp}带领球队完成全场战术部署。",
+                    "tags": ["意乙", "威尼斯", f"第{round_idx}轮"],
+                },
+                "hupu_thread": {
+                    "coach_score": 9.2 if diff > 0 else (8.2 if diff == 0 else 7.4),
+                    "comments": pick_comments(mid, outcome, "威尼斯", mvp, gk, count=4),
+                },
+            },
+            "formation": infer_formation_label(lineup),
+            "lineup": lineup,
+            "war_report": summary,
+        }
+        existing_by_id[mid] = match_obj
+        newly_added_matches.append(match_obj)
+
+    # 重新排序保存（最新日期在前，保留非波甲/意乙其他记录在后）
+    main_matches = sorted([m for m in existing_by_id.values() if m.get("league_key") in ("pol_d1", "serie_b")], key=lambda x: x.get("date", ""), reverse=True)
+    other_matches = [m for m in existing_by_id.values() if m.get("league_key") not in ("pol_d1", "serie_b")]
+    matches_path.write_text(json.dumps(main_matches + other_matches, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"✅ all_matches.json Upsert 完成：共 {len(main_matches)} 场主队联赛比赛（本次新增 {len(newly_added_matches)} 场）")
 
     # 同步 followed_clubs.json
     followed_path = DATA_DIR / "followed_clubs.json"
@@ -846,8 +1015,84 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
             "matches": {"completed": sum_data["completed"], "upcoming": up_list},
         })
 
+    # 同步威尼斯 (club_uid=1179, comp=23) 的 followed_clubs 数据
+    ven_table = standings_summary.get("serie_b", [])
+    ven_table_row = next((r for r in ven_table if r["team_name"] == "威尼斯"), None)
+    ven_comp_cards = []
+    vw = vd = vl = vgf = vga = 0
+    ven_recent = []
+    for idx, fx in enumerate(ven_played, 1):
+        mid_val = 300000 + idx
+        h_uid, h_raw = team_to_club.get(fx.home_team_id, (None, "?"))
+        a_uid, a_raw = team_to_club.get(fx.away_team_id, (None, "?"))
+        h_zh, _ = clean_club_name(h_uid, h_raw)
+        a_zh, _ = clean_club_name(a_uid, a_raw)
+        sh, sa = int(fx.home_goals), int(fx.away_goals)
+        is_home = (h_uid == 1179)
+        mgf, mga = (sh, sa) if is_home else (sa, sh)
+        vgf += mgf; vga += mga
+        if mgf > mga: res = "W"; vw += 1
+        elif mgf == mga: res = "D"; vd += 1
+        else: res = "L"; vl += 1
+        ven_recent.append(res)
+        m_obj = existing_by_id.get(mid_val, {})
+        sc_list = m_obj.get("scorers", [])
+        sc_str = " · ".join(f"{s.get('minute', '')}' {s.get('player_zh', s.get('player', ''))}" for s in sc_list) if sc_list else ""
+        ven_comp_cards.append({
+            "id": mid_val, "round_label": f"第 {idx} 轮", "date": str(fx.date),
+            "home_team": h_zh, "away_team": a_zh, "score_home": sh, "score_away": sa, "scorers": sc_str,
+        })
+
+    ven_upcoming_list = []
+    ven_next_base = len(ven_played) + 1
+    for idx, f in enumerate(ven_upcoming[:3]):
+        h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
+        a_uid, a_raw = team_to_club.get(f.away_team_id, (None, "?"))
+        h_zh, _ = clean_club_name(h_uid, h_raw)
+        a_zh, _ = clean_club_name(a_uid, a_raw)
+        is_home = (h_uid == 1179)
+        ven_upcoming_list.append({
+            "id": 9500 + ven_next_base + idx, "round_label": f"第 {ven_next_base + idx} 轮",
+            "date": str(f.date), "home_team": h_zh, "away_team": a_zh,
+            "stadium": "彭佐球场" if is_home else f"{h_zh}主场",
+            "note": "主场比赛" if is_home else "客场出征",
+        })
+
     for c in clubs:
-        if c.get("id") == "odra":
+        if c.get("id") == "venezia":
+            c["manager"] = COACH_DISPLAY_SHORT
+            v_pos = ven_table_row["position"] if ven_table_row else 1
+            v_st = {
+                "played": ven_table_row["played"] if ven_table_row else len(ven_played),
+                "won": ven_table_row["won"] if ven_table_row else vw,
+                "drawn": ven_table_row["drawn"] if ven_table_row else vd,
+                "lost": ven_table_row["lost"] if ven_table_row else vl,
+                "gf": ven_table_row["gf"] if ven_table_row else vgf,
+                "ga": ven_table_row["ga"] if ven_table_row else vga,
+                "points": ven_table_row["points"] if ven_table_row else (vw * 3 + vd),
+            }
+            c["rank"] = v_pos
+            c["rank_desc"] = f"第 {v_pos} 名 ({season_label} 意乙领跑)" if v_pos == 1 else f"第 {v_pos} 名 ({season_label} 进行中)"
+            c["standing_summary"] = (
+                f"{v_st['won']}胜 {v_st['drawn']}平 {v_st['lost']}负 · "
+                f"积{v_st['points']}分 · 进{v_st['gf']}球失{v_st['ga']}球 · 净胜{v_st['gf'] - v_st['ga']:+d}"
+            )
+            c["stats"] = v_st
+            c["recent_form"] = ven_recent[-5:]
+            c["form"] = ven_recent[-5:]
+            c["matches"] = {"completed": list(reversed(ven_comp_cards)), "upcoming": ven_upcoming_list}
+            if ven_comp_cards:
+                latest_v = ven_comp_cards[-1]
+                c["dynamics"] = [{
+                    "id": f"dyn_ven_{latest_v['id']}",
+                    "type": "news",
+                    "tag": "意乙领跑",
+                    "time": latest_v["date"],
+                    "title": f"威尼斯 {v_st['won']}胜{v_st['drawn']}平{v_st['lost']}负积{v_st['points']}分强势领跑意乙！最新轮 {latest_v['home_team']} {latest_v['score_home']}-{latest_v['score_away']} {latest_v['away_team']}",
+                    "summary": f"中国主帅徐烨苏执教威尼斯在意乙赛场高歌猛进，{v_st['played']}轮狂轰{v_st['gf']}球仅失{v_st['ga']}球，稳居升级区榜首。",
+                    "source": "懂球云 · 意大利特派",
+                }] + [d for d in c.get("dynamics", []) if not str(d.get("id", "")).startswith("dyn_ven_")][:3]
+        elif c.get("id") == "odra":
             c["manager"] = COACH_DISPLAY_SHORT
             c["seasons"] = odra_seasons
             if odra_seasons:
@@ -883,10 +1128,26 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     followed_path.write_text(json.dumps(clubs, ensure_ascii=False, indent=2), encoding="utf-8")
     print("✅ followed_clubs.json 已同步")
 
-    # 同步 Manager OS (manager_phone.json) - 使用生涯总战绩
+    # 同步 Manager OS (manager_phone.json) - 自动适配当前执教主队
+    managed_list = list(save.managed_clubs())
+    active_club_uid = getattr(managed_list[0], "club_uid", 129566) if managed_list else 129566
     phone_path = DATA_DIR / "manager_phone.json"
     phone_data = json.loads(phone_path.read_text(encoding="utf-8"))
     phone_data["manager"]["name"] = COACH_DISPLAY_FULL
+    if active_club_uid == 1179:
+        phone_data["manager"]["club_name"] = "威尼斯足球俱乐部 (Venezia FC)"
+        phone_data["manager"]["league"] = "意大利乙级联赛 (Serie B)"
+        v_tot = len(ven_played)
+        v_wr = f"{round((vw / v_tot) * 100)}%" if v_tot > 0 else "0%"
+        phone_data["career_current"] = {
+            "club_name": "威尼斯足球俱乐部 (Venezia FC)",
+            "flag": "circle-flags:it",
+            "status": "执教中 (意乙领跑)",
+            "record_text": f"{v_tot}战{vw}胜{vd}平{vl}负",
+            "goals_text": f"{vgf}-{vga}",
+            "win_rate": v_wr,
+            "summary": f"2028年出任威尼斯主帅。目前意乙{v_tot}轮取得{vw}胜{vd}平{vl}负积{vw*3+vd}分，领跑升级区。",
+        }
     cw = cd_ = cl = cgf = cga = 0
     for f in odra_career_played:
         h_uid = team_to_club.get(f.home_team_id, (None,))[0]
@@ -907,7 +1168,7 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     phone_path.write_text(json.dumps(phone_data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ Manager OS (manager_phone.json) 已更新：{phone_data['career_odra']['record_text']} | 胜率 {win_rate}")
 
-    return pol_matches, newly_added_matches
+    return main_matches, newly_added_matches
 
 
 def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches):
@@ -922,7 +1183,7 @@ def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches
         nid = f"auto_news_{m['id']}"
         if nid in existing_ids:
             continue
-        is_home = m["home_team"] == "奥波莱奥德拉"
+        is_home = m["home_team"] in ("奥波莱奥德拉", "威尼斯")
         diff = (m["score_home"] - m["score_away"]) if is_home else (m["score_away"] - m["score_home"])
         tag = "留洋大捷" if diff >= 2 else ("留洋战报" if diff >= 0 else "赛后复盘")
         articles.insert(0, {
@@ -992,10 +1253,10 @@ def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches
     tickers = []
     for m in pol_matches[:2]:
         tickers.append({
-            "id": f"ticker_odra_{m['round']}",
+            "id": f"ticker_{m['id']}",
             "match_id": m["id"],
-            "league": "波甲",
-            "league_short": m["round_label"],
+            "league": m.get("league_name", "意乙"),
+            "league_short": f"{m.get('league_name', '')}{m['round_label']}",
             "status": "FT",
             "time": "完赛",
             "is_overseas": True,
@@ -1008,22 +1269,22 @@ def sync_news_and_community(save, team_to_club, pol_matches, newly_added_matches
             "highlights": m["news"]["summary"][:28] + "...",
             "home_code": m["home_code"],
             "away_code": m["away_code"],
-            "home_color": "#dc2626" if m["home_code"] == "ODR" else "#334155",
-            "away_color": "#dc2626" if m["away_code"] == "ODR" else "#334155",
-            "league_flag": "circle-flags:pl",
+            "home_color": "#ea580c" if m["home_code"] == "VEN" else ("#dc2626" if m["home_code"] == "ODR" else "#334155"),
+            "away_color": "#ea580c" if m["away_code"] == "VEN" else ("#dc2626" if m["away_code"] == "ODR" else "#334155"),
+            "league_flag": m.get("league_flag", "circle-flags:it"),
         })
 
-    # 从存档选取同期真实完赛非奥波莱比赛作为滚轴背景
+    # 从存档选取同期真实完赛非主队比赛作为滚轴背景
     latest_date = datetime.date.fromisoformat(pol_matches[0]["date"][:10]) if pol_matches else save.info.game_date
     bg_fixtures = [
         f for f in save.fixtures()
         if getattr(f, "home_goals", None) is not None
-        and getattr(f, "competition_id", None) in (188, 7, 11, 22)
+        and getattr(f, "competition_id", None) in (23, 188, 7, 11, 22)
         and abs((f.date - latest_date).days) <= 7
-        and team_to_club.get(f.home_team_id, (None,))[0] != 129566
-        and team_to_club.get(f.away_team_id, (None,))[0] != 129566
+        and team_to_club.get(f.home_team_id, (None,))[0] not in (1179, 129566)
+        and team_to_club.get(f.away_team_id, (None,))[0] not in (1179, 129566)
     ]
-    comp_labels = {188: ("波甲", "circle-flags:pl"), 7: ("英超", "circle-flags:gb-eng"), 11: ("法甲", "circle-flags:fr"), 22: ("意甲", "circle-flags:it")}
+    comp_labels = {23: ("意乙", "circle-flags:it"), 188: ("波甲", "circle-flags:pl"), 7: ("英超", "circle-flags:gb-eng"), 11: ("法甲", "circle-flags:fr"), 22: ("意甲", "circle-flags:it")}
     for idx, f in enumerate(bg_fixtures[:2]):
         h_uid, h_raw = team_to_club.get(f.home_team_id, (None, "?"))
         a_uid, a_raw = team_to_club.get(f.away_team_id, (None, "?"))
@@ -1072,28 +1333,34 @@ def main():
     print("\n[3/5] 统一主帅姓名映射...")
     sanitize_coach_names_in_data()
 
-    # Step 3: 打开最新存档同步积分榜、比赛、关注球队与 Manager OS、新闻与社区
+    # 打开最新存档的临时副本（彻底防止 FM 运行/自动保存时触发 SaveChangedError）
     save_path = get_latest_save()
     print(f"\n[4/5] 正在解析最新存档: {save_path}")
-    with fmsave.open(str(save_path)) as save:
-        team_to_club = {}
-        for c in save.clubs():
-            for t in getattr(c, "teams", []):
-                team_to_club[t.team_id] = (c.uid, c.name)
-        all_players = list(save.players())
-        players_info = {pl.uid: (pl.name or pl.full_name or "", pl.club_uid) for pl in all_players}
-        player_pos_map = {pl.uid: get_player_pos_scores(pl) for pl in all_players if pl.club_uid in (129566, 292)}
+    tmp_save = os.path.join(tempfile.gettempdir(), f"fm_sync_copy_{os.getpid()}.fm")
+    shutil.copy2(str(save_path), tmp_save)
+    try:
+        with fmsave.open(tmp_save) as save:
+            team_to_club = {}
+            for c in save.clubs():
+                for t in getattr(c, "teams", []):
+                    team_to_club[t.team_id] = (c.uid, c.name)
+            all_players = list(save.players())
+            players_info = {pl.uid: (pl.name or pl.full_name or "", pl.club_uid) for pl in all_players}
+            player_pos_map = {pl.uid: get_player_pos_scores(pl) for pl in all_players if pl.club_uid in (1179, 129566, 292)}
 
-        standings_summary = sync_standings(save, team_to_club, players_info)
-        pol_matches, newly_added = sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summary, player_pos_map)
+            standings_summary = sync_standings(save, team_to_club, players_info)
+            main_matches, newly_added = sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summary, player_pos_map)
 
-        print("\n[5/5] 增量生成资讯与社区数据...")
-        sync_news_and_community(save, team_to_club, pol_matches, newly_added)
+            print("\n[5/5] 增量生成资讯与社区数据...")
+            sync_news_and_community(save, team_to_club, main_matches, newly_added)
 
-        # 生成标准中文 + Emoji 提交信息供 sync_and_push.bat 使用
-        gd_str = str(getattr(save.info, "game_date", ""))
-        commit_msg = f"✨ feat: 自动同步 FM 存档最新数据 ({gd_str})" if newly_added else f"🔧 chore: 自动同步 FM 存档数据 ({gd_str})"
-        (ROOT_DIR / ".git_commit_msg.tmp").write_text(commit_msg, encoding="utf-8")
+            # 生成标准中文 + Emoji 提交信息供 sync_and_push.bat 使用
+            gd_str = str(getattr(save.info, "game_date", ""))
+            commit_msg = f"✨ feat: 自动同步 FM 存档最新数据 ({gd_str})" if newly_added else f"🔧 chore: 自动同步 FM 存档数据 ({gd_str})"
+            (ROOT_DIR / ".git_commit_msg.tmp").write_text(commit_msg, encoding="utf-8")
+    finally:
+        if os.path.exists(tmp_save):
+            os.remove(tmp_save)
 
     print("\n🎉 全流程零 AI 一键同步全部完成！")
 

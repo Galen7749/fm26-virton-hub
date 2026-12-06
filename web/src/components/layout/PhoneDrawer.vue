@@ -223,7 +223,28 @@
         <!-- 视图 3: 执教履历历史备忘 -->
         <template v-else-if="phoneTab === 'career'">
           <div class="space-y-2.5">
-            <!-- 当前第二站：奥波莱奥德拉 -->
+            <!-- 当前站：威尼斯 (若存在 career_current) -->
+            <div v-if="phoneData.career_current" class="bg-gradient-to-r from-orange-950/60 to-slate-900 border border-orange-900/60 rounded-xl p-3 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-black text-white inline-flex items-center gap-1.5">
+                  <Icon :icon="phoneData.career_current.flag || 'circle-flags:it'" class="w-3.5 h-3.5 rounded-full" />
+                  <span>{{ phoneData.career_current.club_name }}</span>
+                </span>
+                <span class="text-[9px] bg-orange-950 text-orange-300 border border-orange-800 px-1.5 py-0.5 rounded font-bold">
+                  {{ phoneData.career_current.status || '执教中' }}
+                </span>
+              </div>
+              <p class="text-[11px] text-slate-300 leading-relaxed">
+                {{ phoneData.career_current.summary }}
+              </p>
+              <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-orange-900/30">
+                <span>战绩：{{ phoneData.career_current.record_text }}</span>
+                <span>进失球：{{ phoneData.career_current.goals_text }}</span>
+                <span>胜率：{{ phoneData.career_current.win_rate }}</span>
+              </div>
+            </div>
+
+            <!-- 第二站：奥波莱奥德拉 -->
             <div class="bg-gradient-to-r from-red-950/60 to-slate-900 border border-red-900/60 rounded-xl p-3 space-y-2">
               <div class="flex items-center justify-between text-xs">
                 <span class="font-black text-white inline-flex items-center gap-1.5">

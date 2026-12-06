@@ -1,5 +1,6103 @@
 [
   {
+    "id": 202819,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 19,
+    "round_label": "第 19 轮",
+    "date": "2028-12-02 18:00",
+    "date_short": "12-02 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "ŁKS洛迪兹",
+    "away_code": "KS",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第19轮：奥波莱奥德拉 2-0 ŁKS洛迪兹",
+      "summary": "2028/29赛季波甲第19轮，奥波莱奥德拉 2-0 ŁKS洛迪兹。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第19轮：奥波莱奥德拉 2-0 ŁKS洛迪兹",
+        "summary": "2028/29赛季波甲第19轮，奥波莱奥德拉 2-0 ŁKS洛迪兹。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第19轮，奥波莱奥德拉 2-0 ŁKS洛迪兹。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Miguel Román带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第19轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 315,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 352,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 389,
+            "content": "太解气了！一球小胜拿下关键 3 分，Miguel Román 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 106,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-0-0",
+    "lineup": [
+      {
+        "pos": "MC",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 2,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.6,
+        "min": 17,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第19轮，奥波莱奥德拉 2-0 ŁKS洛迪兹。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。"
+  },
+  {
+    "id": 300016,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 16,
+    "round_label": "第 16 轮",
+    "date": "2028-11-26 20:00",
+    "date_short": "11-26 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "维琴察",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 7,
+    "stadium": "维琴察主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "安德烈亚·阿多兰特",
+        "player_zh": "阿多兰特"
+      },
+      {
+        "minute": 34,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 50,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 66,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 82,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 89,
+        "player": "普热梅斯瓦夫·弗兰科夫斯基",
+        "player_zh": "弗兰科夫斯基"
+      },
+      {
+        "minute": 89,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第16轮：维琴察 0-7 威尼斯",
+      "summary": "2028/29赛季意乙第16轮，维琴察 0-7 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第16轮：维琴察 0-7 威尼斯",
+        "summary": "2028/29赛季意乙第16轮，维琴察 0-7 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第16轮，维琴察 0-7 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第16轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 333,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，阿科尔·亚当斯 状态火热得发烫！"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 370,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 87,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 124,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 9.5,
+        "min": 90,
+        "goals": 3,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DR",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 8.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 8.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 7.7,
+        "min": 87,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.6,
+        "min": 87,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.9,
+        "min": 62,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.9,
+        "min": 62,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 6.8,
+        "min": 62,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第16轮，维琴察 0-7 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 202818,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 18,
+    "round_label": "第 18 轮",
+    "date": "2028-11-26 18:00",
+    "date_short": "11-26 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "凯尔采科罗纳",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 3,
+    "stadium": "凯尔采科罗纳主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "吉拉诺·克尔克",
+        "player_zh": "克尔克"
+      },
+      {
+        "minute": 34,
+        "player": "Miguel Román",
+        "player_zh": "Miguel Román"
+      }
+    ],
+    "news": {
+      "title": "2028/29波甲第18轮：凯尔采科罗纳 2-3 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第18轮，凯尔采科罗纳 2-3 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第18轮：凯尔采科罗纳 2-3 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第18轮，凯尔采科罗纳 2-3 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为吉拉诺·克尔克。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第18轮，凯尔采科罗纳 2-3 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为吉拉诺·克尔克。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，吉拉诺·克尔克带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第18轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 356,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 393,
+            "content": "太解气了！一球小胜拿下关键 3 分，吉拉诺·克尔克 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 110,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 147,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-0",
+    "lineup": [
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第18轮，凯尔采科罗纳 2-3 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为吉拉诺·克尔克。"
+  },
+  {
+    "id": 300015,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 15,
+    "round_label": "第 15 轮",
+    "date": "2028-11-12 20:00",
+    "date_short": "11-12 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "切塞纳",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "切塞纳主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 34,
+        "player": "伊莱贾·代克斯特拉",
+        "player_zh": "代克斯特拉"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第15轮：切塞纳 2-2 威尼斯",
+      "summary": "2028/29赛季意乙第15轮，切塞纳 2-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第15轮：切塞纳 2-2 威尼斯",
+        "summary": "2028/29赛季意乙第15轮，切塞纳 2-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第15轮，切塞纳 2-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第15轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 335,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 372,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 89,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，阿科尔·亚当斯 发挥依然在线。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 126,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "范内",
+        "name_zh": "拉明·范内",
+        "name_en": "Lamine Fanne",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 6.8,
+        "min": 71,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.3,
+        "min": 19,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第15轮，切塞纳 2-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 202817,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 17,
+    "round_label": "第 17 轮",
+    "date": "2028-11-12 18:00",
+    "date_short": "11-12 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "维斯拉克拉科",
+    "away_code": "WIS",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第17轮：奥波莱奥德拉 0-0 维斯拉克拉科",
+      "summary": "2028/29赛季波甲第17轮，奥波莱奥德拉 0-0 维斯拉克拉科。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第17轮：奥波莱奥德拉 0-0 维斯拉克拉科",
+        "summary": "2028/29赛季波甲第17轮，奥波莱奥德拉 0-0 维斯拉克拉科。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第17轮，奥波莱奥德拉 0-0 维斯拉克拉科。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Miguel Román带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第17轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 273,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Miguel Román 发挥依然在线。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 310,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 347,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 384,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-0",
+    "lineup": [
+      {
+        "pos": "MC1",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.3,
+        "min": 86,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "Roberto Massimo",
+        "name_zh": "Roberto Massimo",
+        "name_en": "Roberto Massimo",
+        "number": 10,
+        "rating": 6.8,
+        "min": 4,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第17轮，奥波莱奥德拉 0-0 维斯拉克拉科。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。"
+  },
+  {
+    "id": 300014,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 14,
+    "round_label": "第 14 轮",
+    "date": "2028-11-05 20:00",
+    "date_short": "11-05 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "雷吉亚纳",
+    "away_code": "REG",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第14轮：威尼斯 2-0 雷吉亚纳",
+      "summary": "2028/29赛季意乙第14轮，威尼斯 2-0 雷吉亚纳。门将西拉斯·胡贝尔把守球门，本场最佳球员为伊莱贾·代克斯特拉。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第14轮：威尼斯 2-0 雷吉亚纳",
+        "summary": "2028/29赛季意乙第14轮，威尼斯 2-0 雷吉亚纳。门将西拉斯·胡贝尔把守球门，本场最佳球员为伊莱贾·代克斯特拉。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第14轮，威尼斯 2-0 雷吉亚纳。门将西拉斯·胡贝尔把守球门，本场最佳球员为伊莱贾·代克斯特拉。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，伊莱贾·代克斯特拉带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第14轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 183,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 220,
+            "content": "门将 西拉斯·胡贝尔 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 257,
+            "content": "太解气了！一球小胜拿下关键 3 分，伊莱贾·代克斯特拉 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 294,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.5,
+        "min": 71,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.1,
+        "min": 71,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.7,
+        "min": 71,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.3,
+        "min": 58,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "范内",
+        "name_zh": "拉明·范内",
+        "name_en": "Lamine Fanne",
+        "number": 10,
+        "rating": 6.6,
+        "min": 45,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第14轮，威尼斯 2-0 雷吉亚纳。门将西拉斯·胡贝尔把守球门，本场最佳球员为伊莱贾·代克斯特拉。"
+  },
+  {
+    "id": 202816,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 16,
+    "round_label": "第 16 轮",
+    "date": "2028-11-05 18:00",
+    "date_short": "11-05 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "什切青波贡",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "什切青波贡主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第16轮：什切青波贡 0-1 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第16轮，什切青波贡 0-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第16轮：什切青波贡 0-1 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第16轮，什切青波贡 0-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第16轮，什切青波贡 0-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Miguel Román带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第16轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 111,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 148,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 185,
+            "content": "太解气了！一球小胜拿下关键 3 分，Miguel Román 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 222,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-0",
+    "lineup": [
+      {
+        "pos": "MC",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "AML",
+        "name": "克尔克",
+        "name_zh": "吉拉诺·克尔克",
+        "name_en": "Gyrano Kerk",
+        "number": 10,
+        "rating": 6.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.8,
+        "min": 63,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第16轮，什切青波贡 0-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Miguel Román。"
+  },
+  {
+    "id": 300013,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 13,
+    "round_label": "第 13 轮",
+    "date": "2028-11-01 20:00",
+    "date_short": "11-01 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "亚特兰大",
+    "home_code": "ATA",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 4,
+    "stadium": "亚特兰大主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 50,
+        "player": "詹卢卡·布西奥",
+        "player_zh": "布西奥"
+      },
+      {
+        "minute": 66,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第13轮：亚特兰大 0-4 威尼斯",
+      "summary": "2028/29赛季意乙第13轮，亚特兰大 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第13轮：亚特兰大 0-4 威尼斯",
+        "summary": "2028/29赛季意乙第13轮，亚特兰大 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第13轮，亚特兰大 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，路易斯·金特罗带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第13轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 183,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 220,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 257,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，路易斯·金特罗 状态火热得发烫！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 294,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 8.5,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 8.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 2,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 8.0,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 7.2,
+        "min": 88,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.2,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 9.3,
+        "min": 76,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 6.9,
+        "min": 76,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.2,
+        "min": 67,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第13轮，亚特兰大 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。"
+  },
+  {
+    "id": 300012,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 12,
+    "round_label": "第 12 轮",
+    "date": "2028-10-29 20:00",
+    "date_short": "10-29 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "布雷西亚",
+    "away_code": "BRE",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第12轮：威尼斯 2-2 布雷西亚",
+      "summary": "2028/29赛季意乙第12轮，威尼斯 2-2 布雷西亚。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第12轮：威尼斯 2-2 布雷西亚",
+        "summary": "2028/29赛季意乙第12轮，威尼斯 2-2 布雷西亚。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第12轮，威尼斯 2-2 布雷西亚。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，路易斯·金特罗带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第12轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 231,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 268,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 305,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，路易斯·金特罗 发挥依然在线。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 342,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 8.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.0,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.5,
+        "min": 67,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 6.5,
+        "min": 67,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.5,
+        "min": 67,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第12轮，威尼斯 2-2 布雷西亚。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。"
+  },
+  {
+    "id": 202815,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 15,
+    "round_label": "第 15 轮",
+    "date": "2028-10-27 18:00",
+    "date_short": "10-27 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "维彻兹塔克拉库瓦",
+    "away_code": "WIE",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第15轮：奥波莱奥德拉 2-1 维彻兹塔克拉库瓦",
+      "summary": "2028/29赛季波甲第15轮，奥波莱奥德拉 2-1 维彻兹塔克拉库瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第15轮：奥波莱奥德拉 2-1 维彻兹塔克拉库瓦",
+        "summary": "2028/29赛季波甲第15轮，奥波莱奥德拉 2-1 维彻兹塔克拉库瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第15轮，奥波莱奥德拉 2-1 维彻兹塔克拉库瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Kacper Urbański带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第15轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 251,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 288,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 325,
+            "content": "太解气了！一球小胜拿下关键 3 分，Kacper Urbański 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 362,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-0",
+    "lineup": [
+      {
+        "pos": "AMR",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 56,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第15轮，奥波莱奥德拉 2-1 维彻兹塔克拉库瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。"
+  },
+  {
+    "id": 300011,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 11,
+    "round_label": "第 11 轮",
+    "date": "2028-10-22 20:00",
+    "date_short": "10-22 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "国际米兰",
+    "away_code": "INT",
+    "score_home": 5,
+    "score_away": 2,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 50,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 66,
+        "player": "詹卢卡·布西奥",
+        "player_zh": "布西奥"
+      },
+      {
+        "minute": 82,
+        "player": "马尔科·法尔吉",
+        "player_zh": "法尔吉"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第11轮：威尼斯 5-2 国际米兰",
+      "summary": "2028/29赛季意乙第11轮，威尼斯 5-2 国际米兰。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第11轮：威尼斯 5-2 国际米兰",
+        "summary": "2028/29赛季意乙第11轮，威尼斯 5-2 国际米兰。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第11轮，威尼斯 5-2 国际米兰。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第11轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 257,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，阿科尔·亚当斯 状态火热得发烫！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 294,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 331,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 368,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.5,
+        "min": 82,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.0,
+        "min": 82,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.1,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.0,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.8,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第11轮，威尼斯 5-2 国际米兰。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 202814,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 14,
+    "round_label": "第 14 轮",
+    "date": "2028-10-22 18:00",
+    "date_short": "10-22 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "波兹南莱赫",
+    "home_code": "LEC",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "波兹南莱赫主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第14轮：波兹南莱赫 1-1 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第14轮，波兹南莱赫 1-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Roberto Massimo。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第14轮：波兹南莱赫 1-1 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第14轮，波兹南莱赫 1-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Roberto Massimo。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第14轮，波兹南莱赫 1-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Roberto Massimo。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Roberto Massimo带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第14轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 253,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Roberto Massimo 发挥依然在线。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 290,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 327,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 364,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-0",
+    "lineup": [
+      {
+        "pos": "MC1",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "Roberto Massimo",
+        "name_zh": "Roberto Massimo",
+        "name_en": "Roberto Massimo",
+        "number": 10,
+        "rating": 7.1,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.8,
+        "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第14轮，波兹南莱赫 1-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Roberto Massimo。"
+  },
+  {
+    "id": 300010,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 10,
+    "round_label": "第 10 轮",
+    "date": "2028-10-18 20:00",
+    "date_short": "10-18 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "都灵",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "都灵主场",
+    "xg": "1.05 - 1.60",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第10轮：都灵 2-1 威尼斯",
+      "summary": "2028/29赛季意乙第10轮，都灵 2-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第10轮：都灵 2-1 威尼斯",
+        "summary": "2028/29赛季意乙第10轮，都灵 2-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第10轮，都灵 2-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，俵积田晃太带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第10轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 177,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 214,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 251,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 288,
+            "content": "虽然结果不如意，但 俵积田晃太 拼到了最后，球迷继续支持主队！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "文图里",
+        "name_zh": "迈克尔·文图里",
+        "name_en": "Michael Venturi",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 6.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 8.1,
+        "min": 83,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.8,
+        "min": 83,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.8,
+        "min": 83,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.3,
+        "min": 74,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.2,
+        "min": 74,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第10轮，都灵 2-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。"
+  },
+  {
+    "id": 300009,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 9,
+    "round_label": "第 9 轮",
+    "date": "2028-10-15 20:00",
+    "date_short": "10-15 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "萨勒尼塔纳1919体育联盟",
+    "away_code": "CLB",
+    "score_home": 4,
+    "score_away": 1,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 50,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 66,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第9轮：威尼斯 4-1 萨勒尼塔纳1919体育联盟",
+      "summary": "2028/29赛季意乙第9轮，威尼斯 4-1 萨勒尼塔纳1919体育联盟。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第9轮：威尼斯 4-1 萨勒尼塔纳1919体育联盟",
+        "summary": "2028/29赛季意乙第9轮，威尼斯 4-1 萨勒尼塔纳1919体育联盟。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第9轮，威尼斯 4-1 萨勒尼塔纳1919体育联盟。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第9轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 329,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，阿科尔·亚当斯 状态火热得发烫！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 366,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 403,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 120,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.7,
+        "min": 70,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.4,
+        "min": 70,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.6,
+        "min": 70,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第9轮，威尼斯 4-1 萨勒尼塔纳1919体育联盟。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 202813,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 13,
+    "round_label": "第 13 轮",
+    "date": "2028-10-13 18:00",
+    "date_short": "10-13 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "华沙莱吉亚",
+    "away_code": "LEG",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第13轮：奥波莱奥德拉 0-1 华沙莱吉亚",
+      "summary": "2028/29赛季波甲第13轮，奥波莱奥德拉 0-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第13轮：奥波莱奥德拉 0-1 华沙莱吉亚",
+        "summary": "2028/29赛季波甲第13轮，奥波莱奥德拉 0-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第13轮，奥波莱奥德拉 0-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Andrés Castrín带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第13轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 303,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 340,
+            "content": "虽然结果不如意，但 Andrés Castrín 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 377,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 94,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第13轮，奥波莱奥德拉 0-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。"
+  },
+  {
+    "id": 300008,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 8,
+    "round_label": "第 8 轮",
+    "date": "2028-10-08 20:00",
+    "date_short": "10-08 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "斯佩齐亚",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "斯佩齐亚主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第8轮：斯佩齐亚 0-1 威尼斯",
+      "summary": "2028/29赛季意乙第8轮，斯佩齐亚 0-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为马林·什韦尔科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第8轮：斯佩齐亚 0-1 威尼斯",
+        "summary": "2028/29赛季意乙第8轮，斯佩齐亚 0-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为马林·什韦尔科。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第8轮，斯佩齐亚 0-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为马林·什韦尔科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，马林·什韦尔科带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第8轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 276,
+            "content": "门将 西拉斯·胡贝尔 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 313,
+            "content": "太解气了！一球小胜拿下关键 3 分，马林·什韦尔科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 350,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 387,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "文图里",
+        "name_zh": "迈克尔·文图里",
+        "name_en": "Michael Venturi",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 6.6,
+        "min": 81,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.6,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "卡巴尔",
+        "name_zh": "阿尔穆格拉·卡巴尔",
+        "name_en": "Almugera Kabar",
+        "number": 10,
+        "rating": 6.5,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.6,
+        "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.6,
+        "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第8轮，斯佩齐亚 0-1 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为马林·什韦尔科。"
+  },
+  {
+    "id": 202812,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 12,
+    "round_label": "第 12 轮",
+    "date": "2028-10-06 18:00",
+    "date_short": "10-06 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "扎布热戈尔尼克",
+    "home_code": "ZAG",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "扎布热戈尔尼克主场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第12轮：扎布热戈尔尼克 2-1 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第12轮，扎布热戈尔尼克 2-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第12轮：扎布热戈尔尼克 2-1 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第12轮，扎布热戈尔尼克 2-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第12轮，扎布热戈尔尼克 2-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Andrés Castrín带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第12轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 212,
+            "content": "虽然结果不如意，但 Andrés Castrín 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 249,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 286,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 323,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第12轮，扎布热戈尔尼克 2-1 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。"
+  },
+  {
+    "id": 300007,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 7,
+    "round_label": "第 7 轮",
+    "date": "2028-10-04 20:00",
+    "date_short": "10-04 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "摩德纳2018有限责任公司",
+    "away_code": "CLB",
+    "score_home": 4,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "沃伦·邦多",
+        "player_zh": "邦多"
+      },
+      {
+        "minute": 50,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      },
+      {
+        "minute": 66,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第7轮：威尼斯 4-0 摩德纳2018有限责任公司",
+      "summary": "2028/29赛季意乙第7轮，威尼斯 4-0 摩德纳2018有限责任公司。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第7轮：威尼斯 4-0 摩德纳2018有限责任公司",
+        "summary": "2028/29赛季意乙第7轮，威尼斯 4-0 摩德纳2018有限责任公司。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第7轮，威尼斯 4-0 摩德纳2018有限责任公司。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，俵积田晃太带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第7轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 335,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 372,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 89,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，俵积田晃太 状态火热得发烫！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 126,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 8.3,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.9,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.8,
+        "min": 80,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.5,
+        "min": 80,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 7.2,
+        "min": 80,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.8,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第7轮，威尼斯 4-0 摩德纳2018有限责任公司。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。"
+  },
+  {
+    "id": 202811,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 11,
+    "round_label": "第 11 轮",
+    "date": "2028-09-17 18:00",
+    "date_short": "09-17 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "弗罗茨瓦夫西里西亚",
+    "away_code": "SLA",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第11轮：奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚",
+      "summary": "2028/29赛季波甲第11轮，奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第11轮：奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚",
+        "summary": "2028/29赛季波甲第11轮，奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第11轮，奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Andrés Castrín带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第11轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 343,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 380,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 97,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Andrés Castrín 发挥依然在线。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 134,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 71,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.6,
+        "min": 22,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 19,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第11轮，奥波莱奥德拉 0-0 弗罗茨瓦夫西里西亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。"
+  },
+  {
+    "id": 300006,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 6,
+    "round_label": "第 6 轮",
+    "date": "2028-09-16 20:00",
+    "date_short": "09-16 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "比萨",
+    "away_code": "PIS",
+    "score_home": 4,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 34,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 50,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 66,
+        "player": "瓦斯科·莫雷拉",
+        "player_zh": "莫雷拉"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第6轮：威尼斯 4-0 比萨",
+      "summary": "2028/29赛季意乙第6轮，威尼斯 4-0 比萨。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第6轮：威尼斯 4-0 比萨",
+        "summary": "2028/29赛季意乙第6轮，威尼斯 4-0 比萨。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第6轮，威尼斯 4-0 比萨。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第6轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 279,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 316,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 353,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，阿科尔·亚当斯 状态火热得发烫！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 390,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 9.8,
+        "min": 90,
+        "goals": 3,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 8.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.3,
+        "min": 78,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.3,
+        "min": 76,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.2,
+        "min": 76,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.7,
+        "min": 76,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第6轮，威尼斯 4-0 比萨。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 300005,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 5,
+    "round_label": "第 5 轮",
+    "date": "2028-09-10 20:00",
+    "date_short": "09-10 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "南蒂罗尔",
+    "home_code": "SUD",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 3,
+    "stadium": "南蒂罗尔主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马泰奥·特拉莫尼",
+        "player_zh": "特拉莫尼"
+      },
+      {
+        "minute": 34,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      },
+      {
+        "minute": 50,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第5轮：南蒂罗尔 0-3 威尼斯",
+      "summary": "2028/29赛季意乙第5轮，南蒂罗尔 0-3 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第5轮：南蒂罗尔 0-3 威尼斯",
+        "summary": "2028/29赛季意乙第5轮，南蒂罗尔 0-3 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第5轮，南蒂罗尔 0-3 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，路易斯·金特罗带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第5轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 182,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 219,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 256,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 293,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，路易斯·金特罗 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 8.4,
+        "min": 90,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 8.4,
+        "min": 80,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.9,
+        "min": 80,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.7,
+        "min": 80,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.8,
+        "min": 60,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第5轮，南蒂罗尔 0-3 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。"
+  },
+  {
+    "id": 202810,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 10,
+    "round_label": "第 10 轮",
+    "date": "2028-09-10 18:00",
+    "date_short": "09-10 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "莫托路宾",
+    "home_code": "MOT",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "莫托路宾主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第10轮：莫托路宾 2-2 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第10轮，莫托路宾 2-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第10轮：莫托路宾 2-2 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第10轮，莫托路宾 2-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第10轮，莫托路宾 2-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Kacper Urbański带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第10轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 135,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 172,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 209,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Kacper Urbański 发挥依然在线。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 246,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 73,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 17,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第10轮，莫托路宾 2-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Kacper Urbański。"
+  },
+  {
+    "id": 300004,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 4,
+    "round_label": "第 4 轮",
+    "date": "2028-09-03 20:00",
+    "date_short": "09-03 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "卡坦扎罗1929",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 4,
+    "stadium": "卡坦扎罗1929主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "詹卢卡·布西奥",
+        "player_zh": "布西奥"
+      },
+      {
+        "minute": 34,
+        "player": "詹卢卡·布西奥",
+        "player_zh": "布西奥"
+      },
+      {
+        "minute": 50,
+        "player": "瓦斯科·莫雷拉",
+        "player_zh": "莫雷拉"
+      },
+      {
+        "minute": 66,
+        "player": "Hubert Fruscione",
+        "player_zh": "Hubert Fruscione"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第4轮：卡坦扎罗1929 0-4 威尼斯",
+      "summary": "2028/29赛季意乙第4轮，卡坦扎罗1929 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为詹卢卡·布西奥。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第4轮：卡坦扎罗1929 0-4 威尼斯",
+        "summary": "2028/29赛季意乙第4轮，卡坦扎罗1929 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为詹卢卡·布西奥。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第4轮，卡坦扎罗1929 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为詹卢卡·布西奥。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，詹卢卡·布西奥带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第4轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 205,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，詹卢卡·布西奥 状态火热得发烫！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 242,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 279,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 316,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 8.7,
+        "min": 90,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "文图里",
+        "name_zh": "迈克尔·文图里",
+        "name_en": "Michael Venturi",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 8.6,
+        "min": 88,
+        "goals": 0,
+        "assists": 2,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 6.7,
+        "min": 81,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 7.6,
+        "min": 77,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 6.9,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.5,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第4轮，卡坦扎罗1929 0-4 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为詹卢卡·布西奥。"
+  },
+  {
+    "id": 202809,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 9,
+    "round_label": "第 9 轮",
+    "date": "2028-09-03 18:00",
+    "date_short": "09-03 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "克拉科维亚",
+    "away_code": "CRA",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第9轮：奥波莱奥德拉 1-0 克拉科维亚",
+      "summary": "2028/29赛季波甲第9轮，奥波莱奥德拉 1-0 克拉科维亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第9轮：奥波莱奥德拉 1-0 克拉科维亚",
+        "summary": "2028/29赛季波甲第9轮，奥波莱奥德拉 1-0 克拉科维亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第9轮，奥波莱奥德拉 1-0 克拉科维亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Andrés Castrín带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第9轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 392,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 109,
+            "content": "太解气了！一球小胜拿下关键 3 分，Andrés Castrín 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 146,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 183,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第9轮，奥波莱奥德拉 1-0 克拉科维亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。"
+  },
+  {
+    "id": 300003,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 3,
+    "round_label": "第 3 轮",
+    "date": "2028-08-30 20:00",
+    "date_short": "08-30 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "曼托瓦1911",
+    "away_code": "CLB",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "马尔科·法尔吉",
+        "player_zh": "法尔吉"
+      },
+      {
+        "minute": 34,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第3轮：威尼斯 2-0 曼托瓦1911",
+      "summary": "2028/29赛季意乙第3轮，威尼斯 2-0 曼托瓦1911。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第3轮：威尼斯 2-0 曼托瓦1911",
+        "summary": "2028/29赛季意乙第3轮，威尼斯 2-0 曼托瓦1911。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第3轮，威尼斯 2-0 曼托瓦1911。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，俵积田晃太带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 362,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 399,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 116,
+            "content": "门将 西拉斯·胡贝尔 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 153,
+            "content": "太解气了！一球小胜拿下关键 3 分，俵积田晃太 在关键时刻永远靠得住！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 8.3,
+        "min": 88,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.7,
+        "min": 88,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.8,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 6.4,
+        "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第3轮，威尼斯 2-0 曼托瓦1911。门将西拉斯·胡贝尔把守球门，本场最佳球员为俵积田晃太。"
+  },
+  {
+    "id": 202808,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 8,
+    "round_label": "第 8 轮",
+    "date": "2028-08-30 18:00",
+    "date_short": "08-30 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "阿尔卡格丁尼亚",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "阿尔卡格丁尼亚主场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第8轮：阿尔卡格丁尼亚 1-0 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第8轮，阿尔卡格丁尼亚 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Jakub Falkiewicz。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第8轮：阿尔卡格丁尼亚 1-0 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第8轮，阿尔卡格丁尼亚 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Jakub Falkiewicz。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第8轮，阿尔卡格丁尼亚 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Jakub Falkiewicz。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Jakub Falkiewicz带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第8轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 271,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 308,
+            "content": "虽然结果不如意，但 Jakub Falkiewicz 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 345,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 382,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "Jakub Falkiewicz",
+        "name_zh": "Jakub Falkiewicz",
+        "name_en": "Jakub Falkiewicz",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC2",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 6.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.3,
+        "min": 84,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 54,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第8轮，阿尔卡格丁尼亚 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Jakub Falkiewicz。"
+  },
+  {
+    "id": 300002,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 2,
+    "round_label": "第 2 轮",
+    "date": "2028-08-27 20:00",
+    "date_short": "08-27 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "弗洛西诺内",
+    "away_code": "CLB",
+    "score_home": 6,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 34,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 50,
+        "player": "阿科尔·亚当斯",
+        "player_zh": "亚当斯"
+      },
+      {
+        "minute": 66,
+        "player": "路易斯·金特罗",
+        "player_zh": "金特罗"
+      },
+      {
+        "minute": 82,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      },
+      {
+        "minute": 89,
+        "player": "俵积田晃太",
+        "player_zh": "俵积田"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第2轮：威尼斯 6-0 弗洛西诺内",
+      "summary": "2028/29赛季意乙第2轮，威尼斯 6-0 弗洛西诺内。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第2轮：威尼斯 6-0 弗洛西诺内",
+        "summary": "2028/29赛季意乙第2轮，威尼斯 6-0 弗洛西诺内。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第2轮，威尼斯 6-0 弗洛西诺内。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，阿科尔·亚当斯带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 137,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，阿科尔·亚当斯 状态火热得发烫！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 174,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 西拉斯·胡贝尔 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 211,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 248,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 10.0,
+        "min": 90,
+        "goals": 3,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 9.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 8.9,
+        "min": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "代克斯特拉",
+        "name_zh": "伊莱贾·代克斯特拉",
+        "name_en": "Elijah Dijkstra",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 10.0,
+        "min": 74,
+        "goals": 2,
+        "assists": 2,
+        "is_mvp": true
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.7,
+        "min": 68,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.6,
+        "min": 68,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.8,
+        "min": 59,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第2轮，威尼斯 6-0 弗洛西诺内。门将西拉斯·胡贝尔把守球门，本场最佳球员为阿科尔·亚当斯。"
+  },
+  {
+    "id": 202807,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 7,
+    "round_label": "第 7 轮",
+    "date": "2028-08-26 18:00",
+    "date_short": "08-26 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "KGHM卢宾扎格列比",
+    "away_code": "LUB",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第7轮：奥波莱奥德拉 1-0 KGHM卢宾扎格列比",
+      "summary": "2028/29赛季波甲第7轮，奥波莱奥德拉 1-0 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第7轮：奥波莱奥德拉 1-0 KGHM卢宾扎格列比",
+        "summary": "2028/29赛季波甲第7轮，奥波莱奥德拉 1-0 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第7轮，奥波莱奥德拉 1-0 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Andrés Castrín带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第7轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 314,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 351,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 388,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 105,
+            "content": "太解气了！一球小胜拿下关键 3 分，Andrés Castrín 在关键时刻永远靠得住！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DR",
+        "name": "Andrés Castrín",
+        "name_zh": "Andrés Castrín",
+        "name_en": "Andrés Castrín",
+        "number": 10,
+        "rating": 8.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC1",
+        "name": "Kacper Urbański",
+        "name_zh": "Kacper Urbański",
+        "name_en": "Kacper Urbański",
+        "number": 10,
+        "rating": 6.4,
+        "min": 85,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "Miguel Román",
+        "name_zh": "Miguel Román",
+        "name_en": "Miguel Román",
+        "number": 10,
+        "rating": 6.4,
+        "min": 85,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季波甲第7轮，奥波莱奥德拉 1-0 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Andrés Castrín。"
+  },
+  {
+    "id": 300001,
+    "league_key": "serie_b",
+    "league_name": "意乙",
+    "league_badge": "意乙",
+    "league_flag": "circle-flags:it",
+    "round": 1,
+    "round_label": "第 1 轮",
+    "date": "2028-08-23 20:00",
+    "date_short": "08-23 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "蒙扎",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 2,
+    "stadium": "蒙扎主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "瓦斯科·莫雷拉",
+        "player_zh": "莫雷拉"
+      },
+      {
+        "minute": 34,
+        "player": "马克斯·阿夫斯滕",
+        "player_zh": "阿夫斯滕"
+      }
+    ],
+    "news": {
+      "title": "2028/29意乙第1轮：蒙扎 0-2 威尼斯",
+      "summary": "2028/29赛季意乙第1轮，蒙扎 0-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2028/29意乙第1轮：蒙扎 0-2 威尼斯",
+        "summary": "2028/29赛季意乙第1轮，蒙扎 0-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。",
+        "body": "【比赛焦点】\n2028/29赛季意乙第1轮，蒙扎 0-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将西拉斯·胡贝尔稳守防线，路易斯·金特罗带领球队完成全场战术部署。",
+        "tags": [
+          "意乙",
+          "威尼斯",
+          "第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 389,
+            "content": "太解气了！一球小胜拿下关键 3 分，路易斯·金特罗 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 106,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 143,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 180,
+            "content": "门将 西拉斯·胡贝尔 和后防线今晚居功至伟，三分到手比什么都实在！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-3-1",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "胡贝尔",
+        "name_zh": "西拉斯·胡贝尔",
+        "name_en": "Silas Huber",
+        "number": 1,
+        "rating": 7.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "俵积田",
+        "name_zh": "俵积田晃太",
+        "name_en": "Kota Tawaratsumida",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 7.2,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "科查普",
+        "name_zh": "阿梅尔·贝拉-科查普",
+        "name_en": "Armel Bella-Kotchap",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "邦多",
+        "name_zh": "沃伦·邦多",
+        "name_en": "Warren Bondo",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "亚当斯",
+        "name_zh": "阿科尔·亚当斯",
+        "name_en": "Akor Adams",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "金特罗",
+        "name_zh": "路易斯·金特罗",
+        "name_en": "Luis Quintero",
+        "number": 10,
+        "rating": 7.9,
+        "min": 84,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.5,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.6,
+        "min": 61,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 6.3,
+        "min": 61,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2028/29赛季意乙第1轮，蒙扎 0-2 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。"
+  },
+  {
+    "id": 202806,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 6,
+    "round_label": "第 6 轮",
+    "date": "2028-08-20 18:00",
+    "date_short": "08-20 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "梅莱茨钢铁",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "梅莱茨钢铁主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第6轮：梅莱茨钢铁 0-0 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第6轮，梅莱茨钢铁 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第6轮：梅莱茨钢铁 0-0 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第6轮，梅莱茨钢铁 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第6轮，梅莱茨钢铁 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第6轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 139,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 176,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 213,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 250,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第6轮，梅莱茨钢铁 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 202805,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 5,
+    "round_label": "第 5 轮",
+    "date": "2028-08-13 18:00",
+    "date_short": "08-13 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "琴斯托霍瓦",
+    "away_code": "CZE",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第5轮：奥波莱奥德拉 0-1 琴斯托霍瓦",
+      "summary": "2028/29赛季波甲第5轮，奥波莱奥德拉 0-1 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第5轮：奥波莱奥德拉 0-1 琴斯托霍瓦",
+        "summary": "2028/29赛季波甲第5轮，奥波莱奥德拉 0-1 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第5轮，奥波莱奥德拉 0-1 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第5轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 145,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 182,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 219,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 256,
+            "content": "虽然结果不如意，但 卡克佩尔·普日比乌科 拼到了最后，球迷继续支持主队！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第5轮，奥波莱奥德拉 0-1 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 202804,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 4,
+    "round_label": "第 4 轮",
+    "date": "2028-08-06 18:00",
+    "date_short": "08-06 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "乔治罗尼亚比亚韦斯托克",
+    "home_code": "JAG",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "乔治罗尼亚比亚韦斯托克主场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第4轮：乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第4轮，乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第4轮：乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第4轮，乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第4轮，乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第4轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 206,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 243,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 280,
+            "content": "虽然结果不如意，但 卡克佩尔·普日比乌科 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 317,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第4轮，乔治罗尼亚比亚韦斯托克 1-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 202803,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 3,
+    "round_label": "第 3 轮",
+    "date": "2028-07-29 18:00",
+    "date_short": "07-29 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "罗兹维泽夫",
+    "away_code": "WID",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第3轮：奥波莱奥德拉 1-1 罗兹维泽夫",
+      "summary": "2028/29赛季波甲第3轮，奥波莱奥德拉 1-1 罗兹维泽夫。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第3轮：奥波莱奥德拉 1-1 罗兹维泽夫",
+        "summary": "2028/29赛季波甲第3轮，奥波莱奥德拉 1-1 罗兹维泽夫。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第3轮，奥波莱奥德拉 1-1 罗兹维泽夫。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 261,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 298,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 335,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 372,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第3轮，奥波莱奥德拉 1-1 罗兹维泽夫。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 202802,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 2,
+    "round_label": "第 2 轮",
+    "date": "2028-07-23 18:00",
+    "date_short": "07-23 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "凯尔采科罗纳",
+    "away_code": "CLB",
+    "score_home": 1,
+    "score_away": 0,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第2轮：奥波莱奥德拉 1-0 凯尔采科罗纳",
+      "summary": "2028/29赛季波甲第2轮，奥波莱奥德拉 1-0 凯尔采科罗纳。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第2轮：奥波莱奥德拉 1-0 凯尔采科罗纳",
+        "summary": "2028/29赛季波甲第2轮，奥波莱奥德拉 1-0 凯尔采科罗纳。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第2轮，奥波莱奥德拉 1-0 凯尔采科罗纳。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 156,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 193,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 230,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 267,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第2轮，奥波莱奥德拉 1-0 凯尔采科罗纳。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 202801,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 1,
+    "round_label": "第 1 轮",
+    "date": "2028-07-16 18:00",
+    "date_short": "07-16 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "ŁKS洛迪兹",
+    "home_code": "KS",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 2,
+    "stadium": "ŁKS洛迪兹主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2028/29波甲第1轮：ŁKS洛迪兹 0-2 奥波莱奥德拉",
+      "summary": "2028/29赛季波甲第1轮，ŁKS洛迪兹 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2028/29波甲第1轮：ŁKS洛迪兹 0-2 奥波莱奥德拉",
+        "summary": "2028/29赛季波甲第1轮，ŁKS洛迪兹 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2028/29赛季波甲第1轮，ŁKS洛迪兹 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 100,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 137,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 174,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 211,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2028/29赛季波甲第1轮，ŁKS洛迪兹 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
     "id": 202706,
     "league_key": "pol_d1",
     "league_name": "波甲",
@@ -1082,228 +7180,6 @@
       }
     ],
     "war_report": "2027/28赛季波甲第2轮，奥波莱奥德拉 5-0 GKS卡托维兹。门将雅库布·蒙德日克首发把守球门，本场最佳球员为尼奥·拉普。"
-  },
-  {
-    "id": 202701,
-    "league_key": "pol_d1",
-    "league_name": "波甲",
-    "league_badge": "波甲",
-    "league_flag": "circle-flags:pl",
-    "round": 1,
-    "round_label": "第 1 轮",
-    "date": "2027-07-17 18:00",
-    "date_short": "07-17 周六",
-    "status": "FT",
-    "status_label": "完赛",
-    "is_overseas": true,
-    "home_team": "拉多米亚克",
-    "home_code": "RAD",
-    "away_team": "奥波莱奥德拉",
-    "away_code": "ODR",
-    "score_home": 1,
-    "score_away": 3,
-    "stadium": "拉多米亚克主场",
-    "xg": "1.65 - 1.10",
-    "shots": "14",
-    "shots_on_target": "6",
-    "distance_km": "113.2",
-    "scorers": [
-      {
-        "minute": 18,
-        "player": "乔丹·索拉迪奥",
-        "player_zh": "索拉迪奥"
-      },
-      {
-        "minute": 34,
-        "player": "尼奥·拉普",
-        "player_zh": "拉普"
-      },
-      {
-        "minute": 50,
-        "player": "王钰栋",
-        "player_zh": "王钰栋"
-      }
-    ],
-    "news": {
-      "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
-      "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
-      "reporter": "懂球云自动数据中心",
-      "dongqiudi_article": {
-        "title": "2027/28波甲第1轮：拉多米亚克 1-3 奥波莱奥德拉",
-        "summary": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。",
-        "body": "【比赛焦点】\n2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将雅库布·蒙德日克把守最后一关，王钰栋带领球队完成全场战术部署。",
-        "tags": [
-          "波甲",
-          "奥波莱奥德拉",
-          "第1轮"
-        ]
-      },
-      "hupu_thread": {
-        "coach_score": 9.0,
-        "comments": [
-          {
-            "username": "战术板侦探",
-            "tag": "北京",
-            "likes": 125,
-            "content": "太解气了！一球小胜拿下关键 3 分，王钰栋 在关键时刻永远靠得住！"
-          },
-          {
-            "username": "深夜看波甲",
-            "tag": "浙江 · 杭州",
-            "likes": 162,
-            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
-          },
-          {
-            "username": "欧洲二级联赛通",
-            "tag": "英国 · 曼彻斯特",
-            "likes": 199,
-            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
-          },
-          {
-            "username": "理性看球不喷人",
-            "tag": "福建 · 厦门",
-            "likes": 236,
-            "content": "门将 雅库布·蒙德日克 和后防线今晚居功至伟，三分到手比什么都实在！"
-          }
-        ]
-      }
-    },
-    "formation": "4-3-2-1",
-    "lineup": [
-      {
-        "pos": "ST",
-        "name": "索拉迪奥",
-        "name_zh": "乔丹·索拉迪奥",
-        "name_en": "Jordy Soladio",
-        "number": 10,
-        "rating": 7.4,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC1",
-        "name": "马蒂西克",
-        "name_zh": "米沃什·马蒂西克",
-        "name_en": "Miłosz Matysik",
-        "number": 10,
-        "rating": 7.0,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "GK",
-        "name": "蒙德日克",
-        "name_zh": "雅库布·蒙德日克",
-        "name_en": "Jakub Mądrzyk",
-        "number": 1,
-        "rating": 7.0,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DC2",
-        "name": "图蒂什基纳斯",
-        "name_zh": "阿尔特米尤斯·图蒂什基纳斯",
-        "name_en": "Artemijus Tutyškinas",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "铃木淳也",
-        "name_zh": "铃木淳也",
-        "name_en": "Junya Suzuki",
-        "number": 2,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AMR",
-        "name": "王钰栋",
-        "name_zh": "王钰栋",
-        "name_en": "Wang Yudong",
-        "number": 10,
-        "rating": 9.9,
-        "min": 81,
-        "goals": 1,
-        "assists": 2,
-        "is_mvp": true
-      },
-      {
-        "pos": "DL",
-        "name": "拉普",
-        "name_zh": "尼奥·拉普",
-        "name_en": "Neo Rapoo",
-        "number": 10,
-        "rating": 7.6,
-        "min": 75,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "MC1",
-        "name": "阿尔贝蒂",
-        "name_zh": "何塞·阿尔贝蒂",
-        "name_en": "José Alberti",
-        "number": 10,
-        "rating": 6.7,
-        "min": 70,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "MC2",
-        "name": "沃尔什",
-        "name_zh": "雷吉·沃尔什",
-        "name_en": "Reggie Walsh",
-        "number": 10,
-        "rating": 6.6,
-        "min": 70,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AML",
-        "name": "克尔克",
-        "name_zh": "吉拉诺·克尔克",
-        "name_en": "Gyrano Kerk",
-        "number": 10,
-        "rating": 6.4,
-        "min": 70,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "MC2",
-        "name": "伊安诺尼",
-        "name_zh": "爱德华多·伊安诺尼",
-        "name_en": "Edoardo Iannoni",
-        "number": 10,
-        "rating": 7.3,
-        "min": 20,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      }
-    ],
-    "war_report": "2027/28赛季波甲第1轮，拉多米亚克 1-3 奥波莱奥德拉。门将雅库布·蒙德日克首发把守球门，本场最佳球员为王钰栋。"
   },
   {
     "id": 1034,

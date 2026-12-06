@@ -1,9 +1,13 @@
 import json
 from pathlib import Path
 import datetime
+import glob
+import os
+import shutil
+import tempfile
 import fmsave
 
-SAVE_PATH = Path(r"C:\Users\Administrator\Documents\Sports Interactive\Football Manager 2024\games\耶稣 徐- 失​业中.fm")
+SAVE_DIR = r"C:\Users\Administrator\Documents\Sports Interactive\Football Manager 2024\games\*.fm"
 FOLLOWED_PATH = Path(r"I:\fm26-virton-hub\web\src\data\followed_clubs.json")
 
 # 货币换算系数常量 CURRENCY_MULTIPLIER (从底层原始单位换算为游戏显示货币)
@@ -57,6 +61,33 @@ ZH_NAME_MAP = {
     "Amadou Danté": "阿马杜·丹特",
     "Michał Gusta": "米哈乌·古斯塔",
     "Kamil Pędzich": "卡米尔·彭齐赫",
+    # Venezia FC
+    "Silas Huber": "西拉斯·胡贝尔",
+    "Kota Tawaratsumida": "俵积田晃太",
+    "Akor Adams": "阿科尔·亚当斯",
+    "Armel Bella-Kotchap": "阿梅尔·贝拉-科查普",
+    "Luis Quintero": "路易斯·金特罗",
+    "Warren Bondo": "沃伦·邦多",
+    "Gianluca Busio": "詹卢卡·布西奥",
+    "Mattéo Tramoni": "马泰奥·特拉莫尼",
+    "Albion Rrahmani": "阿尔比恩·拉赫马尼",
+    "Almugera Kabar": "阿尔穆格拉·卡巴尔",
+    "Elijah Dijkstra": "伊莱贾·代克斯特拉",
+    "Vasco Moreira": "瓦斯科·莫雷拉",
+    "Lamine Fanne": "拉明·范内",
+    "Andrea Adorante": "安德烈亚·阿多兰特",
+    "Marin Šverko": "马林·什韦尔科",
+    "Max Arfsten": "马克斯·阿夫斯滕",
+    "Þórir Jóhann Helgason": "索里尔·赫尔加松",
+    "Przemysław Frankowski": "普热梅斯瓦夫·弗兰科夫斯基",
+    "Michael Venturi": "迈克尔·文图里",
+    "Matteo Dagasso": "马泰奥·达加索",
+    "Marko Farji": "马尔科·法尔吉",
+    "Edoardo Mariani": "爱德华多·马里亚尼",
+    "Redouane Halhal": "里杜安·哈尔哈尔",
+    "Davide Donadei": "达维德·多纳代伊",
+    "Yevgen Morozov": "叶夫根·莫罗佐夫",
+    "Mario Perlingieri": "马里奥·佩林吉耶里",
 
     # Virton
     "Thomas Vincensini": "托马斯·文森辛尼",
@@ -105,6 +136,15 @@ NATION_MAP = {
     139: ("英格兰", "circle-flags:gb-eng"),
     153: ("立陶宛", "circle-flags:lt"),
     145: ("德国", "circle-flags:de"),
+    172: ("瑞士", "circle-flags:ch"),
+    33: ("尼日利亚", "circle-flags:ng"),
+    219: ("科索沃", "circle-flags:xk"),
+    158: ("荷兰", "circle-flags:nl"),
+    162: ("葡萄牙", "circle-flags:pt"),
+    148: ("冰岛", "circle-flags:is"),
+    60: ("伊拉克", "circle-flags:iq"),
+    29: ("摩洛哥", "circle-flags:ma"),
+    174: ("乌克兰", "circle-flags:ua"),
     109: ("法国", "circle-flags:fr"),
     101: ("比利时", "circle-flags:be"),
     102: ("波黑", "circle-flags:ba"),
@@ -253,43 +293,50 @@ def main():
     with open(FOLLOWED_PATH, 'r', encoding='utf-8') as f:
         followed_data = json.load(f)
 
-    with fmsave.open(str(SAVE_PATH)) as save:
-        all_players = list(save.players())
-        print(f"Total players in save: {len(all_players)}")
+    saves = sorted(glob.glob(SAVE_DIR), key=lambda x: -os.path.getmtime(x))
+    if not saves:
+        raise FileNotFoundError(f"No save found in {SAVE_DIR}")
+    latest_save = saves[0]
+    tmp_save = os.path.join(tempfile.gettempdir(), f"fm_squad_copy_{os.getpid()}.fm")
+    shutil.copy2(latest_save, tmp_save)
 
-        # 1. Odra Opole (club_uid = 129566)
-        odra_club = next((c for c in followed_data if c['id'] == 'odra' or c['id'] == 'odra_opole'), None)
-        if odra_club:
-            odra_fm = [p for p in all_players if p.club_uid == 129566 and getattr(p.ability, 'current', 0) >= 40]
-            # sort by CA desc
-            odra_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
-            print(f"First team Odra Opole players: {len(odra_fm)}")
-            
-            squad_list = []
-            assigned_nums = set()
-            for idx, p in enumerate(odra_fm[:26]):
-                num = idx + 1
-                squad_list.append(extract_player_data(p, num))
-            
-            odra_club['squad'] = squad_list
-            total_odra = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in odra_fm[:26])
-            odra_club['market_value'] = f"€{total_odra / 10000:.1f}万"
+    try:
+        with fmsave.open(tmp_save) as save:
+            all_players = list(save.players())
+            print(f"Total players in save: {len(all_players)}")
 
-        # 2. Virton (club_uid = 292)
-        virton_club = next((c for c in followed_data if c['id'] == 'virton'), None)
-        if virton_club:
-            virton_fm = [p for p in all_players if p.club_uid == 292]
-            virton_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
-            print(f"Virton players: {len(virton_fm)}")
-            
-            squad_list = []
-            for idx, p in enumerate(virton_fm[:24]):
-                num = idx + 1
-                squad_list.append(extract_player_data(p, num))
-            
-            virton_club['squad'] = squad_list
-            total_virton = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in virton_fm[:24])
-            virton_club['market_value'] = f"€{total_virton / 10000:.1f}万"
+            # 0. Venezia FC (club_uid = 1179)
+            ven_club = next((c for c in followed_data if c['id'] == 'venezia'), None)
+            if ven_club:
+                ven_fm = [p for p in all_players if p.club_uid == 1179 and getattr(p.ability, 'current', 0) >= 60]
+                ven_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
+                print(f"First team Venezia FC players: {len(ven_fm)}")
+                ven_club['squad'] = [extract_player_data(p, idx + 1) for idx, p in enumerate(ven_fm[:26])]
+                total_ven = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in ven_fm[:26])
+                ven_club['market_value'] = f"€{total_ven / 10000:.1f}万"
+
+            # 1. Odra Opole (club_uid = 129566)
+            odra_club = next((c for c in followed_data if c['id'] == 'odra' or c['id'] == 'odra_opole'), None)
+            if odra_club:
+                odra_fm = [p for p in all_players if p.club_uid == 129566 and getattr(p.ability, 'current', 0) >= 40]
+                odra_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
+                print(f"First team Odra Opole players: {len(odra_fm)}")
+                odra_club['squad'] = [extract_player_data(p, idx + 1) for idx, p in enumerate(odra_fm[:26])]
+                total_odra = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in odra_fm[:26])
+                odra_club['market_value'] = f"€{total_odra / 10000:.1f}万"
+
+            # 2. Virton (club_uid = 292)
+            virton_club = next((c for c in followed_data if c['id'] == 'virton'), None)
+            if virton_club:
+                virton_fm = [p for p in all_players if p.club_uid == 292]
+                virton_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
+                print(f"Virton players: {len(virton_fm)}")
+                virton_club['squad'] = [extract_player_data(p, idx + 1) for idx, p in enumerate(virton_fm[:24])]
+                total_virton = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in virton_fm[:24])
+                virton_club['market_value'] = f"€{total_virton / 10000:.1f}万"
+    finally:
+        if os.path.exists(tmp_save):
+            os.remove(tmp_save)
 
     with open(FOLLOWED_PATH, 'w', encoding='utf-8') as f:
         json.dump(followed_data, f, ensure_ascii=False, indent=2)
