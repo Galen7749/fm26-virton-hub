@@ -251,8 +251,10 @@
                   <Icon icon="circle-flags:pl" class="w-3.5 h-3.5 rounded-full" />
                   <span>奥波莱奥德拉 (Odra Opole)</span>
                 </span>
-                <span class="text-[9px] bg-red-950 text-red-300 border border-red-800 px-1.5 py-0.5 rounded font-bold">
-                  执教中 (进行中)
+                <span class="text-[9px] px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1"
+                  :class="phoneData.career_current ? 'bg-amber-950/80 text-amber-300 border border-amber-800/80' : 'bg-red-950 text-red-300 border border-red-800'">
+                  <Icon v-if="phoneData.career_current" icon="lucide:trophy" class="w-2.5 h-2.5 text-amber-400" />
+                  <span>{{ phoneData.career_odra?.status || (phoneData.career_current ? '已离任' : '执教中 (进行中)') }}</span>
                 </span>
               </div>
               <p class="text-[11px] text-slate-300 leading-relaxed">

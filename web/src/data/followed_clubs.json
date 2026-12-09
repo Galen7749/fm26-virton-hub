@@ -2378,8 +2378,8 @@
     "league_name": "波兰甲级联赛 (波甲)",
     "league_short": "波甲",
     "rank": 6,
-    "rank_desc": "第 6 名 (2028/29 进行中)",
-    "standing_summary": "8胜 7平 5负 · 积31分 · 进19球失14球 · 净胜+5",
+    "rank_desc": "2027/28 已完结",
+    "standing_summary": "12胜 0平 3负 · 积36分 · 进42球失17球 · 净胜+25",
     "manager": "徐烨苏",
     "manager_nationality": "中国",
     "manager_flag": "circle-flags:cn",
@@ -2389,19 +2389,19 @@
     "founded": 1945,
     "form": [
       "W",
-      "D",
+      "L",
       "W",
       "W",
-      "D"
+      "W"
     ],
     "stats": {
-      "played": 20,
-      "won": 8,
-      "drawn": 7,
-      "lost": 5,
-      "gf": 19,
-      "ga": 14,
-      "points": 31
+      "played": 15,
+      "won": 12,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 42,
+      "ga": 17,
+      "points": 36
     },
     "dynamics": [
       {
@@ -2438,89 +2438,39 @@
     "matches": {
       "completed": [
         {
-          "id": 202820,
-          "round_label": "第 20 轮",
-          "date": "2029-01-28",
-          "home_team": "罗兹维泽夫",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 1,
-          "score_away": 1,
-          "scorers": ""
-        },
-        {
-          "id": 202819,
-          "round_label": "第 19 轮",
-          "date": "2028-12-02",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "ŁKS洛迪兹",
-          "score_home": 2,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202818,
-          "round_label": "第 18 轮",
-          "date": "2028-11-26",
-          "home_team": "凯尔采科罗纳",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 2,
-          "score_away": 3,
-          "scorers": "18' 克尔克 · 34' Miguel Román"
-        },
-        {
-          "id": 202817,
-          "round_label": "第 17 轮",
-          "date": "2028-11-12",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "维斯拉克拉科",
-          "score_home": 0,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202816,
-          "round_label": "第 16 轮",
-          "date": "2028-11-05",
-          "home_team": "什切青波贡",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 0,
-          "score_away": 1,
-          "scorers": ""
-        },
-        {
-          "id": 202815,
+          "id": 202715,
           "round_label": "第 15 轮",
-          "date": "2028-10-27",
+          "date": "2028-05-21",
           "home_team": "奥波莱奥德拉",
-          "away_team": "维彻兹塔克拉库瓦",
+          "away_team": "罗兹维泽夫",
+          "score_home": 4,
+          "score_away": 0,
+          "scorers": ""
+        },
+        {
+          "id": 202714,
+          "round_label": "第 14 轮",
+          "date": "2028-05-13",
+          "home_team": "维斯拉克拉科",
+          "away_team": "奥波莱奥德拉",
+          "score_home": 1,
+          "score_away": 3,
+          "scorers": ""
+        },
+        {
+          "id": 202713,
+          "round_label": "第 13 轮",
+          "date": "2028-05-07",
+          "home_team": "奥波莱奥德拉",
+          "away_team": "弗罗茨瓦夫西里西亚",
           "score_home": 2,
           "score_away": 1,
           "scorers": ""
         },
         {
-          "id": 202814,
-          "round_label": "第 14 轮",
-          "date": "2028-10-22",
-          "home_team": "波兹南莱赫",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 1,
-          "score_away": 1,
-          "scorers": ""
-        },
-        {
-          "id": 202813,
-          "round_label": "第 13 轮",
-          "date": "2028-10-13",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "华沙莱吉亚",
-          "score_home": 0,
-          "score_away": 1,
-          "scorers": ""
-        },
-        {
-          "id": 202812,
+          "id": 202712,
           "round_label": "第 12 轮",
-          "date": "2028-10-06",
+          "date": "2028-04-22",
           "home_team": "扎布热戈尔尼克",
           "away_team": "奥波莱奥德拉",
           "score_home": 2,
@@ -2528,145 +2478,117 @@
           "scorers": ""
         },
         {
-          "id": 202811,
+          "id": 202711,
           "round_label": "第 11 轮",
-          "date": "2028-09-17",
+          "date": "2028-04-16",
           "home_team": "奥波莱奥德拉",
-          "away_team": "弗罗茨瓦夫西里西亚",
-          "score_home": 0,
-          "score_away": 0,
+          "away_team": "莫托路宾",
+          "score_home": 3,
+          "score_away": 1,
           "scorers": ""
         },
         {
-          "id": 202810,
+          "id": 202710,
           "round_label": "第 10 轮",
-          "date": "2028-09-10",
-          "home_team": "莫托路宾",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 2,
-          "score_away": 2,
-          "scorers": ""
-        },
-        {
-          "id": 202809,
-          "round_label": "第 9 轮",
-          "date": "2028-09-03",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "克拉科维亚",
-          "score_home": 1,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202808,
-          "round_label": "第 8 轮",
-          "date": "2028-08-30",
-          "home_team": "阿尔卡格丁尼亚",
-          "away_team": "奥波莱奥德拉",
-          "score_home": 1,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202807,
-          "round_label": "第 7 轮",
-          "date": "2028-08-26",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "KGHM卢宾扎格列比",
-          "score_home": 1,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202806,
-          "round_label": "第 6 轮",
-          "date": "2028-08-20",
-          "home_team": "梅莱茨钢铁",
+          "date": "2028-04-09",
+          "home_team": "凯尔采科罗纳",
           "away_team": "奥波莱奥德拉",
           "score_home": 0,
-          "score_away": 0,
+          "score_away": 4,
           "scorers": ""
         },
         {
-          "id": 202805,
-          "round_label": "第 5 轮",
-          "date": "2028-08-13",
+          "id": 202709,
+          "round_label": "第 9 轮",
+          "date": "2028-04-01",
           "home_team": "奥波莱奥德拉",
           "away_team": "琴斯托霍瓦",
-          "score_home": 0,
+          "score_home": 4,
           "score_away": 1,
           "scorers": ""
         },
         {
-          "id": 202804,
-          "round_label": "第 4 轮",
-          "date": "2028-08-06",
+          "id": 202708,
+          "round_label": "第 8 轮",
+          "date": "2028-03-19",
+          "home_team": "华沙莱吉亚",
+          "away_team": "奥波莱奥德拉",
+          "score_home": 3,
+          "score_away": 1,
+          "scorers": ""
+        },
+        {
+          "id": 202707,
+          "round_label": "第 7 轮",
+          "date": "2028-03-12",
+          "home_team": "奥波莱奥德拉",
+          "away_team": "阿尔卡格丁尼亚",
+          "score_home": 1,
+          "score_away": 0,
+          "scorers": ""
+        },
+        {
+          "id": 202706,
+          "round_label": "第 6 轮",
+          "date": "2028-03-04",
           "home_team": "乔治罗尼亚比亚韦斯托克",
           "away_team": "奥波莱奥德拉",
-          "score_home": 1,
-          "score_away": 0,
-          "scorers": ""
-        },
-        {
-          "id": 202803,
-          "round_label": "第 3 轮",
-          "date": "2028-07-29",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "罗兹维泽夫",
-          "score_home": 1,
+          "score_home": 2,
           "score_away": 1,
           "scorers": ""
         },
         {
-          "id": 202802,
-          "round_label": "第 2 轮",
-          "date": "2028-07-23",
+          "id": 202705,
+          "round_label": "第 5 轮",
+          "date": "2028-02-27",
           "home_team": "奥波莱奥德拉",
-          "away_team": "凯尔采科罗纳",
-          "score_home": 1,
-          "score_away": 0,
-          "scorers": ""
+          "away_team": "克拉科维亚",
+          "score_home": 4,
+          "score_away": 2,
+          "scorers": "18' Lukas Nmecha · 34' 克尔克"
         },
         {
-          "id": 202801,
-          "round_label": "第 1 轮",
-          "date": "2028-07-16",
-          "home_team": "ŁKS洛迪兹",
+          "id": 202704,
+          "round_label": "第 4 轮",
+          "date": "2028-02-20",
+          "home_team": "KGHM卢宾扎格列比",
           "away_team": "奥波莱奥德拉",
           "score_home": 0,
           "score_away": 2,
+          "scorers": "18' 王钰栋 · 34' 王钰栋"
+        },
+        {
+          "id": 202703,
+          "round_label": "第 3 轮",
+          "date": "2028-02-13",
+          "home_team": "奥波莱奥德拉",
+          "away_team": "格但斯克莱吉亚",
+          "score_home": 4,
+          "score_away": 1,
+          "scorers": "18' Lukas Nmecha"
+        },
+        {
+          "id": 202702,
+          "round_label": "第 2 轮",
+          "date": "2028-02-06",
+          "home_team": "维彻兹塔克拉库瓦",
+          "away_team": "奥波莱奥德拉",
+          "score_home": 3,
+          "score_away": 6,
+          "scorers": "18' 索拉迪奥 · 34' 多恩科尔 · 50' 克尔克 · 66' 拉普 · 82' 王钰栋"
+        },
+        {
+          "id": 202701,
+          "round_label": "第 1 轮",
+          "date": "2028-01-30",
+          "home_team": "奥波莱奥德拉",
+          "away_team": "波兹南莱赫",
+          "score_home": 2,
+          "score_away": 0,
           "scorers": ""
         }
       ],
-      "upcoming": [
-        {
-          "id": 9021,
-          "round_label": "第 21 轮",
-          "date": "2029-02-02",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "乔治罗尼亚比亚韦斯托克",
-          "stadium": "奥波莱市政球场",
-          "note": "主场比赛"
-        },
-        {
-          "id": 9022,
-          "round_label": "第 22 轮",
-          "date": "2029-02-11",
-          "home_team": "琴斯托霍瓦",
-          "away_team": "奥波莱奥德拉",
-          "stadium": "琴斯托霍瓦主场",
-          "note": "客场出征"
-        },
-        {
-          "id": 9023,
-          "round_label": "第 23 轮",
-          "date": "2029-02-18",
-          "home_team": "奥波莱奥德拉",
-          "away_team": "梅莱茨钢铁",
-          "stadium": "奥波莱市政球场",
-          "note": "主场比赛"
-        }
-      ]
+      "upcoming": []
     },
     "squad": [
       {
@@ -4835,260 +4757,6 @@
     },
     "seasons": [
       {
-        "key": "2028/29",
-        "label": "2028/29 当前",
-        "rank_desc": "第 6 名 (2028/29 进行中)",
-        "stats": {
-          "played": 20,
-          "won": 8,
-          "drawn": 7,
-          "lost": 5,
-          "gf": 19,
-          "ga": 14,
-          "points": 31
-        },
-        "recent_form": [
-          "W",
-          "D",
-          "W",
-          "W",
-          "D"
-        ],
-        "matches": {
-          "completed": [
-            {
-              "id": 202820,
-              "round_label": "第 20 轮",
-              "date": "2029-01-28",
-              "home_team": "罗兹维泽夫",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 1,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202819,
-              "round_label": "第 19 轮",
-              "date": "2028-12-02",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "ŁKS洛迪兹",
-              "score_home": 2,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202818,
-              "round_label": "第 18 轮",
-              "date": "2028-11-26",
-              "home_team": "凯尔采科罗纳",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 2,
-              "score_away": 3,
-              "scorers": "18' 克尔克 · 34' Miguel Román"
-            },
-            {
-              "id": 202817,
-              "round_label": "第 17 轮",
-              "date": "2028-11-12",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "维斯拉克拉科",
-              "score_home": 0,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202816,
-              "round_label": "第 16 轮",
-              "date": "2028-11-05",
-              "home_team": "什切青波贡",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 0,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202815,
-              "round_label": "第 15 轮",
-              "date": "2028-10-27",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "维彻兹塔克拉库瓦",
-              "score_home": 2,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202814,
-              "round_label": "第 14 轮",
-              "date": "2028-10-22",
-              "home_team": "波兹南莱赫",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 1,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202813,
-              "round_label": "第 13 轮",
-              "date": "2028-10-13",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "华沙莱吉亚",
-              "score_home": 0,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202812,
-              "round_label": "第 12 轮",
-              "date": "2028-10-06",
-              "home_team": "扎布热戈尔尼克",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 2,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202811,
-              "round_label": "第 11 轮",
-              "date": "2028-09-17",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "弗罗茨瓦夫西里西亚",
-              "score_home": 0,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202810,
-              "round_label": "第 10 轮",
-              "date": "2028-09-10",
-              "home_team": "莫托路宾",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 2,
-              "score_away": 2,
-              "scorers": ""
-            },
-            {
-              "id": 202809,
-              "round_label": "第 9 轮",
-              "date": "2028-09-03",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "克拉科维亚",
-              "score_home": 1,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202808,
-              "round_label": "第 8 轮",
-              "date": "2028-08-30",
-              "home_team": "阿尔卡格丁尼亚",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 1,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202807,
-              "round_label": "第 7 轮",
-              "date": "2028-08-26",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "KGHM卢宾扎格列比",
-              "score_home": 1,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202806,
-              "round_label": "第 6 轮",
-              "date": "2028-08-20",
-              "home_team": "梅莱茨钢铁",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 0,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202805,
-              "round_label": "第 5 轮",
-              "date": "2028-08-13",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "琴斯托霍瓦",
-              "score_home": 0,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202804,
-              "round_label": "第 4 轮",
-              "date": "2028-08-06",
-              "home_team": "乔治罗尼亚比亚韦斯托克",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 1,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202803,
-              "round_label": "第 3 轮",
-              "date": "2028-07-29",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "罗兹维泽夫",
-              "score_home": 1,
-              "score_away": 1,
-              "scorers": ""
-            },
-            {
-              "id": 202802,
-              "round_label": "第 2 轮",
-              "date": "2028-07-23",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "凯尔采科罗纳",
-              "score_home": 1,
-              "score_away": 0,
-              "scorers": ""
-            },
-            {
-              "id": 202801,
-              "round_label": "第 1 轮",
-              "date": "2028-07-16",
-              "home_team": "ŁKS洛迪兹",
-              "away_team": "奥波莱奥德拉",
-              "score_home": 0,
-              "score_away": 2,
-              "scorers": ""
-            }
-          ],
-          "upcoming": [
-            {
-              "id": 9021,
-              "round_label": "第 21 轮",
-              "date": "2029-02-02",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "乔治罗尼亚比亚韦斯托克",
-              "stadium": "奥波莱市政球场",
-              "note": "主场比赛"
-            },
-            {
-              "id": 9022,
-              "round_label": "第 22 轮",
-              "date": "2029-02-11",
-              "home_team": "琴斯托霍瓦",
-              "away_team": "奥波莱奥德拉",
-              "stadium": "琴斯托霍瓦主场",
-              "note": "客场出征"
-            },
-            {
-              "id": 9023,
-              "round_label": "第 23 轮",
-              "date": "2029-02-18",
-              "home_team": "奥波莱奥德拉",
-              "away_team": "梅莱茨钢铁",
-              "stadium": "奥波莱市政球场",
-              "note": "主场比赛"
-            }
-          ]
-        }
-      },
-      {
         "key": "2027/28",
         "label": "2027/28 当前",
         "rank_desc": "2027/28 已完结",
@@ -5267,10 +4935,10 @@
     ],
     "recent_form": [
       "W",
-      "D",
+      "L",
       "W",
       "W",
-      "D"
+      "W"
     ]
   },
   {

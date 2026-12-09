@@ -646,11 +646,11 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
         ],
         key=lambda f: f.date,
     )
-    # 同时统计执教奥波莱以来的全部历史赛程 (用于 Manager OS 生涯总战绩)
+    # 同时统计执教奥波莱期间的历史联赛赛程 (2026-07-01 至 2028-06-24 离任赴任威尼斯前，严禁计入离任后 AI 战绩)
     odra_career_played = [
         f for f in all_fixtures
         if getattr(f, "competition_id", None) == 188
-        and getattr(f, "date", datetime.date(1900, 1, 1)) >= datetime.date(2026, 7, 1)
+        and datetime.date(2026, 7, 1) <= getattr(f, "date", datetime.date(1900, 1, 1)) <= datetime.date(2028, 6, 24)
         and getattr(f, "home_goals", None) is not None
         and (team_to_club.get(f.home_team_id, (None,))[0] == 129566 or team_to_club.get(f.away_team_id, (None,))[0] == 129566)
     ]
@@ -1128,12 +1128,40 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
     followed_path.write_text(json.dumps(clubs, ensure_ascii=False, indent=2), encoding="utf-8")
     print("✅ followed_clubs.json 已同步")
 
-    # 同步 Manager OS (manager_phone.json) - 自动适配当前执教主队
+    # 同步 Manager OS (manager_phone.json) - 自动适配当前执教主队与真实合同/执照状态
     managed_list = list(save.managed_clubs())
     active_club_uid = getattr(managed_list[0], "club_uid", 129566) if managed_list else 129566
+    mgr_staff_uid = getattr(managed_list[0], "manager_staff_uid", None) if managed_list else None
     phone_path = DATA_DIR / "manager_phone.json"
     phone_data = json.loads(phone_path.read_text(encoding="utf-8"))
     phone_data["manager"]["name"] = COACH_DISPLAY_FULL
+    phone_data["manager"]["tactical_style"] = "高位逼抢 / 快速短传渗透 / 4-3-3"
+
+    # 从存档读取主帅真实合同起止日期
+    if mgr_staff_uid:
+        for st in save.staff():
+            if getattr(st, "uid", None) == mgr_staff_uid:
+                cs = getattr(st, "contract_start", None)
+                ce = getattr(st, "contract_end", None)
+                if cs and ce:
+                    yrs = max(1, round((ce - cs).days / 365))
+                    phone_data["manager"]["contract"] = f"{cs.year}年{cs.month}月 - {ce.year}年{ce.month}月 ({yrs}年)"
+                break
+
+    # 若当前游戏日期已过 2027-06-01，欧足联 A/Pro 进修看板自动同步为已结业获证
+    if save.info.game_date >= datetime.date(2027, 6, 1) and isinstance(phone_data.get("coaching_badge"), dict):
+        cb = phone_data["coaching_badge"]
+        cb["current_level"] = "欧足联 A 级 / Pro 职业级 (UEFA A/Pro)"
+        cb["status"] = "已结业获证 (全额资助完成)"
+        cb["progress_percent"] = 100
+        cb["expected_completion"] = "2027 年 5 月 (已完成)"
+        cb["compliance_status"] = "最高级执教资质合规"
+        for mod in cb.get("modules", []):
+            if mod.get("status") != "已通过":
+                mod["status"] = "已通过"
+                if mod.get("score") in ("考核中", "预计2027"):
+                    mod["score"] = "优秀结业"
+
     if active_club_uid == 1179:
         phone_data["manager"]["club_name"] = "威尼斯足球俱乐部 (Venezia FC)"
         phone_data["manager"]["league"] = "意大利乙级联赛 (Serie B)"
@@ -1146,27 +1174,45 @@ def sync_all_matches_and_clubs(save, team_to_club, players_info, standings_summa
             "record_text": f"{v_tot}战{vw}胜{vd}平{vl}负",
             "goals_text": f"{vgf}-{vga}",
             "win_rate": v_wr,
-            "summary": f"2028年出任威尼斯主帅。目前意乙{v_tot}轮取得{vw}胜{vd}平{vl}负积{vw*3+vd}分，领跑升级区。",
+            "summary": f"2028年6月出任威尼斯主帅。目前意乙{v_tot}轮取得{vw}胜{vd}平{vl}负积{vw*3+vd}分，领跑升级区。",
         }
-    cw = cd_ = cl = cgf = cga = 0
+
+    # 按日期去重合并 all_matches.json 与存档中 2026-07-01 ~ 2028-06-24 执教奥波莱期间的真实联赛战绩
+    odra_seen = {}
+    for m in main_matches:
+        dt = (m.get("date") or "")[:10]
+        if "2026-07-01" <= dt <= "2028-06-24" and ("奥波莱" in m.get("home_team", "") or "奥波莱" in m.get("away_team", "")) and m.get("score_home") is not None:
+            is_h = "奥波莱" in m["home_team"]
+            g1, g2 = (int(m["score_home"]), int(m["score_away"])) if is_h else (int(m["score_away"]), int(m["score_home"]))
+            odra_seen[dt] = (g1, g2)
     for f in odra_career_played:
+        dt = f.date.strftime("%Y-%m-%d")
         h_uid = team_to_club.get(f.home_team_id, (None,))[0]
         sh, sa = int(f.home_goals), int(f.away_goals)
-        gf, ga = (sh, sa) if h_uid == 129566 else (sa, sh)
-        cgf += gf; cga += ga
-        if gf > ga: cw += 1
-        elif gf == ga: cd_ += 1
-        else: cl += 1
-    total_played = len(odra_career_played)
+        odra_seen[dt] = (sh, sa) if h_uid == 129566 else (sa, sh)
+
+    cw = sum(1 for g1, g2 in odra_seen.values() if g1 > g2)
+    cd_ = sum(1 for g1, g2 in odra_seen.values() if g1 == g2)
+    cl = sum(1 for g1, g2 in odra_seen.values() if g1 < g2)
+    cgf = sum(g1 for g1, g2 in odra_seen.values())
+    cga = sum(g2 for g1, g2 in odra_seen.values())
+    total_played = len(odra_seen)
     win_rate = f"{round((cw / total_played) * 100)}%" if total_played > 0 else "0%"
+    odra_left = (active_club_uid != 129566)
     phone_data["career_odra"] = {
+        "status": "波甲夺冠 / 欧战练兵 (已离任)" if odra_left else "执教中 (进行中)",
         "record_text": f"{total_played}战{cw}胜{cd_}平{cl}负",
         "goals_text": f"{cgf}-{cga}",
         "win_rate": win_rate,
-        "summary": f"2026年7月出任主帅。已执教波甲{total_played}轮，取得{cw}胜{cd_}平{cl}负积{cw * 3 + cd_}分，俱乐部全额资助欧足联A/Pro执照。",
+        "summary": (
+            f"2026年7月至2028年6月执教。首季率队波甲夺冠升入波超，次季征战波超与欧联杯，共记录联赛{total_played}场（{cw}胜{cd_}平{cl}负），俱乐部全额资助完成欧足联A/Pro执照。"
+            if odra_left
+            else f"2026年7月出任主帅。已执教波甲/波超{total_played}轮，取得{cw}胜{cd_}平{cl}负，俱乐部全额资助欧足联A/Pro执照。"
+        ),
     }
     phone_path.write_text(json.dumps(phone_data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"✅ Manager OS (manager_phone.json) 已更新：{phone_data['career_odra']['record_text']} | 胜率 {win_rate}")
+    active_stat = phone_data.get("career_current") if active_club_uid == 1179 else phone_data["career_odra"]
+    print(f"✅ Manager OS (manager_phone.json) 已更新：{active_stat['record_text']} | 胜率 {active_stat['win_rate']}")
 
     return main_matches, newly_added_matches
 

@@ -6,18 +6,18 @@
     "club_logo": "",
     "league": "意大利乙级联赛 (Serie B)",
     "role": "主教练 (Head Coach)",
-    "contract": "2026年7月 - 2028年6月 (2年)",
-    "tactical_style": "高位逼抢 / 快速短传渗透 / 4-2-3-1"
+    "contract": "2028年6月 - 2030年6月 (2年)",
+    "tactical_style": "高位逼抢 / 快速短传渗透 / 4-3-3"
   },
   "coaching_badge": {
     "title": "欧足联教练执照进修看板",
-    "current_level": "欧足联 B 级 (UEFA B License)",
+    "current_level": "欧足联 A 级 / Pro 职业级 (UEFA A/Pro)",
     "target_level": "欧足联 A 级 / Pro 职业级 (UEFA A/Pro)",
     "sponsor": "波兰奥波莱奥德拉俱乐部 (全额资助)",
-    "status": "官方在读进修中",
-    "progress_percent": 45,
-    "expected_completion": "2027 年 5 月",
-    "compliance_status": "合规执教中 (免除无证罚款)",
+    "status": "已结业获证 (全额资助完成)",
+    "progress_percent": 100,
+    "expected_completion": "2027 年 5 月 (已完成)",
+    "compliance_status": "最高级执教资质合规",
     "modules": [
       {
         "id": 1,
@@ -34,14 +34,14 @@
       {
         "id": 3,
         "name": "跨文化职业更衣室沟通与危机应对",
-        "status": "在读中",
-        "score": "考核中"
+        "status": "已通过",
+        "score": "优秀结业"
       },
       {
         "id": 4,
         "name": "波兰甲级联赛实操执教答辩与综合结业",
-        "status": "待考核",
-        "score": "预计2027"
+        "status": "已通过",
+        "score": "优秀结业"
       }
     ]
   },
@@ -84,10 +84,11 @@
     }
   ],
   "career_odra": {
-    "record_text": "35战20胜7平8负",
-    "goals_text": "61-31",
-    "win_rate": "57%",
-    "summary": "2026年7月出任主帅。已执教波甲35轮，取得20胜7平8负积67分，俱乐部全额资助欧足联A/Pro执照。"
+    "status": "波甲夺冠 / 欧战练兵 (已离任)",
+    "record_text": "54战33胜11平10负",
+    "goals_text": "129-68",
+    "win_rate": "61%",
+    "summary": "2026年7月至2028年6月执教。首季率队波甲夺冠升入波超，次季征战波超与欧联杯，共记录联赛54场（33胜11平10负），俱乐部全额资助完成欧足联A/Pro执照。"
   },
   "career_current": {
     "club_name": "威尼斯足球俱乐部 (Venezia FC)",
@@ -96,6 +97,6 @@
     "record_text": "25战21胜3平1负",
     "goals_text": "78-13",
     "win_rate": "84%",
-    "summary": "2028年出任威尼斯主帅。目前意乙25轮取得21胜3平1负积66分，领跑升级区。"
+    "summary": "2028年6月出任威尼斯主帅。目前意乙25轮取得21胜3平1负积66分，领跑升级区。"
   }
 }
