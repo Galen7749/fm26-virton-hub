@@ -61,6 +61,7 @@ if %errorlevel% equ 0 (
 
 echo.
 echo [4/4] Deploying dist to origin gh-pages ...
+git worktree prune >nul 2>&1
 if exist "_gh_pages_tmp" rmdir /s /q "_gh_pages_tmp"
 git worktree add _gh_pages_tmp gh-pages
 if %errorlevel% neq 0 (
