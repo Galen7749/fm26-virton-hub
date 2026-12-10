@@ -2052,7 +2052,7 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2028/29 赛季",
+      "season": "2029/30 赛季",
       "round_info": "第 38 轮 · 皇家马德里 103分领跑",
       "table": [
         {
@@ -2397,17 +2397,17 @@
         },
         {
           "rank": 14,
-          "player": "Jon Karrikaburu",
-          "team": "布尔戈斯",
-          "goals": 13,
-          "penalties": 2
-        },
-        {
-          "rank": 15,
           "player": "Jonathan Dubasin",
           "team": "潘普洛纳竞技",
           "goals": 13,
           "penalties": 4
+        },
+        {
+          "rank": 15,
+          "player": "Álex Baena",
+          "team": "马德里竞技",
+          "goals": 12,
+          "penalties": 0
         }
       ],
       "assists": [
@@ -4368,42 +4368,55 @@
       "group": "popular",
       "group_label": "欧战与顶级赛事",
       "has_live_data": true,
-      "season": "2028/29 赛季",
-      "round_info": "第 13 轮 · 北京国安 28分领跑",
+      "season": "2029/30 赛季",
+      "round_info": "第 15 轮 · 北京国安 30分领跑",
       "table": [
         {
           "position": 1,
           "team_name": "北京国安",
-          "played": 13,
+          "played": 15,
           "won": 8,
-          "drawn": 4,
+          "drawn": 6,
           "lost": 1,
           "gf": 19,
           "ga": 10,
           "gd": 9,
-          "points": 28,
+          "points": 30,
           "note": "榜首 / 冠军区"
         },
         {
           "position": 2,
-          "team_name": "浙江",
-          "played": 13,
-          "won": 7,
-          "drawn": 3,
-          "lost": 3,
-          "gf": 17,
-          "ga": 11,
-          "gd": 6,
-          "points": 24,
+          "team_name": "云南玉昆",
+          "played": 15,
+          "won": 8,
+          "drawn": 2,
+          "lost": 5,
+          "gf": 22,
+          "ga": 18,
+          "gd": 4,
+          "points": 26,
           "note": "欧冠区"
         },
         {
           "position": 3,
-          "team_name": "云南玉昆",
-          "played": 13,
-          "won": 8,
-          "drawn": 0,
-          "lost": 5,
+          "team_name": "浙江",
+          "played": 15,
+          "won": 7,
+          "drawn": 4,
+          "lost": 4,
+          "gf": 18,
+          "ga": 13,
+          "gd": 5,
+          "points": 25,
+          "note": "欧冠区"
+        },
+        {
+          "position": 4,
+          "team_name": "长春亚泰",
+          "played": 15,
+          "won": 6,
+          "drawn": 6,
+          "lost": 3,
           "gf": 20,
           "ga": 16,
           "gd": 4,
@@ -4411,162 +4424,149 @@
           "note": "欧冠区"
         },
         {
-          "position": 4,
-          "team_name": "天津津门虎",
-          "played": 13,
-          "won": 7,
-          "drawn": 1,
-          "lost": 5,
-          "gf": 19,
-          "ga": 14,
-          "gd": 5,
-          "points": 22,
-          "note": "欧冠区"
-        },
-        {
           "position": 5,
-          "team_name": "长春亚泰",
-          "played": 13,
+          "team_name": "山东泰山",
+          "played": 15,
           "won": 6,
-          "drawn": 4,
+          "drawn": 6,
           "lost": 3,
-          "gf": 19,
-          "ga": 15,
-          "gd": 4,
-          "points": 22
+          "gf": 15,
+          "ga": 14,
+          "gd": 1,
+          "points": 24
         },
         {
           "position": 6,
-          "team_name": "青岛海牛",
-          "played": 13,
-          "won": 5,
-          "drawn": 4,
+          "team_name": "武汉三镇",
+          "played": 15,
+          "won": 6,
+          "drawn": 5,
           "lost": 4,
-          "gf": 16,
+          "gf": 20,
           "ga": 17,
-          "gd": -1,
-          "points": 19
+          "gd": 3,
+          "points": 23
         },
         {
           "position": 7,
-          "team_name": "深圳新鹏城",
-          "played": 13,
-          "won": 5,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 18,
-          "ga": 16,
-          "gd": 2,
-          "points": 18
-        },
-        {
-          "position": 8,
-          "team_name": "成都蓉城",
-          "played": 13,
-          "won": 5,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 14,
-          "ga": 12,
-          "gd": 2,
-          "points": 18
-        },
-        {
-          "position": 9,
-          "team_name": "上海绿地申花",
-          "played": 13,
-          "won": 5,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 18,
-          "ga": 13,
-          "gd": 5,
-          "points": 18
-        },
-        {
-          "position": 10,
-          "team_name": "山东泰山",
-          "played": 13,
-          "won": 4,
-          "drawn": 6,
-          "lost": 3,
-          "gf": 12,
-          "ga": 13,
-          "gd": -1,
-          "points": 18
-        },
-        {
-          "position": 11,
-          "team_name": "武汉三镇",
-          "played": 13,
-          "won": 4,
-          "drawn": 5,
-          "lost": 4,
-          "gf": 16,
-          "ga": 16,
-          "gd": 0,
-          "points": 17
-        },
-        {
-          "position": 12,
-          "team_name": "上海海港",
-          "played": 13,
-          "won": 4,
-          "drawn": 5,
-          "lost": 4,
-          "gf": 18,
-          "ga": 17,
-          "gd": 1,
-          "points": 17
-        },
-        {
-          "position": 13,
-          "team_name": "河南",
-          "played": 13,
-          "won": 4,
+          "team_name": "青岛海牛",
+          "played": 15,
+          "won": 6,
           "drawn": 5,
           "lost": 4,
           "gf": 19,
           "ga": 18,
           "gd": 1,
-          "points": 17
+          "points": 23
+        },
+        {
+          "position": 8,
+          "team_name": "天津津门虎",
+          "played": 15,
+          "won": 7,
+          "drawn": 2,
+          "lost": 6,
+          "gf": 20,
+          "ga": 16,
+          "gd": 4,
+          "points": 23
+        },
+        {
+          "position": 9,
+          "team_name": "上海海港",
+          "played": 15,
+          "won": 6,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 21,
+          "ga": 18,
+          "gd": 3,
+          "points": 23
+        },
+        {
+          "position": 10,
+          "team_name": "河南",
+          "played": 15,
+          "won": 6,
+          "drawn": 5,
+          "lost": 4,
+          "gf": 22,
+          "ga": 18,
+          "gd": 4,
+          "points": 23
+        },
+        {
+          "position": 11,
+          "team_name": "成都蓉城",
+          "played": 15,
+          "won": 6,
+          "drawn": 4,
+          "lost": 5,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 22
+        },
+        {
+          "position": 12,
+          "team_name": "深圳新鹏城",
+          "played": 15,
+          "won": 6,
+          "drawn": 3,
+          "lost": 6,
+          "gf": 20,
+          "ga": 18,
+          "gd": 2,
+          "points": 21
+        },
+        {
+          "position": 13,
+          "team_name": "上海绿地申花",
+          "played": 15,
+          "won": 5,
+          "drawn": 3,
+          "lost": 7,
+          "gf": 19,
+          "ga": 17,
+          "gd": 2,
+          "points": 18
         },
         {
           "position": 14,
           "team_name": "陕西联合",
-          "played": 13,
+          "played": 15,
           "won": 2,
           "drawn": 4,
-          "lost": 7,
-          "gf": 9,
-          "ga": 17,
-          "gd": -8,
+          "lost": 9,
+          "gf": 11,
+          "ga": 21,
+          "gd": -10,
           "points": 10,
           "note": "降级区"
         },
         {
           "position": 15,
-          "team_name": "辽宁铁人",
-          "played": 13,
+          "team_name": "梅州客家",
+          "played": 15,
           "won": 1,
           "drawn": 3,
-          "lost": 9,
-          "gf": 9,
-          "ga": 23,
-          "gd": -14,
+          "lost": 11,
+          "gf": 10,
+          "ga": 28,
+          "gd": -18,
           "points": 6,
           "note": "降级区"
         },
         {
           "position": 16,
-          "team_name": "梅州客家",
-          "played": 13,
+          "team_name": "辽宁铁人",
+          "played": 15,
           "won": 1,
           "drawn": 3,
-          "lost": 9,
+          "lost": 11,
           "gf": 9,
-          "ga": 24,
-          "gd": -15,
+          "ga": 27,
+          "gd": -18,
           "points": 6,
           "note": "降级区"
         }
@@ -4574,106 +4574,106 @@
       "scorers": [
         {
           "rank": 1,
+          "player": "Jhonder Cádiz",
+          "team": "武汉三镇",
+          "goals": 8,
+          "penalties": 1
+        },
+        {
+          "rank": 2,
+          "player": "Jian Li",
+          "team": "深圳新鹏城",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 3,
+          "player": "Abdul Aziz Yakubu",
+          "team": "上海海港",
+          "goals": 7,
+          "penalties": 0
+        },
+        {
+          "rank": 4,
           "player": "Makhtar Guèye",
           "team": "上海申花",
           "goals": 7,
           "penalties": 1
         },
         {
-          "rank": 2,
+          "rank": 5,
           "player": "Abraham Marcus",
           "team": "北京国安",
           "goals": 6,
           "penalties": 0
         },
         {
-          "rank": 3,
+          "rank": 6,
           "player": "Tobías Cervera",
           "team": "浙江队",
           "goals": 6,
           "penalties": 0
         },
         {
-          "rank": 4,
+          "rank": 7,
+          "player": "Moisés",
+          "team": "成都蓉城",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "rank": 8,
           "player": "Carlos Strandberg",
           "team": "天津津门虎",
           "goals": 6,
           "penalties": 0
         },
         {
-          "rank": 5,
-          "player": "Jian Li",
-          "team": "深圳新鹏城",
-          "goals": 6,
-          "penalties": 0
-        },
-        {
-          "rank": 6,
-          "player": "Abdul Aziz Yakubu",
-          "team": "上海海港",
-          "goals": 6,
-          "penalties": 0
-        },
-        {
-          "rank": 7,
+          "rank": 9,
           "player": "Baihlam",
           "team": "长春亚泰",
           "goals": 6,
           "penalties": 1
         },
         {
-          "rank": 8,
+          "rank": 10,
           "player": "Yago Santiago",
           "team": "河南队",
           "goals": 5,
           "penalties": 0
         },
         {
-          "rank": 9,
-          "player": "Moisés",
-          "team": "成都蓉城",
-          "goals": 5,
-          "penalties": 0
-        },
-        {
-          "rank": 10,
-          "player": "Jhonder Cádiz",
-          "team": "武汉三镇",
+          "rank": 11,
+          "player": "Václav Sejk",
+          "team": "河南队",
           "goals": 5,
           "penalties": 1
         },
         {
-          "rank": 11,
-          "player": "Zhang Yuning",
-          "team": "北京国安",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
           "rank": 12,
-          "player": "Luka Reischl",
+          "player": "Walid Ould-Chikh",
           "team": "青岛海牛",
-          "goals": 4,
-          "penalties": 0
+          "goals": 5,
+          "penalties": 2
         },
         {
           "rank": 13,
+          "player": "Xadas",
+          "team": "天津津门虎",
+          "goals": 4,
+          "penalties": 0
+        },
+        {
+          "rank": 14,
           "player": "Pedro Maranhão",
           "team": "河南队",
           "goals": 4,
           "penalties": 0
         },
         {
-          "rank": 14,
-          "player": "Nino Noordanus",
-          "team": "辽宁铁人",
-          "goals": 4,
-          "penalties": 0
-        },
-        {
           "rank": 15,
-          "player": "Junlin Ma",
-          "team": "浙江队",
+          "player": "Zhang Yuning",
+          "team": "北京国安",
           "goals": 4,
           "penalties": 0
         }
@@ -4711,62 +4711,62 @@
         },
         {
           "rank": 6,
+          "player": "Mateus Vital",
+          "team": "上海海港",
+          "assists": 4
+        },
+        {
+          "rank": 7,
           "player": "Pepeu",
           "team": "云南玉昆",
           "assists": 4
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player": "Vicente Poggi",
           "team": "上海申花",
           "assists": 4
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "player": "Liao Jintao",
+          "team": "青岛海牛",
+          "assists": 4
+        },
+        {
+          "rank": 10,
           "player": "Tobías Cervera",
           "team": "浙江队",
           "assists": 3
         },
         {
-          "rank": 9,
-          "player": "Mateus Vital",
-          "team": "上海海港",
-          "assists": 3
-        },
-        {
-          "rank": 10,
+          "rank": 11,
           "player": "Walid Ould-Chikh",
           "team": "青岛海牛",
           "assists": 3
         },
         {
-          "rank": 11,
+          "rank": 12,
           "player": "Xadas",
           "team": "天津津门虎",
           "assists": 3
         },
         {
-          "rank": 12,
-          "player": "David Santos Daiber",
-          "team": "武汉三镇",
-          "assists": 3
-        },
-        {
           "rank": 13,
-          "player": "Matheus Índio",
-          "team": "成都蓉城",
+          "player": "Caio Henrique",
+          "team": "深圳新鹏城",
           "assists": 3
         },
         {
           "rank": 14,
-          "player": "Liao Jintao",
-          "team": "青岛海牛",
+          "player": "Rayan El Azrak",
+          "team": "武汉三镇",
           "assists": 3
         },
         {
           "rank": 15,
-          "player": "Kerim Alıcı",
-          "team": "深圳新鹏城",
+          "player": "Matheus Índio",
+          "team": "成都蓉城",
           "assists": 3
         }
       ],
