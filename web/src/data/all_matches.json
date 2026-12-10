@@ -435,18 +435,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 7.2,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "MC2",
         "name": "邦多",
         "name_zh": "沃伦·邦多",
@@ -484,8 +472,8 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.0,
@@ -502,6 +490,18 @@
         "number": 10,
         "rating": 6.4,
         "min": 65,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.8,
+        "min": 25,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -597,18 +597,6 @@
     "formation": "4-2-3-1",
     "lineup": [
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 9.1,
-        "min": 90,
-        "goals": 2,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
@@ -670,8 +658,8 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 8.0,
@@ -702,7 +690,7 @@
         "min": 69,
         "goals": 1,
         "assists": 1,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "AMC",
@@ -724,6 +712,18 @@
         "number": 10,
         "rating": 6.7,
         "min": 64,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.6,
+        "min": 21,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -821,7 +821,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-2-2",
     "lineup": [
       {
         "pos": "AML",
@@ -872,18 +872,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
@@ -896,7 +884,7 @@
         "is_mvp": false
       },
       {
-        "pos": "ST",
+        "pos": "ST1",
         "name": "阿多兰特",
         "name_zh": "安德烈亚·阿多兰特",
         "name_en": "Andrea Adorante",
@@ -953,6 +941,18 @@
         "min": 63,
         "goals": 0,
         "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "拉赫马尼",
+        "name_zh": "阿尔比恩·拉赫马尼",
+        "name_en": "Albion Rrahmani",
+        "number": 10,
+        "rating": 7.6,
+        "min": 16,
+        "goals": 1,
+        "assists": 0,
         "is_mvp": false
       }
     ],
@@ -1136,20 +1136,8 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-3-2",
     "lineup": [
-      {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 8.4,
-        "min": 90,
-        "goals": 1,
-        "assists": 1,
-        "is_mvp": true
-      },
       {
         "pos": "AML",
         "name": "金特罗",
@@ -1160,7 +1148,7 @@
         "min": 90,
         "goals": 0,
         "assists": 1,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "DC1",
@@ -1211,18 +1199,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.1,
-        "min": 87,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMC",
         "name": "特拉莫尼",
         "name_zh": "马泰奥·特拉莫尼",
@@ -1247,19 +1223,7 @@
         "is_mvp": false
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 6.7,
-        "min": 75,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "ST",
+        "pos": "ST1",
         "name": "阿多兰特",
         "name_zh": "安德烈亚·阿多兰特",
         "name_en": "Andrea Adorante",
@@ -1267,6 +1231,42 @@
         "rating": 7.2,
         "min": 69,
         "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "拉赫马尼",
+        "name_zh": "阿尔比恩·拉赫马尼",
+        "name_en": "Albion Rrahmani",
+        "number": 10,
+        "rating": 6.2,
+        "min": 21,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.6,
+        "min": 15,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
+        "number": 10,
+        "rating": 6.5,
+        "min": 15,
+        "goals": 0,
         "assists": 0,
         "is_mvp": false
       }
@@ -1464,7 +1464,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-3-2",
     "lineup": [
       {
         "pos": "AML",
@@ -1539,18 +1539,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.6,
-        "min": 85,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "MC2",
         "name": "布西奥",
         "name_zh": "詹卢卡·布西奥",
@@ -1563,19 +1551,7 @@
         "is_mvp": false
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 6.7,
-        "min": 79,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "ST",
+        "pos": "ST1",
         "name": "阿多兰特",
         "name_zh": "安德烈亚·阿多兰特",
         "name_en": "Andrea Adorante",
@@ -1588,12 +1564,36 @@
       },
       {
         "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
         "number": 10,
-        "rating": 6.5,
-        "min": 67,
+        "rating": 6.9,
+        "min": 23,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 7.3,
+        "min": 11,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "拉赫马尼",
+        "name_zh": "阿尔比恩·拉赫马尼",
+        "name_en": "Albion Rrahmani",
+        "number": 10,
+        "rating": 6.8,
+        "min": 11,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -1782,7 +1782,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-2-1",
     "lineup": [
       {
         "pos": "MC1",
@@ -1869,21 +1869,9 @@
         "is_mvp": true
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 9.6,
-        "min": 79,
-        "goals": 0,
-        "assists": 3,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.8,
@@ -1912,6 +1900,18 @@
         "number": 10,
         "rating": 6.7,
         "min": 66,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC3",
+        "name": "文图里",
+        "name_zh": "迈克尔·文图里",
+        "name_en": "Michael Venturi",
+        "number": 10,
+        "rating": 6.4,
+        "min": 24,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2117,18 +2117,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 7.5,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
@@ -2232,6 +2220,18 @@
         "number": 10,
         "rating": 6.3,
         "min": 27,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
+        "name_en": "Alejandro Garnacho",
+        "number": 10,
+        "rating": 6.8,
+        "min": 6,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2427,20 +2427,8 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-3-2-1",
     "lineup": [
-      {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 7.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
       {
         "pos": "AMC",
         "name": "金特罗",
@@ -2490,18 +2478,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 6.6,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "MC1",
         "name": "邦多",
         "name_zh": "沃伦·邦多",
@@ -2527,8 +2503,8 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.4,
@@ -2557,6 +2533,30 @@
         "number": 10,
         "rating": 6.7,
         "min": 69,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.6,
+        "min": 21,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 6.4,
+        "min": 21,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -2769,20 +2769,8 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-3-3-1",
     "lineup": [
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 8.2,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
       {
         "pos": "DC1",
         "name": "科查普",
@@ -2832,21 +2820,9 @@
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.8,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.5,
@@ -2901,6 +2877,30 @@
         "min": 69,
         "goals": 1,
         "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "布西奥",
+        "name_zh": "詹卢卡·布西奥",
+        "name_en": "Gianluca Busio",
+        "number": 10,
+        "rating": 6.7,
+        "min": 21,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.5,
+        "min": 21,
+        "goals": 0,
+        "assists": 0,
         "is_mvp": false
       }
     ],
@@ -3089,7 +3089,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-4-1",
     "lineup": [
       {
         "pos": "AMC",
@@ -3176,21 +3176,9 @@
         "is_mvp": false
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 8.0,
-        "min": 76,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.2,
@@ -3200,25 +3188,37 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
+        "pos": "AML",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
         "number": 10,
-        "rating": 6.7,
-        "min": 76,
+        "rating": 6.8,
+        "min": 14,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
+        "pos": "DR",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
         "number": 10,
-        "rating": 6.4,
-        "min": 76,
+        "rating": 6.8,
+        "min": 14,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
+        "number": 10,
+        "rating": 6.8,
+        "min": 14,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -3437,35 +3437,11 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 6.6,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -3505,7 +3481,7 @@
         "min": 85,
         "goals": 1,
         "assists": 0,
-        "is_mvp": true
+        "is_mvp": false
       },
       {
         "pos": "MC2",
@@ -3539,6 +3515,30 @@
         "number": 10,
         "rating": 6.1,
         "min": 72,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 8.7,
+        "min": 18,
+        "goals": 2,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DC3",
+        "name": "什韦尔科",
+        "name_zh": "马林·什韦尔科",
+        "name_en": "Marin Šverko",
+        "number": 10,
+        "rating": 6.9,
+        "min": 18,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -3734,7 +3734,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-2-1",
     "lineup": [
       {
         "pos": "MC1",
@@ -3786,8 +3786,8 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.9,
@@ -3809,36 +3809,12 @@
         "is_mvp": false
       },
       {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 7.5,
-        "min": 90,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
         "name_en": "Silas Huber",
         "number": 1,
         "rating": 7.4,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.0,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -4044,7 +4020,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-3-3-2",
     "lineup": [
       {
         "pos": "DC1",
@@ -4071,18 +4047,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.3,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
@@ -4096,23 +4060,11 @@
       },
       {
         "pos": "AMR",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 7.0,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "AML",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.5,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -4143,18 +4095,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 5.8,
-        "min": 80,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMC",
         "name": "金特罗",
         "name_zh": "路易斯·金特罗",
@@ -4167,13 +4107,49 @@
         "is_mvp": true
       },
       {
-        "pos": "ST",
+        "pos": "ST1",
         "name": "阿多兰特",
         "name_zh": "安德烈亚·阿多兰特",
         "name_en": "Andrea Adorante",
         "number": 10,
         "rating": 6.4,
         "min": 71,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "拉赫马尼",
+        "name_zh": "阿尔比恩·拉赫马尼",
+        "name_en": "Albion Rrahmani",
+        "number": 10,
+        "rating": 6.6,
+        "min": 19,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
+        "number": 10,
+        "rating": 6.8,
+        "min": 17,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.8,
+        "min": 2,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -4405,21 +4381,9 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 6.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMC",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 6.2,
@@ -4453,18 +4417,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.9,
-        "min": 58,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "阿夫斯滕",
         "name_zh": "马克斯·阿夫斯滕",
@@ -4484,6 +4436,30 @@
         "number": 10,
         "rating": 6.3,
         "min": 58,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 7.0,
+        "min": 32,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "特拉莫尼",
+        "name_zh": "马泰奥·特拉莫尼",
+        "name_en": "Mattéo Tramoni",
+        "number": 10,
+        "rating": 6.8,
+        "min": 32,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -4765,7 +4741,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-4-1",
     "lineup": [
       {
         "pos": "ST",
@@ -4864,37 +4840,37 @@
         "is_mvp": true
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.1,
-        "min": 71,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
+        "name_en": "Alejandro Garnacho",
         "number": 10,
-        "rating": 8.4,
-        "min": 61,
-        "goals": 1,
+        "rating": 7.8,
+        "min": 29,
+        "goals": 0,
         "assists": 1,
         "is_mvp": false
       },
       {
         "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
         "number": 10,
-        "rating": 6.7,
-        "min": 61,
+        "rating": 6.6,
+        "min": 29,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
+        "number": 10,
+        "rating": 7.2,
+        "min": 19,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -4977,7 +4953,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-2-3-2",
     "lineup": [
       {
         "pos": "DC1",
@@ -5016,18 +4992,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 6.5,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "GK",
         "name": "胡贝尔",
         "name_zh": "西拉斯·胡贝尔",
@@ -5052,9 +5016,9 @@
         "is_mvp": false
       },
       {
-        "pos": "ST",
-        "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "pos": "ST1",
+        "name": "加纳乔",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "number": 10,
         "rating": 6.0,
@@ -5088,18 +5052,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 6.7,
-        "min": 83,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "DL",
         "name": "阿夫斯滕",
         "name_zh": "马克斯·阿夫斯滕",
@@ -5107,6 +5059,30 @@
         "number": 10,
         "rating": 6.5,
         "min": 83,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "阿多兰特",
+        "name_zh": "安德烈亚·阿多兰特",
+        "name_en": "Andrea Adorante",
+        "number": 10,
+        "rating": 6.8,
+        "min": 7,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "法尔吉",
+        "name_zh": "马尔科·法尔吉",
+        "name_en": "Marko Farji",
+        "number": 10,
+        "rating": 6.8,
+        "min": 7,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -5194,7 +5170,7 @@
         ]
       }
     },
-    "formation": "4-2-3-1",
+    "formation": "4-3-4-1",
     "lineup": [
       {
         "pos": "AML",
@@ -5281,30 +5257,6 @@
         "is_mvp": true
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 6.9,
-        "min": 80,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 6.2,
-        "min": 67,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "MC2",
         "name": "布西奥",
         "name_zh": "詹卢卡·布西奥",
@@ -5324,6 +5276,30 @@
         "number": 10,
         "rating": 6.3,
         "min": 65,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "范内",
+        "name_zh": "拉明·范内",
+        "name_en": "Lamine Fanne",
+        "number": 10,
+        "rating": 6.9,
+        "min": 25,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.6,
+        "min": 25,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -5411,7 +5387,7 @@
         ]
       }
     },
-    "formation": "4-3-3-0",
+    "formation": "4-4-2-0",
     "lineup": [
       {
         "pos": "AMC",
@@ -5432,18 +5408,6 @@
         "name_en": "Luis Quintero",
         "number": 10,
         "rating": 7.9,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 7.7,
         "min": 90,
         "goals": 0,
         "assists": 1,
@@ -5486,30 +5450,6 @@
         "is_mvp": false
       },
       {
-        "pos": "DL",
-        "name": "卡巴尔",
-        "name_zh": "阿尔穆格拉·卡巴尔",
-        "name_en": "Almugera Kabar",
-        "number": 10,
-        "rating": 7.7,
-        "min": 83,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.5,
-        "min": 83,
-        "goals": 1,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
         "pos": "MC1",
         "name": "布西奥",
         "name_zh": "詹卢卡·布西奥",
@@ -5541,6 +5481,42 @@
         "number": 10,
         "rating": 6.6,
         "min": 18,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.5,
+        "min": 18,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "弗兰科夫斯基",
+        "name_zh": "普热梅斯瓦夫·弗兰科夫斯基",
+        "name_en": "Przemysław Frankowski",
+        "number": 10,
+        "rating": 6.8,
+        "min": 7,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "阿夫斯滕",
+        "name_zh": "马克斯·阿夫斯滕",
+        "name_en": "Max Arfsten",
+        "number": 10,
+        "rating": 6.8,
+        "min": 7,
         "goals": 0,
         "assists": 0,
         "is_mvp": false
@@ -5623,7 +5599,7 @@
         ]
       }
     },
-    "formation": "4-2-3-0",
+    "formation": "4-2-4-0",
     "lineup": [
       {
         "pos": "AML",
@@ -5644,18 +5620,6 @@
         "name_en": "Silas Huber",
         "number": 1,
         "rating": 7.7,
-        "min": 90,
-        "goals": 0,
-        "assists": 0,
-        "is_mvp": false
-      },
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 7.3,
         "min": 90,
         "goals": 0,
         "assists": 0,
@@ -5756,6 +5720,18 @@
         "goals": 0,
         "assists": 0,
         "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.7,
+        "min": 15,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
       }
     ],
     "war_report": "2028/29赛季意乙第20轮，弗洛西诺内 0-3 威尼斯。门将西拉斯·胡贝尔把守球门，本场最佳球员为路易斯·金特罗。"
@@ -5840,20 +5816,8 @@
         ]
       }
     },
-    "formation": "4-2-3-0",
+    "formation": "4-3-2-1",
     "lineup": [
-      {
-        "pos": "DR",
-        "name": "代克斯特拉",
-        "name_zh": "伊莱贾·代克斯特拉",
-        "name_en": "Elijah Dijkstra",
-        "number": 10,
-        "rating": 8.1,
-        "min": 90,
-        "goals": 0,
-        "assists": 1,
-        "is_mvp": false
-      },
       {
         "pos": "DC1",
         "name": "文图里",
@@ -5864,7 +5828,7 @@
         "min": 90,
         "goals": 0,
         "assists": 0,
-        "is_mvp": false
+        "is_mvp": true
       },
       {
         "pos": "DC2",
@@ -5915,18 +5879,6 @@
         "is_mvp": false
       },
       {
-        "pos": "AMR",
-        "name": "俵积田",
-        "name_zh": "俵积田晃太",
-        "name_en": "Kota Tawaratsumida",
-        "number": 10,
-        "rating": 8.6,
-        "min": 85,
-        "goals": 2,
-        "assists": 0,
-        "is_mvp": true
-      },
-      {
         "pos": "MC1",
         "name": "布西奥",
         "name_zh": "詹卢卡·布西奥",
@@ -5970,6 +5922,30 @@
         "number": 10,
         "rating": 6.8,
         "min": 24,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "莫雷拉",
+        "name_zh": "瓦斯科·莫雷拉",
+        "name_en": "Vasco Moreira",
+        "number": 10,
+        "rating": 6.5,
+        "min": 24,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "拉赫马尼",
+        "name_zh": "阿尔比恩·拉赫马尼",
+        "name_en": "Albion Rrahmani",
+        "number": 10,
+        "rating": 6.6,
+        "min": 17,
         "goals": 0,
         "assists": 0,
         "is_mvp": false

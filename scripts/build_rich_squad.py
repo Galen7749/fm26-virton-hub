@@ -88,6 +88,11 @@ ZH_NAME_MAP = {
     "Davide Donadei": "达维德·多纳代伊",
     "Yevgen Morozov": "叶夫根·莫罗佐夫",
     "Mario Perlingieri": "马里奥·佩林吉耶里",
+    "Aleksander Wyganowski": "亚历山大·维加诺夫斯基",
+    "Alejandro Garnacho": "亚历杭德罗·加纳乔",
+    "Mattia Viti": "马蒂亚·维蒂",
+    "Che Adams": "切·亚当斯",
+    "Danila Krutov": "达尼拉·克鲁托夫",
 
     # Virton
     "Thomas Vincensini": "托马斯·文森辛尼",

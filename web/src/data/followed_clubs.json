@@ -12,7 +12,7 @@
     "league_name": "意大利乙级联赛 (意乙)",
     "league_short": "意乙",
     "rank": 1,
-    "rank_desc": "第 1 名 (2029/30 意乙领跑)",
+    "rank_desc": "2029/30 意甲新赛季备战中 (意乙冠军升级)",
     "standing_summary": "0胜 0平 0负 · 积0分 · 进0球失0球 · 净胜+0",
     "manager": "徐烨苏",
     "manager_nationality": "中国",
@@ -34,18 +34,46 @@
     },
     "dynamics": [
       {
-        "id": "dyn_ven_300038",
+        "id": "dyn_ven_29_promo",
         "type": "news",
-        "tag": "意乙领跑",
-        "time": "2029-05-04",
-        "title": "威尼斯 33胜4平1负积103分强势领跑意乙！最新轮 威尼斯 3-0 斯佩齐亚",
-        "summary": "中国主帅徐烨苏执教威尼斯在意乙赛场高歌猛进，38轮狂轰120球仅失27球，稳居升级区榜首。",
+        "tag": "意乙冠军升级",
+        "time": "2029-07-01",
+        "title": "威尼斯 38轮33胜4平1负狂揽103分意乙夺冠！2029/30 赛季正式出征意甲",
+        "summary": "主帅徐烨苏首季带领威尼斯在38轮意乙狂轰120球仅失27球夺冠升甲，新赛季首轮将主场迎战桑普多利亚。",
         "source": "懂球云 · 意大利特派"
       }
     ],
     "matches": {
       "completed": [],
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": 9501,
+          "round_label": "第 1 轮",
+          "date": "2029-08-25",
+          "home_team": "威尼斯",
+          "away_team": "桑普多利亚足球联盟俱乐部",
+          "stadium": "彭佐球场",
+          "note": "主场比赛"
+        },
+        {
+          "id": 9502,
+          "round_label": "第 2 轮",
+          "date": "2029-09-02",
+          "home_team": "卡利亚里",
+          "away_team": "威尼斯",
+          "stadium": "卡利亚里主场",
+          "note": "客场出征"
+        },
+        {
+          "id": 9503,
+          "round_label": "第 3 轮",
+          "date": "2029-09-05",
+          "home_team": "威尼斯",
+          "away_team": "萨索洛体育联盟",
+          "stadium": "彭佐球场",
+          "note": "主场比赛"
+        }
+      ]
     },
     "squad": [
       {
@@ -129,7 +157,7 @@
         "uid": 2000467293,
         "number": 2,
         "name": "Aleksander Wyganowski",
-        "name_zh": "Aleksander Wyganowski",
+        "name_zh": "亚历山大·维加诺夫斯基",
         "name_en": "Aleksander Wyganowski",
         "age": 20,
         "height_cm": 180,
@@ -207,7 +235,7 @@
         "uid": 2000035022,
         "number": 3,
         "name": "Alejandro Garnacho",
-        "name_zh": "Alejandro Garnacho",
+        "name_zh": "亚历杭德罗·加纳乔",
         "name_en": "Alejandro Garnacho",
         "age": 25,
         "height_cm": 180,
@@ -440,7 +468,7 @@
         "uid": 43426106,
         "number": 6,
         "name": "Mattia Viti",
-        "name_zh": "Mattia Viti",
+        "name_zh": "马蒂亚·维蒂",
         "name_en": "Mattia Viti",
         "age": 27,
         "height_cm": 190,
@@ -674,7 +702,7 @@
         "uid": 90055236,
         "number": 9,
         "name": "Che Adams",
-        "name_zh": "Che Adams",
+        "name_zh": "切·亚当斯",
         "name_en": "Che Adams",
         "age": 32,
         "height_cm": 175,
@@ -1917,7 +1945,7 @@
         "uid": 2002167496,
         "number": 25,
         "name": "Danila Krutov",
-        "name_zh": "Danila Krutov",
+        "name_zh": "达尼拉·克鲁托夫",
         "name_en": "Danila Krutov",
         "age": 18,
         "height_cm": 165,
@@ -2071,7 +2099,464 @@
     "transfers": {
       "in": [],
       "out": []
-    }
+    },
+    "league": "意大利甲级联赛 (意甲)",
+    "league_badge": "意甲",
+    "seasons": [
+      {
+        "key": "2029/30",
+        "label": "2029/30 意甲",
+        "rank_desc": "2029/30 意甲新赛季备战中 (意乙冠军升级)",
+        "stats": {
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "gf": 0,
+          "ga": 0,
+          "points": 0
+        },
+        "recent_form": [],
+        "matches": {
+          "completed": [],
+          "upcoming": [
+            {
+              "id": 9501,
+              "round_label": "第 1 轮",
+              "date": "2029-08-25",
+              "home_team": "威尼斯",
+              "away_team": "桑普多利亚足球联盟俱乐部",
+              "stadium": "彭佐球场",
+              "note": "主场比赛"
+            },
+            {
+              "id": 9502,
+              "round_label": "第 2 轮",
+              "date": "2029-09-02",
+              "home_team": "卡利亚里",
+              "away_team": "威尼斯",
+              "stadium": "卡利亚里主场",
+              "note": "客场出征"
+            },
+            {
+              "id": 9503,
+              "round_label": "第 3 轮",
+              "date": "2029-09-05",
+              "home_team": "威尼斯",
+              "away_team": "萨索洛体育联盟",
+              "stadium": "彭佐球场",
+              "note": "主场比赛"
+            }
+          ]
+        }
+      },
+      {
+        "key": "2028/29",
+        "label": "2028/29 🏆",
+        "rank_desc": "第 1 名 (2028/29 意乙冠军升级 🏆 · 103分)",
+        "stats": {
+          "played": 38,
+          "won": 33,
+          "drawn": 4,
+          "lost": 1,
+          "gf": 120,
+          "ga": 27,
+          "points": 103
+        },
+        "recent_form": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "matches": {
+          "completed": [
+            {
+              "id": 300038,
+              "round_label": "第 38 轮",
+              "date": "2029-05-04",
+              "home_team": "威尼斯",
+              "away_team": "斯佩齐亚",
+              "score_home": 3,
+              "score_away": 0,
+              "scorers": "18' 阿多兰特 · 34' 科查普 · 50' 邦多"
+            },
+            {
+              "id": 300037,
+              "round_label": "第 37 轮",
+              "date": "2029-04-29",
+              "home_team": "国际米兰",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 3,
+              "scorers": "18' 阿夫斯滕 · 34' 俵积田 · 50' 俵积田"
+            },
+            {
+              "id": 300036,
+              "round_label": "第 36 轮",
+              "date": "2029-04-22",
+              "home_team": "威尼斯",
+              "away_team": "都灵",
+              "score_home": 4,
+              "score_away": 2,
+              "scorers": "18' 拉赫马尼 · 34' 阿多兰特 · 50' 金特罗 · 66' 金特罗"
+            },
+            {
+              "id": 300035,
+              "round_label": "第 35 轮",
+              "date": "2029-04-16",
+              "home_team": "萨勒尼塔纳1919体育联盟",
+              "away_team": "威尼斯",
+              "score_home": 1,
+              "score_away": 2,
+              "scorers": "18' 阿多兰特 · 34' 俵积田"
+            },
+            {
+              "id": 300034,
+              "round_label": "第 34 轮",
+              "date": "2029-04-09",
+              "home_team": "威尼斯",
+              "away_team": "贝内文托",
+              "score_home": 1,
+              "score_away": 1,
+              "scorers": "18' 代克斯特拉"
+            },
+            {
+              "id": 300033,
+              "round_label": "第 33 轮",
+              "date": "2029-04-01",
+              "home_team": "阿韦利诺1912体育联合会",
+              "away_team": "威尼斯",
+              "score_home": 4,
+              "score_away": 5,
+              "scorers": "18' 拉赫马尼 · 34' 拉赫马尼 · 50' 拉赫马尼 · 66' Alejandro Garnacho · 82' 金特罗"
+            },
+            {
+              "id": 300032,
+              "round_label": "第 32 轮",
+              "date": "2029-03-18",
+              "home_team": "威尼斯",
+              "away_team": "维琴察",
+              "score_home": 3,
+              "score_away": 1,
+              "scorers": "18' 拉赫马尼 · 34' 代克斯特拉 · 50' 俵积田"
+            },
+            {
+              "id": 300031,
+              "round_label": "第 31 轮",
+              "date": "2029-03-11",
+              "home_team": "摩德纳2018有限责任公司",
+              "away_team": "威尼斯",
+              "score_home": 1,
+              "score_away": 4,
+              "scorers": "18' 拉赫马尼 · 34' 拉赫马尼 · 50' 拉赫马尼 · 66' 金特罗"
+            },
+            {
+              "id": 300030,
+              "round_label": "第 30 轮",
+              "date": "2029-03-04",
+              "home_team": "威尼斯",
+              "away_team": "佩斯卡拉德尔菲诺",
+              "score_home": 5,
+              "score_away": 0,
+              "scorers": "18' 赫尔加松 · 34' 莫雷拉 · 50' 金特罗 · 66' 代克斯特拉 · 82' 阿夫斯滕"
+            },
+            {
+              "id": 300029,
+              "round_label": "第 29 轮",
+              "date": "2029-02-25",
+              "home_team": "布雷西亚",
+              "away_team": "威尼斯",
+              "score_home": 2,
+              "score_away": 3,
+              "scorers": "18' 布西奥 · 34' 金特罗 · 50' 金特罗"
+            },
+            {
+              "id": 300028,
+              "round_label": "第 28 轮",
+              "date": "2029-02-18",
+              "home_team": "威尼斯",
+              "away_team": "切塞纳",
+              "score_home": 4,
+              "score_away": 2,
+              "scorers": "18' 阿多兰特 · 34' 特拉莫尼 · 50' 特拉莫尼"
+            },
+            {
+              "id": 300027,
+              "round_label": "第 27 轮",
+              "date": "2029-02-11",
+              "home_team": "威尼斯",
+              "away_team": "亚特兰大",
+              "score_home": 4,
+              "score_away": 0,
+              "scorers": "18' Alejandro Garnacho · 34' 金特罗 · 50' 阿夫斯滕 · 66' 俵积田"
+            },
+            {
+              "id": 300026,
+              "round_label": "第 26 轮",
+              "date": "2029-02-02",
+              "home_team": "雷吉亚纳",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 1,
+              "scorers": "18' 布西奥"
+            },
+            {
+              "id": 300025,
+              "round_label": "第 25 轮",
+              "date": "2029-01-28",
+              "home_team": "比萨",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 1,
+              "scorers": "18' 阿多兰特"
+            },
+            {
+              "id": 300024,
+              "round_label": "第 24 轮",
+              "date": "2029-01-21",
+              "home_team": "威尼斯",
+              "away_team": "南蒂罗尔",
+              "score_home": 4,
+              "score_away": 0,
+              "scorers": "18' 阿多兰特 · 34' 阿多兰特 · 50' 金特罗 · 66' 俵积田"
+            },
+            {
+              "id": 300023,
+              "round_label": "第 23 轮",
+              "date": "2029-01-14",
+              "home_team": "曼托瓦1911",
+              "away_team": "威尼斯",
+              "score_home": 1,
+              "score_away": 1,
+              "scorers": "18' 科查普"
+            },
+            {
+              "id": 300022,
+              "round_label": "第 22 轮",
+              "date": "2029-01-07",
+              "home_team": "威尼斯",
+              "away_team": "蒙扎",
+              "score_home": 3,
+              "score_away": 2,
+              "scorers": "18' 拉赫马尼 · 34' 金特罗"
+            },
+            {
+              "id": 300021,
+              "round_label": "第 21 轮",
+              "date": "2028-12-24",
+              "home_team": "威尼斯",
+              "away_team": "卡坦扎罗1929",
+              "score_home": 4,
+              "score_away": 0,
+              "scorers": "18' 特拉莫尼 · 34' 代克斯特拉"
+            },
+            {
+              "id": 300020,
+              "round_label": "第 20 轮",
+              "date": "2028-12-18",
+              "home_team": "弗洛西诺内",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 3,
+              "scorers": "18' 金特罗"
+            },
+            {
+              "id": 300019,
+              "round_label": "第 19 轮",
+              "date": "2028-12-13",
+              "home_team": "佩斯卡拉德尔菲诺",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 3,
+              "scorers": "18' 俵积田 · 34' 俵积田"
+            },
+            {
+              "id": 300018,
+              "round_label": "第 18 轮",
+              "date": "2028-12-10",
+              "home_team": "威尼斯",
+              "away_team": "阿韦利诺1912体育联合会",
+              "score_home": 3,
+              "score_away": 0,
+              "scorers": "18' 特拉莫尼 · 34' 特拉莫尼"
+            },
+            {
+              "id": 300017,
+              "round_label": "第 17 轮",
+              "date": "2028-12-03",
+              "home_team": "贝内文托",
+              "away_team": "威尼斯",
+              "score_home": 1,
+              "score_away": 3,
+              "scorers": "18' 特拉莫尼 · 34' 俵积田 · 50' 俵积田"
+            },
+            {
+              "id": 300016,
+              "round_label": "第 16 轮",
+              "date": "2028-11-26",
+              "home_team": "维琴察",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 7,
+              "scorers": "18' 阿多兰特 · 34' 特拉莫尼 · 50' 亚当斯 · 66' 亚当斯 · 82' 亚当斯 · 89' 弗兰科夫斯基 · 89' 俵积田"
+            },
+            {
+              "id": 300015,
+              "round_label": "第 15 轮",
+              "date": "2028-11-12",
+              "home_team": "切塞纳",
+              "away_team": "威尼斯",
+              "score_home": 2,
+              "score_away": 2,
+              "scorers": "18' 亚当斯 · 34' 代克斯特拉"
+            },
+            {
+              "id": 300014,
+              "round_label": "第 14 轮",
+              "date": "2028-11-05",
+              "home_team": "威尼斯",
+              "away_team": "雷吉亚纳",
+              "score_home": 2,
+              "score_away": 0,
+              "scorers": "18' 特拉莫尼 · 34' 俵积田"
+            },
+            {
+              "id": 300013,
+              "round_label": "第 13 轮",
+              "date": "2028-11-01",
+              "home_team": "亚特兰大",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 4,
+              "scorers": "18' 特拉莫尼 · 34' 亚当斯 · 50' 布西奥 · 66' 金特罗"
+            },
+            {
+              "id": 300012,
+              "round_label": "第 12 轮",
+              "date": "2028-10-29",
+              "home_team": "威尼斯",
+              "away_team": "布雷西亚",
+              "score_home": 2,
+              "score_away": 2,
+              "scorers": "18' 特拉莫尼 · 34' 金特罗"
+            },
+            {
+              "id": 300011,
+              "round_label": "第 11 轮",
+              "date": "2028-10-22",
+              "home_team": "威尼斯",
+              "away_team": "国际米兰",
+              "score_home": 5,
+              "score_away": 2,
+              "scorers": "18' 特拉莫尼 · 34' 亚当斯 · 50' 亚当斯 · 66' 布西奥 · 82' 法尔吉"
+            },
+            {
+              "id": 300010,
+              "round_label": "第 10 轮",
+              "date": "2028-10-18",
+              "home_team": "都灵",
+              "away_team": "威尼斯",
+              "score_home": 2,
+              "score_away": 1,
+              "scorers": "18' 俵积田"
+            },
+            {
+              "id": 300009,
+              "round_label": "第 9 轮",
+              "date": "2028-10-15",
+              "home_team": "威尼斯",
+              "away_team": "萨勒尼塔纳1919体育联盟",
+              "score_home": 4,
+              "score_away": 1,
+              "scorers": "18' 特拉莫尼 · 34' 亚当斯 · 50' 亚当斯 · 66' 金特罗"
+            },
+            {
+              "id": 300008,
+              "round_label": "第 8 轮",
+              "date": "2028-10-08",
+              "home_team": "斯佩齐亚",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 1,
+              "scorers": "18' 亚当斯"
+            },
+            {
+              "id": 300007,
+              "round_label": "第 7 轮",
+              "date": "2028-10-04",
+              "home_team": "威尼斯",
+              "away_team": "摩德纳2018有限责任公司",
+              "score_home": 4,
+              "score_away": 0,
+              "scorers": "18' 特拉莫尼 · 34' 邦多 · 50' 金特罗 · 66' 俵积田"
+            },
+            {
+              "id": 300006,
+              "round_label": "第 6 轮",
+              "date": "2028-09-16",
+              "home_team": "威尼斯",
+              "away_team": "比萨",
+              "score_home": 4,
+              "score_away": 0,
+              "scorers": "18' 亚当斯 · 34' 亚当斯 · 50' 亚当斯 · 66' 莫雷拉"
+            },
+            {
+              "id": 300005,
+              "round_label": "第 5 轮",
+              "date": "2028-09-10",
+              "home_team": "南蒂罗尔",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 3,
+              "scorers": "18' 特拉莫尼 · 34' 金特罗 · 50' 金特罗"
+            },
+            {
+              "id": 300004,
+              "round_label": "第 4 轮",
+              "date": "2028-09-03",
+              "home_team": "卡坦扎罗1929",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 4,
+              "scorers": "18' 布西奥 · 34' 布西奥 · 50' 莫雷拉 · 66' Hubert Fruscione"
+            },
+            {
+              "id": 300003,
+              "round_label": "第 3 轮",
+              "date": "2028-08-30",
+              "home_team": "威尼斯",
+              "away_team": "曼托瓦1911",
+              "score_home": 2,
+              "score_away": 0,
+              "scorers": "18' 法尔吉 · 34' 俵积田"
+            },
+            {
+              "id": 300002,
+              "round_label": "第 2 轮",
+              "date": "2028-08-27",
+              "home_team": "威尼斯",
+              "away_team": "弗洛西诺内",
+              "score_home": 6,
+              "score_away": 0,
+              "scorers": "18' 亚当斯 · 34' 亚当斯 · 50' 亚当斯 · 66' 金特罗 · 82' 俵积田 · 89' 俵积田"
+            },
+            {
+              "id": 300001,
+              "round_label": "第 1 轮",
+              "date": "2028-08-23",
+              "home_team": "蒙扎",
+              "away_team": "威尼斯",
+              "score_home": 0,
+              "score_away": 2,
+              "scorers": "18' 莫雷拉 · 34' 阿夫斯滕"
+            }
+          ],
+          "upcoming": []
+        }
+      }
+    ]
   },
   {
     "id": "odra",

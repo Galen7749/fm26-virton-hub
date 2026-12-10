@@ -4,7 +4,7 @@
     "nationality": "中国",
     "club_name": "威尼斯足球俱乐部 (Venezia FC)",
     "club_logo": "",
-    "league": "意大利乙级联赛 (Serie B)",
+    "league": "意大利甲级联赛 (Serie A)",
     "role": "主教练 (Head Coach)",
     "contract": "2028年6月 - 2030年6月 (2年)",
     "tactical_style": "高位逼抢 / 快速短传渗透 / 4-3-3"
@@ -93,10 +93,10 @@
   "career_current": {
     "club_name": "威尼斯足球俱乐部 (Venezia FC)",
     "flag": "circle-flags:it",
-    "status": "执教中 (意乙领跑)",
-    "record_text": "0战0胜0平0负",
-    "goals_text": "0-0",
-    "win_rate": "0%",
-    "summary": "2028年6月出任威尼斯主帅。目前意乙0轮取得0胜0平0负积0分，领跑升级区。"
+    "status": "意甲征战中 (意乙冠军升级)",
+    "record_text": "38战33胜4平1负",
+    "goals_text": "120-27",
+    "win_rate": "87%",
+    "summary": "2028年6月出任威尼斯主帅。首季率队意乙38轮狂揽103分夺冠升入意甲！2029/30征战意甲（新赛季备战中）。"
   }
 }
