@@ -2,11 +2,11 @@
   "manager": {
     "name": "徐烨苏 (Yesu Xu)",
     "nationality": "中国",
-    "club_name": "威尼斯足球俱乐部 (Venezia FC)",
+    "club_name": "曼彻斯特联足球俱乐部 (Manchester United)",
     "club_logo": "",
-    "league": "意大利甲级联赛 (Serie A)",
+    "league": "英格兰足球超级联赛 (Premier League)",
     "role": "主教练 (Head Coach)",
-    "contract": "2029年9月 - 2032年6月 (3年)",
+    "contract": "2030年8月 - 2033年6月 (3年)",
     "tactical_style": "高位逼抢 / 快速短传渗透 / 4-3-3"
   },
   "coaching_badge": {
@@ -85,18 +85,36 @@
   ],
   "career_odra": {
     "status": "波甲夺冠 / 欧战练兵 (已离任)",
-    "record_text": "54战33胜11平10负",
-    "goals_text": "129-68",
-    "win_rate": "61%",
-    "summary": "2026年7月至2028年6月执教。首季率队波甲夺冠升入波超，次季征战波超与欧联杯，共记录联赛54场（33胜11平10负），俱乐部全额资助完成欧足联A/Pro执照。"
+    "record_text": "39战21胜11平7负",
+    "goals_text": "87-51",
+    "win_rate": "54%",
+    "summary": "2026年7月至2028年6月执教。首季率队波甲夺冠升入波超，次季征战波超与欧联杯，共记录联赛39场（21胜11平7负），俱乐部全额资助完成欧足联A/Pro执照。"
   },
   "career_current": {
+    "club_name": "曼彻斯特联足球俱乐部 (Manchester United)",
+    "flag": "circle-flags:gb-eng",
+    "status": "执教中 (英超新程)",
+    "record_text": "3战2胜1平0负",
+    "goals_text": "6-2",
+    "win_rate": "67%",
+    "summary": "2030年8月出任曼联主帅。目前2030/31英超3轮取得2胜1平0负积7分，开启红魔全新征程。"
+  },
+  "career_national": {
+    "club_name": "塞内加尔国家队 (Senegal · 2030世界杯)",
+    "flag": "circle-flags:sn",
+    "status": "2030世界杯八强 🏆",
+    "record_text": "6战5胜1平0负",
+    "goals_text": "16-4",
+    "win_rate": "83%",
+    "summary": "2030年夏天率领塞内加尔出征世界杯。小组赛3战全胜头名出线，连续淘汰对手闯入八强；1/4决赛3-3战平最终夺冠球队后点球惜败，常规时间5胜1平保持不败！"
+  },
+  "career_venezia": {
     "club_name": "威尼斯足球俱乐部 (Venezia FC)",
     "flag": "circle-flags:it",
-    "status": "意甲征战中 (意乙冠军升级)",
-    "record_text": "51战41胜6平4负",
-    "goals_text": "149-46",
-    "win_rate": "80%",
-    "summary": "2028年6月出任威尼斯主帅。首季率队意乙38轮狂揽103分夺冠升入意甲！2029/30征战意甲（目前13轮8胜2平3负）。"
+    "status": "意乙+意甲双冠王 (已离任)",
+    "record_text": "76战55胜11平10负",
+    "goals_text": "210-83",
+    "win_rate": "72%",
+    "summary": "2028年6月至2030年6月执教。首季意乙38轮91分夺冠升甲，次季升班马奇迹意甲38轮26胜7平5负积85分夺得意甲冠军！"
   }
 }

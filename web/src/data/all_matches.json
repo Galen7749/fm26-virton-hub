@@ -1,5 +1,6324 @@
 [
   {
+    "id": 500003,
+    "league_key": "pl",
+    "league_name": "英超",
+    "league_badge": "英超",
+    "league_flag": "circle-flags:gb-eng",
+    "round": 3,
+    "round_label": "第 3 轮",
+    "date": "2030-08-24 20:00",
+    "date_short": "08-24 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "曼联",
+    "home_code": "MUN",
+    "away_team": "曼城",
+    "away_code": "MCI",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "老特拉福德球场",
+    "xg": "2.15 - 0.85",
+    "shots": "17",
+    "shots_on_target": "7",
+    "distance_km": "115.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "本杰明·谢什科",
+        "player_zh": "谢什科"
+      }
+    ],
+    "news": {
+      "title": "2030/31英超第3轮：曼联 1-1 曼城",
+      "summary": "2030/31赛季英超第3轮，曼联 1-1 曼城。门将巴特·费尔布吕亨把守球门，本场最佳球员为蒂诺·利夫拉门托。",
+      "reporter": "懂球云曼彻斯特特派",
+      "dongqiudi_article": {
+        "title": "2030/31英超第3轮：曼联 1-1 曼城",
+        "summary": "2030/31赛季英超第3轮，曼联 1-1 曼城。门将巴特·费尔布吕亨把守球门，本场最佳球员为蒂诺·利夫拉门托。",
+        "body": "【比赛焦点】\n2030/31赛季英超第3轮，曼联 1-1 曼城。门将巴特·费尔布吕亨把守球门，本场最佳球员为蒂诺·利夫拉门托。\n\n【战术执行】\n曼联在徐烨苏指导调教下打出高效进攻压迫，门将巴特·费尔布吕亨稳守城门，蒂诺·利夫拉门托串联起全队攻防节奏。",
+        "tags": [
+          "英超",
+          "曼联",
+          "第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.3,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 320,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 357,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，蒂诺·利夫拉门托 发挥依然在线。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 394,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 111,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-3",
+    "lineup": [
+      {
+        "pos": "DR",
+        "name": "利夫拉门托",
+        "name_zh": "蒂诺·利夫拉门托",
+        "name_en": "Tino Livramento",
+        "number": 10,
+        "rating": 7.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "ST1",
+        "name": "罗克",
+        "name_zh": "维托尔·罗克",
+        "name_en": "Vitor Roque",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "谢什科",
+        "name_zh": "本杰明·谢什科",
+        "name_en": "Benjamin Šeško",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "德里赫特",
+        "name_zh": "马泰斯·德里赫特",
+        "name_en": "Matthijs de Ligt",
+        "number": 10,
+        "rating": 6.9,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "B费",
+        "name_zh": "布鲁诺·费尔南德斯",
+        "name_en": "Bruno Fernandes",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "帕乔",
+        "name_zh": "威廉·帕乔",
+        "name_en": "Willian Pacho",
+        "number": 10,
+        "rating": 6.7,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "费尔布吕亨",
+        "name_zh": "巴特·费尔布吕亨",
+        "name_en": "Bart Verbruggen",
+        "number": 1,
+        "rating": 6.5,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "戈登",
+        "name_zh": "安东尼·戈登",
+        "name_en": "Anthony Gordon",
+        "number": 10,
+        "rating": 6.9,
+        "min": 82,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "内维斯",
+        "name_zh": "若昂·内维斯",
+        "name_en": "João Neves",
+        "number": 10,
+        "rating": 6.5,
+        "min": 82,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "劳姆",
+        "name_zh": "大卫·劳姆",
+        "name_en": "David Raum",
+        "number": 10,
+        "rating": 6.8,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "乌尊",
+        "name_zh": "詹·乌尊",
+        "name_en": "Can Uzun",
+        "number": 10,
+        "rating": 6.4,
+        "min": 75,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季英超第3轮，曼联 1-1 曼城。门将巴特·费尔布吕亨把守球门，本场最佳球员为蒂诺·利夫拉门托。"
+  },
+  {
+    "id": 203006,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 6,
+    "round_label": "第 6 轮",
+    "date": "2030-08-24 18:00",
+    "date_short": "08-24 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "罗兹维泽夫",
+    "home_code": "WID",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "罗兹维泽夫主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2030/31波甲第6轮：罗兹维泽夫 0-0 奥波莱奥德拉",
+      "summary": "2030/31赛季波甲第6轮，罗兹维泽夫 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第6轮：罗兹维泽夫 0-0 奥波莱奥德拉",
+        "summary": "2030/31赛季波甲第6轮，罗兹维泽夫 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第6轮，罗兹维泽夫 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Maximilian Dietz带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第6轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 114,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 151,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 188,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 225,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Maximilian Dietz 发挥依然在线。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-1",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 7.3,
+        "min": 81,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Mateusz Kowalski",
+        "name_zh": "Mateusz Kowalski",
+        "name_en": "Mateusz Kowalski",
+        "number": 10,
+        "rating": 6.8,
+        "min": 9,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第6轮，罗兹维泽夫 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。"
+  },
+  {
+    "id": 500002,
+    "league_key": "pl",
+    "league_name": "英超",
+    "league_badge": "英超",
+    "league_flag": "circle-flags:gb-eng",
+    "round": 2,
+    "round_label": "第 2 轮",
+    "date": "2030-08-17 20:00",
+    "date_short": "08-17 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "热刺",
+    "home_code": "TOT",
+    "away_team": "曼联",
+    "away_code": "MUN",
+    "score_home": 1,
+    "score_away": 2,
+    "stadium": "热刺主场",
+    "xg": "2.15 - 0.85",
+    "shots": "17",
+    "shots_on_target": "7",
+    "distance_km": "115.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "蒂诺·利夫拉门托",
+        "player_zh": "利夫拉门托"
+      },
+      {
+        "minute": 34,
+        "player": "马泰斯·德里赫特",
+        "player_zh": "德里赫特"
+      }
+    ],
+    "news": {
+      "title": "2030/31英超第2轮：热刺 1-2 曼联",
+      "summary": "2030/31赛季英超第2轮，热刺 1-2 曼联。门将巴特·费尔布吕亨把守球门，本场最佳球员为马泰斯·德里赫特。",
+      "reporter": "懂球云曼彻斯特特派",
+      "dongqiudi_article": {
+        "title": "2030/31英超第2轮：热刺 1-2 曼联",
+        "summary": "2030/31赛季英超第2轮，热刺 1-2 曼联。门将巴特·费尔布吕亨把守球门，本场最佳球员为马泰斯·德里赫特。",
+        "body": "【比赛焦点】\n2030/31赛季英超第2轮，热刺 1-2 曼联。门将巴特·费尔布吕亨把守球门，本场最佳球员为马泰斯·德里赫特。\n\n【战术执行】\n曼联在徐烨苏指导调教下打出高效进攻压迫，门将巴特·费尔布吕亨稳守城门，马泰斯·德里赫特串联起全队攻防节奏。",
+        "tags": [
+          "英超",
+          "曼联",
+          "第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 240,
+            "content": "门将 巴特·费尔布吕亨 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 277,
+            "content": "太解气了！一球小胜拿下关键 3 分，马泰斯·德里赫特 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 314,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 351,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-3",
+    "lineup": [
+      {
+        "pos": "DC1",
+        "name": "德里赫特",
+        "name_zh": "马泰斯·德里赫特",
+        "name_en": "Matthijs de Ligt",
+        "number": 10,
+        "rating": 7.8,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DR",
+        "name": "利夫拉门托",
+        "name_zh": "蒂诺·利夫拉门托",
+        "name_en": "Tino Livramento",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "费尔布吕亨",
+        "name_zh": "巴特·费尔布吕亨",
+        "name_en": "Bart Verbruggen",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "帕乔",
+        "name_zh": "威廉·帕乔",
+        "name_en": "Willian Pacho",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "B费",
+        "name_zh": "布鲁诺·费尔南德斯",
+        "name_en": "Bruno Fernandes",
+        "number": 10,
+        "rating": 6.8,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "谢什科",
+        "name_zh": "本杰明·谢什科",
+        "name_en": "Benjamin Šeško",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "内维斯",
+        "name_zh": "若昂·内维斯",
+        "name_en": "João Neves",
+        "number": 10,
+        "rating": 7.4,
+        "min": 86,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "泰勒",
+        "name_zh": "肯尼思·泰勒",
+        "name_en": "Kenneth Taylor",
+        "number": 10,
+        "rating": 6.5,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "戈登",
+        "name_zh": "安东尼·戈登",
+        "name_en": "Anthony Gordon",
+        "number": 10,
+        "rating": 6.4,
+        "min": 77,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "劳姆",
+        "name_zh": "大卫·劳姆",
+        "name_en": "David Raum",
+        "number": 10,
+        "rating": 6.7,
+        "min": 63,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "罗克",
+        "name_zh": "维托尔·罗克",
+        "name_en": "Vitor Roque",
+        "number": 10,
+        "rating": 6.7,
+        "min": 63,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季英超第2轮，热刺 1-2 曼联。门将巴特·费尔布吕亨把守球门，本场最佳球员为马泰斯·德里赫特。"
+  },
+  {
+    "id": 203005,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 5,
+    "round_label": "第 5 轮",
+    "date": "2030-08-17 18:00",
+    "date_short": "08-17 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "华沙莱吉亚",
+    "away_code": "LEG",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "Maximilian Dietz",
+        "player_zh": "Maximilian Dietz"
+      },
+      {
+        "minute": 34,
+        "player": "Mateusz Kowalski",
+        "player_zh": "Mateusz Kowalski"
+      }
+    ],
+    "news": {
+      "title": "2030/31波甲第5轮：奥波莱奥德拉 2-1 华沙莱吉亚",
+      "summary": "2030/31赛季波甲第5轮，奥波莱奥德拉 2-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第5轮：奥波莱奥德拉 2-1 华沙莱吉亚",
+        "summary": "2030/31赛季波甲第5轮，奥波莱奥德拉 2-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第5轮，奥波莱奥德拉 2-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Lautaro López带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第5轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 244,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 281,
+            "content": "太解气了！一球小胜拿下关键 3 分，Lautaro López 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 318,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 355,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-1",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 7.9,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST",
+        "name": "Mateusz Kowalski",
+        "name_zh": "Mateusz Kowalski",
+        "name_en": "Mateusz Kowalski",
+        "number": 10,
+        "rating": 7.0,
+        "min": 53,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第5轮，奥波莱奥德拉 2-1 华沙莱吉亚。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。"
+  },
+  {
+    "id": 203004,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 4,
+    "round_label": "第 4 轮",
+    "date": "2030-08-11 18:00",
+    "date_short": "08-11 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "梅莱茨钢铁",
+    "home_code": "CLB",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 2,
+    "stadium": "梅莱茨钢铁主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2030/31波甲第4轮：梅莱茨钢铁 0-2 奥波莱奥德拉",
+      "summary": "2030/31赛季波甲第4轮，梅莱茨钢铁 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第4轮：梅莱茨钢铁 0-2 奥波莱奥德拉",
+        "summary": "2030/31赛季波甲第4轮，梅莱茨钢铁 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第4轮，梅莱茨钢铁 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Lautaro López带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第4轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 236,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 273,
+            "content": "太解气了！一球小胜拿下关键 3 分，Lautaro López 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 310,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 347,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-0",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 6.8,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 6.5,
+        "min": 80,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "Mateusz Kowalski",
+        "name_zh": "Mateusz Kowalski",
+        "name_en": "Mateusz Kowalski",
+        "number": 10,
+        "rating": 6.7,
+        "min": 17,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第4轮，梅莱茨钢铁 0-2 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。"
+  },
+  {
+    "id": 500001,
+    "league_key": "pl",
+    "league_name": "英超",
+    "league_badge": "英超",
+    "league_flag": "circle-flags:gb-eng",
+    "round": 1,
+    "round_label": "第 1 轮",
+    "date": "2030-08-10 20:00",
+    "date_short": "08-10 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "曼联",
+    "home_code": "MUN",
+    "away_team": "布伦特福德",
+    "away_code": "BRE",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "老特拉福德球场",
+    "xg": "2.15 - 0.85",
+    "shots": "17",
+    "shots_on_target": "7",
+    "distance_km": "115.0",
+    "scorers": [
+      {
+        "minute": 18,
+        "player": "布鲁诺·费尔南德斯",
+        "player_zh": "B费"
+      },
+      {
+        "minute": 34,
+        "player": "艾登·海文",
+        "player_zh": "海文"
+      }
+    ],
+    "news": {
+      "title": "2030/31英超第1轮：曼联 3-0 布伦特福德",
+      "summary": "2030/31赛季英超第1轮，曼联 3-0 布伦特福德。门将巴特·费尔布吕亨把守球门，本场最佳球员为布莱恩·姆贝莫。",
+      "reporter": "懂球云曼彻斯特特派",
+      "dongqiudi_article": {
+        "title": "2030/31英超第1轮：曼联 3-0 布伦特福德",
+        "summary": "2030/31赛季英超第1轮，曼联 3-0 布伦特福德。门将巴特·费尔布吕亨把守球门，本场最佳球员为布莱恩·姆贝莫。",
+        "body": "【比赛焦点】\n2030/31赛季英超第1轮，曼联 3-0 布伦特福德。门将巴特·费尔布吕亨把守球门，本场最佳球员为布莱恩·姆贝莫。\n\n【战术执行】\n曼联在徐烨苏指导调教下打出高效进攻压迫，门将巴特·费尔布吕亨稳守城门，布莱恩·姆贝莫串联起全队攻防节奏。",
+        "tags": [
+          "英超",
+          "曼联",
+          "第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.3,
+        "comments": [
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 378,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 巴特·费尔布吕亨 也稳得一批，看爽了！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 95,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 132,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 169,
+            "content": "这比分简直降维打击！曼联 今天前场配合太流畅了，布莱恩·姆贝莫 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-1-3",
+    "lineup": [
+      {
+        "pos": "ST1",
+        "name": "姆贝莫",
+        "name_zh": "布莱恩·姆贝莫",
+        "name_en": "Bryan Mbeumo",
+        "number": 10,
+        "rating": 8.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DL",
+        "name": "劳姆",
+        "name_zh": "大卫·劳姆",
+        "name_en": "David Raum",
+        "number": 10,
+        "rating": 8.0,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "海文",
+        "name_zh": "艾登·海文",
+        "name_en": "Ayden Heaven",
+        "number": 10,
+        "rating": 8.0,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC1",
+        "name": "B费",
+        "name_zh": "布鲁诺·费尔南德斯",
+        "name_en": "Bruno Fernandes",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 1,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC2",
+        "name": "内维斯",
+        "name_zh": "若昂·内维斯",
+        "name_en": "João Neves",
+        "number": 10,
+        "rating": 7.6,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": false
+      },
+      {
+        "pos": "GK",
+        "name": "费尔布吕亨",
+        "name_zh": "巴特·费尔布吕亨",
+        "name_en": "Bart Verbruggen",
+        "number": 1,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "德里赫特",
+        "name_zh": "马泰斯·德里赫特",
+        "name_en": "Matthijs de Ligt",
+        "number": 10,
+        "rating": 7.3,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "谢什科",
+        "name_zh": "本杰明·谢什科",
+        "name_en": "Benjamin Šeško",
+        "number": 10,
+        "rating": 6.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "罗克",
+        "name_zh": "维托尔·罗克",
+        "name_en": "Vitor Roque",
+        "number": 10,
+        "rating": 7.1,
+        "min": 87,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "达洛特",
+        "name_zh": "迪奥戈·达洛特",
+        "name_en": "Diogo Dalot",
+        "number": 10,
+        "rating": 6.8,
+        "min": 79,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMC",
+        "name": "乌尊",
+        "name_zh": "詹·乌尊",
+        "name_en": "Can Uzun",
+        "number": 10,
+        "rating": 6.4,
+        "min": 79,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季英超第1轮，曼联 3-0 布伦特福德。门将巴特·费尔布吕亨把守球门，本场最佳球员为布莱恩·姆贝莫。"
+  },
+  {
+    "id": 203003,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 3,
+    "round_label": "第 3 轮",
+    "date": "2030-08-02 18:00",
+    "date_short": "08-02 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "KGHM卢宾扎格列比",
+    "away_code": "LUB",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2030/31波甲第3轮：奥波莱奥德拉 2-1 KGHM卢宾扎格列比",
+      "summary": "2030/31赛季波甲第3轮，奥波莱奥德拉 2-1 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第3轮：奥波莱奥德拉 2-1 KGHM卢宾扎格列比",
+        "summary": "2030/31赛季波甲第3轮，奥波莱奥德拉 2-1 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第3轮，奥波莱奥德拉 2-1 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Maximilian Dietz带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.0,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 187,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 224,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 261,
+            "content": "太解气了！一球小胜拿下关键 3 分，Maximilian Dietz 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 298,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 1,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 6.5,
+        "min": 35,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第3轮，奥波莱奥德拉 2-1 KGHM卢宾扎格列比。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Maximilian Dietz。"
+  },
+  {
+    "id": 203002,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 2,
+    "round_label": "第 2 轮",
+    "date": "2030-07-26 18:00",
+    "date_short": "07-26 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "克拉科维亚",
+    "home_code": "CRA",
+    "away_team": "奥波莱奥德拉",
+    "away_code": "ODR",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "克拉科维亚主场",
+    "xg": "1.65 - 1.10",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2030/31波甲第2轮：克拉科维亚 0-0 奥波莱奥德拉",
+      "summary": "2030/31赛季波甲第2轮，克拉科维亚 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第2轮：克拉科维亚 0-0 奥波莱奥德拉",
+        "summary": "2030/31赛季波甲第2轮，克拉科维亚 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第2轮，克拉科维亚 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Lautaro López带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 192,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 229,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，Lautaro López 发挥依然在线。"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 266,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 303,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 7.4,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 6.8,
+        "min": 7,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第2轮，克拉科维亚 0-0 奥波莱奥德拉。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。"
+  },
+  {
+    "id": 203001,
+    "league_key": "pol_d1",
+    "league_name": "波甲",
+    "league_badge": "波甲",
+    "league_flag": "circle-flags:pl",
+    "round": 1,
+    "round_label": "第 1 轮",
+    "date": "2030-07-19 18:00",
+    "date_short": "07-19 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "奥波莱奥德拉",
+    "home_code": "ODR",
+    "away_team": "琴斯托霍瓦",
+    "away_code": "CZE",
+    "score_home": 1,
+    "score_away": 2,
+    "stadium": "奥波莱市政球场",
+    "xg": "1.05 - 1.60",
+    "shots": "14",
+    "shots_on_target": "6",
+    "distance_km": "113.2",
+    "scorers": [],
+    "news": {
+      "title": "2030/31波甲第1轮：奥波莱奥德拉 1-2 琴斯托霍瓦",
+      "summary": "2030/31赛季波甲第1轮，奥波莱奥德拉 1-2 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+      "reporter": "懂球云自动数据中心",
+      "dongqiudi_article": {
+        "title": "2030/31波甲第1轮：奥波莱奥德拉 1-2 琴斯托霍瓦",
+        "summary": "2030/31赛季波甲第1轮，奥波莱奥德拉 1-2 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。",
+        "body": "【比赛焦点】\n2030/31赛季波甲第1轮，奥波莱奥德拉 1-2 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。\n\n【战术执行】\n奥波莱延续4-1-1-4双翼齐飞体系，门将米沃什·姆莱奇科把守最后一关，Lautaro López带领球队完成全场战术部署。",
+        "tags": [
+          "波甲",
+          "奥波莱奥德拉",
+          "第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 137,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 174,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 211,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 248,
+            "content": "虽然结果不如意，但 Lautaro López 拼到了最后，球迷继续支持主队！"
+          }
+        ]
+      }
+    },
+    "formation": "4-2-0-0",
+    "lineup": [
+      {
+        "pos": "DM1",
+        "name": "Lautaro López",
+        "name_zh": "Lautaro López",
+        "name_en": "Lautaro López",
+        "number": 10,
+        "rating": 7.1,
+        "min": 90,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": true
+      },
+      {
+        "pos": "DM2",
+        "name": "Maximilian Dietz",
+        "name_zh": "Maximilian Dietz",
+        "name_en": "Maximilian Dietz",
+        "number": 10,
+        "rating": 6.5,
+        "min": 33,
+        "goals": 0,
+        "assists": 0,
+        "is_mvp": false
+      }
+    ],
+    "war_report": "2030/31赛季波甲第1轮，奥波莱奥德拉 1-2 琴斯托霍瓦。门将米沃什·姆莱奇科首发把守球门，本场最佳球员为Lautaro López。"
+  },
+  {
+    "id": 600006,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 6,
+    "round_label": "1/4决赛",
+    "date": "2030-07-13 20:00",
+    "date_short": "07-13 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "世界杯对手#668",
+    "home_code": "WC",
+    "away_team": "塞内加尔",
+    "away_code": "SEN",
+    "score_home": 3,
+    "score_away": 3,
+    "stadium": "2030世界杯赛场",
+    "xg": "1.65 - 1.55",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯1/4决赛：世界杯对手#668 3-3 塞内加尔",
+      "summary": "2030年世界杯1/4决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#668，最终比分 世界杯对手#668 3-3 塞内加尔。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯1/4决赛：世界杯对手#668 3-3 塞内加尔",
+        "summary": "2030年世界杯1/4决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#668，最终比分 世界杯对手#668 3-3 塞内加尔。",
+        "body": "【比赛焦点】\n2030年世界杯1/4决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#668，最终比分 世界杯对手#668 3-3 塞内加尔。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "1/4决赛"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.8,
+        "comments": [
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 270,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 307,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 344,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 381,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，塞内加尔众将 发挥依然在线。"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯1/4决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#668，最终比分 世界杯对手#668 3-3 塞内加尔。"
+  },
+  {
+    "id": 600005,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 5,
+    "round_label": "1/8决赛",
+    "date": "2030-07-09 20:00",
+    "date_short": "07-09 周二",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "塞内加尔",
+    "home_code": "SEN",
+    "away_team": "世界杯对手#678",
+    "away_code": "WC",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "2030世界杯赛场",
+    "xg": "2.10 - 0.80",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯1/8决赛：塞内加尔 2-0 世界杯对手#678",
+      "summary": "2030年世界杯1/8决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#678，最终比分 塞内加尔 2-0 世界杯对手#678。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯1/8决赛：塞内加尔 2-0 世界杯对手#678",
+        "summary": "2030年世界杯1/8决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#678，最终比分 塞内加尔 2-0 世界杯对手#678。",
+        "body": "【比赛焦点】\n2030年世界杯1/8决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#678，最终比分 塞内加尔 2-0 世界杯对手#678。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "1/8决赛"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.4,
+        "comments": [
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 155,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 192,
+            "content": "门将 门迪 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 229,
+            "content": "太解气了！一球小胜拿下关键 3 分，塞内加尔众将 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 266,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯1/8决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#678，最终比分 塞内加尔 2-0 世界杯对手#678。"
+  },
+  {
+    "id": 600004,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 4,
+    "round_label": "1/16决赛",
+    "date": "2030-07-04 20:00",
+    "date_short": "07-04 周四",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "世界杯对手#680",
+    "home_code": "WC",
+    "away_team": "塞内加尔",
+    "away_code": "SEN",
+    "score_home": 0,
+    "score_away": 3,
+    "stadium": "2030世界杯赛场",
+    "xg": "2.10 - 0.80",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯1/16决赛：世界杯对手#680 0-3 塞内加尔",
+      "summary": "2030年世界杯1/16决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#680，最终比分 世界杯对手#680 0-3 塞内加尔。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯1/16决赛：世界杯对手#680 0-3 塞内加尔",
+        "summary": "2030年世界杯1/16决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#680，最终比分 世界杯对手#680 0-3 塞内加尔。",
+        "body": "【比赛焦点】\n2030年世界杯1/16决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#680，最终比分 世界杯对手#680 0-3 塞内加尔。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "1/16决赛"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.4,
+        "comments": [
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 285,
+            "content": "这比分简直降维打击！塞内加尔 今天前场配合太流畅了，塞内加尔众将 状态火热得发烫！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 322,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 门迪 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 359,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 396,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯1/16决赛，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#680，最终比分 世界杯对手#680 0-3 塞内加尔。"
+  },
+  {
+    "id": 600003,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 3,
+    "round_label": "小组赛第3轮",
+    "date": "2030-06-26 20:00",
+    "date_short": "06-26 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "库拉索",
+    "home_code": "CUW",
+    "away_team": "塞内加尔",
+    "away_code": "SEN",
+    "score_home": 1,
+    "score_away": 4,
+    "stadium": "2030世界杯赛场",
+    "xg": "2.10 - 0.80",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯小组赛第3轮：库拉索 1-4 塞内加尔",
+      "summary": "2030年世界杯小组赛第3轮，中国主帅徐烨苏率领塞内加尔迎战库拉索，最终比分 库拉索 1-4 塞内加尔。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯小组赛第3轮：库拉索 1-4 塞内加尔",
+        "summary": "2030年世界杯小组赛第3轮，中国主帅徐烨苏率领塞内加尔迎战库拉索，最终比分 库拉索 1-4 塞内加尔。",
+        "body": "【比赛焦点】\n2030年世界杯小组赛第3轮，中国主帅徐烨苏率领塞内加尔迎战库拉索，最终比分 库拉索 1-4 塞内加尔。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "小组赛第3轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.4,
+        "comments": [
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 238,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 门迪 也稳得一批，看爽了！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 275,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 312,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 349,
+            "content": "这比分简直降维打击！塞内加尔 今天前场配合太流畅了，塞内加尔众将 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯小组赛第3轮，中国主帅徐烨苏率领塞内加尔迎战库拉索，最终比分 库拉索 1-4 塞内加尔。"
+  },
+  {
+    "id": 600002,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 2,
+    "round_label": "小组赛第2轮",
+    "date": "2030-06-20 20:00",
+    "date_short": "06-20 周四",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "塞内加尔",
+    "home_code": "SEN",
+    "away_team": "世界杯对手#1191",
+    "away_code": "WC",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "2030世界杯赛场",
+    "xg": "2.10 - 0.80",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯小组赛第2轮：塞内加尔 2-0 世界杯对手#1191",
+      "summary": "2030年世界杯小组赛第2轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#1191，最终比分 塞内加尔 2-0 世界杯对手#1191。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯小组赛第2轮：塞内加尔 2-0 世界杯对手#1191",
+        "summary": "2030年世界杯小组赛第2轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#1191，最终比分 塞内加尔 2-0 世界杯对手#1191。",
+        "body": "【比赛焦点】\n2030年世界杯小组赛第2轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#1191，最终比分 塞内加尔 2-0 世界杯对手#1191。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "小组赛第2轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.4,
+        "comments": [
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 115,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 152,
+            "content": "门将 门迪 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 189,
+            "content": "太解气了！一球小胜拿下关键 3 分，塞内加尔众将 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 226,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯小组赛第2轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#1191，最终比分 塞内加尔 2-0 世界杯对手#1191。"
+  },
+  {
+    "id": 600001,
+    "league_key": "world_cup",
+    "league_name": "世界杯",
+    "league_badge": "世界杯",
+    "league_flag": "circle-flags:sn",
+    "round": 1,
+    "round_label": "小组赛第1轮",
+    "date": "2030-06-14 20:00",
+    "date_short": "06-14 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "塞内加尔",
+    "home_code": "SEN",
+    "away_team": "世界杯对手#635",
+    "away_code": "WC",
+    "score_home": 2,
+    "score_away": 0,
+    "stadium": "2030世界杯赛场",
+    "xg": "2.10 - 0.80",
+    "shots": "15",
+    "shots_on_target": "7",
+    "distance_km": "112.0",
+    "scorers": [],
+    "news": {
+      "title": "2030世界杯小组赛第1轮：塞内加尔 2-0 世界杯对手#635",
+      "summary": "2030年世界杯小组赛第1轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#635，最终比分 塞内加尔 2-0 世界杯对手#635。",
+      "reporter": "懂球云世界杯特派",
+      "dongqiudi_article": {
+        "title": "2030世界杯小组赛第1轮：塞内加尔 2-0 世界杯对手#635",
+        "summary": "2030年世界杯小组赛第1轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#635，最终比分 塞内加尔 2-0 世界杯对手#635。",
+        "body": "【比赛焦点】\n2030年世界杯小组赛第1轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#635，最终比分 塞内加尔 2-0 世界杯对手#635。\n\n【世界杯征程】\n徐烨苏在2030年夏天执教塞内加尔国家队出战世界杯，一路过关斩将杀入八强（常规时间5胜1平不败，1/4决赛3-3战平最终冠军后点球惜败）。",
+        "tags": [
+          "2030世界杯",
+          "塞内加尔",
+          "小组赛第1轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.4,
+        "comments": [
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 293,
+            "content": "太解气了！一球小胜拿下关键 3 分，塞内加尔众将 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 330,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 367,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 404,
+            "content": "门将 门迪 和后防线今晚居功至伟，三分到手比什么都实在！"
+          }
+        ]
+      }
+    },
+    "formation": "4-3-3",
+    "lineup": [],
+    "war_report": "2030年世界杯小组赛第1轮，中国主帅徐烨苏率领塞内加尔迎战世界杯对手#635，最终比分 塞内加尔 2-0 世界杯对手#635。"
+  },
+  {
+    "id": 400038,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 38,
+    "round_label": "第 38 轮",
+    "date": "2030-05-26 20:00",
+    "date_short": "05-26 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "科莫1907",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 0,
+    "stadium": "科莫1907主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第38轮：科莫1907 0-0 威尼斯",
+      "summary": "2029/30赛季意甲第38轮，科莫1907 0-0 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第38轮：科莫1907 0-0 威尼斯",
+        "summary": "2029/30赛季意甲第38轮，科莫1907 0-0 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第38轮，科莫1907 0-0 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第38轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 312,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 349,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 386,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 103,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第38轮，科莫1907 0-0 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400037,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 37,
+    "round_label": "第 37 轮",
+    "date": "2030-05-19 20:00",
+    "date_short": "05-19 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "AC米兰",
+    "away_code": "MIL",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第37轮：威尼斯 2-2 AC米兰",
+      "summary": "2029/30赛季意甲第37轮，威尼斯 2-2 AC米兰。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第37轮：威尼斯 2-2 AC米兰",
+        "summary": "2029/30赛季意甲第37轮，威尼斯 2-2 AC米兰。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第37轮，威尼斯 2-2 AC米兰。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第37轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 210,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 247,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 284,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 321,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第37轮，威尼斯 2-2 AC米兰。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400036,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 36,
+    "round_label": "第 36 轮",
+    "date": "2030-05-12 20:00",
+    "date_short": "05-12 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "维罗纳",
+    "home_code": "VER",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 5,
+    "stadium": "维罗纳主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第36轮：维罗纳 0-5 威尼斯",
+      "summary": "2029/30赛季意甲第36轮，维罗纳 0-5 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第36轮：维罗纳 0-5 威尼斯",
+        "summary": "2029/30赛季意甲第36轮，维罗纳 0-5 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第36轮，维罗纳 0-5 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第36轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 177,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 214,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 251,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 288,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第36轮，维罗纳 0-5 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400035,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 35,
+    "round_label": "第 35 轮",
+    "date": "2030-05-03 20:00",
+    "date_short": "05-03 周五",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "巴勒莫",
+    "away_code": "CLB",
+    "score_home": 4,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第35轮：威尼斯 4-0 巴勒莫",
+      "summary": "2029/30赛季意甲第35轮，威尼斯 4-0 巴勒莫。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第35轮：威尼斯 4-0 巴勒莫",
+        "summary": "2029/30赛季意甲第35轮，威尼斯 4-0 巴勒莫。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第35轮，威尼斯 4-0 巴勒莫。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第35轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 198,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 235,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 272,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 309,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第35轮，威尼斯 4-0 巴勒莫。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400034,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 34,
+    "round_label": "第 34 轮",
+    "date": "2030-04-28 20:00",
+    "date_short": "04-28 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "亚特兰大",
+    "away_code": "ATA",
+    "score_home": 5,
+    "score_away": 2,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第34轮：威尼斯 5-2 亚特兰大",
+      "summary": "2029/30赛季意甲第34轮，威尼斯 5-2 亚特兰大。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第34轮：威尼斯 5-2 亚特兰大",
+        "summary": "2029/30赛季意甲第34轮，威尼斯 5-2 亚特兰大。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第34轮，威尼斯 5-2 亚特兰大。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第34轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 218,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 255,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 292,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 329,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第34轮，威尼斯 5-2 亚特兰大。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400033,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 33,
+    "round_label": "第 33 轮",
+    "date": "2030-04-22 20:00",
+    "date_short": "04-22 周一",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "博洛尼亚1909",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 3,
+    "score_away": 3,
+    "stadium": "博洛尼亚1909主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第33轮：博洛尼亚1909 3-3 威尼斯",
+      "summary": "2029/30赛季意甲第33轮，博洛尼亚1909 3-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第33轮：博洛尼亚1909 3-3 威尼斯",
+        "summary": "2029/30赛季意甲第33轮，博洛尼亚1909 3-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第33轮，博洛尼亚1909 3-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第33轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 171,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 208,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 245,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 282,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第33轮，博洛尼亚1909 3-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400032,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 32,
+    "round_label": "第 32 轮",
+    "date": "2030-04-15 20:00",
+    "date_short": "04-15 周一",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "拉齐奥",
+    "away_code": "CLB",
+    "score_home": 5,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第32轮：威尼斯 5-0 拉齐奥",
+      "summary": "2029/30赛季意甲第32轮，威尼斯 5-0 拉齐奥。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第32轮：威尼斯 5-0 拉齐奥",
+        "summary": "2029/30赛季意甲第32轮，威尼斯 5-0 拉齐奥。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第32轮，威尼斯 5-0 拉齐奥。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第32轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 100,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 137,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 174,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 211,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第32轮，威尼斯 5-0 拉齐奥。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400031,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 31,
+    "round_label": "第 31 轮",
+    "date": "2030-04-07 20:00",
+    "date_short": "04-07 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "尤文图斯",
+    "home_code": "JUV",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 1,
+    "score_away": 1,
+    "stadium": "尤文图斯主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第31轮：尤文图斯 1-1 威尼斯",
+      "summary": "2029/30赛季意甲第31轮，尤文图斯 1-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第31轮：尤文图斯 1-1 威尼斯",
+        "summary": "2029/30赛季意甲第31轮，尤文图斯 1-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第31轮，尤文图斯 1-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第31轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 111,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 148,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 185,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 222,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第31轮，尤文图斯 1-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400030,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 30,
+    "round_label": "第 30 轮",
+    "date": "2030-03-17 20:00",
+    "date_short": "03-17 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "弗洛西诺内",
+    "away_code": "CLB",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第30轮：威尼斯 3-0 弗洛西诺内",
+      "summary": "2029/30赛季意甲第30轮，威尼斯 3-0 弗洛西诺内。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第30轮：威尼斯 3-0 弗洛西诺内",
+        "summary": "2029/30赛季意甲第30轮，威尼斯 3-0 弗洛西诺内。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第30轮，威尼斯 3-0 弗洛西诺内。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第30轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 313,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 350,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 387,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 104,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第30轮，威尼斯 3-0 弗洛西诺内。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400029,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 29,
+    "round_label": "第 29 轮",
+    "date": "2030-03-03 20:00",
+    "date_short": "03-03 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "布雷西亚",
+    "home_code": "BRE",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 6,
+    "stadium": "布雷西亚主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第29轮：布雷西亚 0-6 威尼斯",
+      "summary": "2029/30赛季意甲第29轮，布雷西亚 0-6 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第29轮：布雷西亚 0-6 威尼斯",
+        "summary": "2029/30赛季意甲第29轮，布雷西亚 0-6 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第29轮，布雷西亚 0-6 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第29轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 276,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 313,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 350,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 387,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第29轮，布雷西亚 0-6 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400028,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 28,
+    "round_label": "第 28 轮",
+    "date": "2030-02-27 20:00",
+    "date_short": "02-27 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "乌迪内斯",
+    "away_code": "CLB",
+    "score_home": 1,
+    "score_away": 2,
+    "stadium": "彭佐球场",
+    "xg": "1.05 - 1.60",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第28轮：威尼斯 1-2 乌迪内斯",
+      "summary": "2029/30赛季意甲第28轮，威尼斯 1-2 乌迪内斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第28轮：威尼斯 1-2 乌迪内斯",
+        "summary": "2029/30赛季意甲第28轮，威尼斯 1-2 乌迪内斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第28轮，威尼斯 1-2 乌迪内斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第28轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 392,
+            "content": "虽然结果不如意，但 卡克佩尔·普日比乌科 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 109,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 146,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 183,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第28轮，威尼斯 1-2 乌迪内斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400027,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 27,
+    "round_label": "第 27 轮",
+    "date": "2030-02-24 20:00",
+    "date_short": "02-24 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "帕耳忒诺珀",
+    "away_code": "CLB",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第27轮：威尼斯 3-0 帕耳忒诺珀",
+      "summary": "2029/30赛季意甲第27轮，威尼斯 3-0 帕耳忒诺珀。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第27轮：威尼斯 3-0 帕耳忒诺珀",
+        "summary": "2029/30赛季意甲第27轮，威尼斯 3-0 帕耳忒诺珀。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第27轮，威尼斯 3-0 帕耳忒诺珀。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第27轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 172,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 209,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 246,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 283,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第27轮，威尼斯 3-0 帕耳忒诺珀。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400026,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 26,
+    "round_label": "第 26 轮",
+    "date": "2030-02-17 20:00",
+    "date_short": "02-17 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "莱切体育联盟",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 1,
+    "stadium": "莱切体育联盟主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第26轮：莱切体育联盟 0-1 威尼斯",
+      "summary": "2029/30赛季意甲第26轮，莱切体育联盟 0-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第26轮：莱切体育联盟 0-1 威尼斯",
+        "summary": "2029/30赛季意甲第26轮，莱切体育联盟 0-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第26轮，莱切体育联盟 0-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第26轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 212,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 249,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 286,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 323,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第26轮，莱切体育联盟 0-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400025,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 25,
+    "round_label": "第 25 轮",
+    "date": "2030-02-09 20:00",
+    "date_short": "02-09 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "国际米兰",
+    "home_code": "INT",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 1,
+    "score_away": 2,
+    "stadium": "国际米兰主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第25轮：国际米兰 1-2 威尼斯",
+      "summary": "2029/30赛季意甲第25轮，国际米兰 1-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第25轮：国际米兰 1-2 威尼斯",
+        "summary": "2029/30赛季意甲第25轮，国际米兰 1-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第25轮，国际米兰 1-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第25轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 257,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 294,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 331,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 368,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第25轮，国际米兰 1-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400024,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 24,
+    "round_label": "第 24 轮",
+    "date": "2030-02-03 20:00",
+    "date_short": "02-03 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "佛罗伦萨",
+    "away_code": "CLB",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第24轮：威尼斯 3-0 佛罗伦萨",
+      "summary": "2029/30赛季意甲第24轮，威尼斯 3-0 佛罗伦萨。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第24轮：威尼斯 3-0 佛罗伦萨",
+        "summary": "2029/30赛季意甲第24轮，威尼斯 3-0 佛罗伦萨。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第24轮，威尼斯 3-0 佛罗伦萨。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第24轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 258,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 295,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 332,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 369,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第24轮，威尼斯 3-0 佛罗伦萨。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400023,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 23,
+    "round_label": "第 23 轮",
+    "date": "2030-01-27 20:00",
+    "date_short": "01-27 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "桑普多利亚足球联盟俱乐部",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 1,
+    "score_away": 3,
+    "stadium": "桑普多利亚足球联盟俱乐部主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第23轮：桑普多利亚足球联盟俱乐部 1-3 威尼斯",
+      "summary": "2029/30赛季意甲第23轮，桑普多利亚足球联盟俱乐部 1-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第23轮：桑普多利亚足球联盟俱乐部 1-3 威尼斯",
+        "summary": "2029/30赛季意甲第23轮，桑普多利亚足球联盟俱乐部 1-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第23轮，桑普多利亚足球联盟俱乐部 1-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第23轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 339,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 376,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 93,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 130,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第23轮，桑普多利亚足球联盟俱乐部 1-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400022,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 22,
+    "round_label": "第 22 轮",
+    "date": "2030-01-20 20:00",
+    "date_short": "01-20 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "卡利亚里",
+    "away_code": "CLB",
+    "score_home": 4,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第22轮：威尼斯 4-0 卡利亚里",
+      "summary": "2029/30赛季意甲第22轮，威尼斯 4-0 卡利亚里。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第22轮：威尼斯 4-0 卡利亚里",
+        "summary": "2029/30赛季意甲第22轮，威尼斯 4-0 卡利亚里。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第22轮，威尼斯 4-0 卡利亚里。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第22轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 153,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 190,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 227,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 264,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第22轮，威尼斯 4-0 卡利亚里。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400021,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 21,
+    "round_label": "第 21 轮",
+    "date": "2030-01-16 20:00",
+    "date_short": "01-16 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "罗马",
+    "away_code": "CLB",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第21轮：威尼斯 2-1 罗马",
+      "summary": "2029/30赛季意甲第21轮，威尼斯 2-1 罗马。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第21轮：威尼斯 2-1 罗马",
+        "summary": "2029/30赛季意甲第21轮，威尼斯 2-1 罗马。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第21轮，威尼斯 2-1 罗马。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第21轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 271,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 308,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 345,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 382,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第21轮，威尼斯 2-1 罗马。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400020,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 20,
+    "round_label": "第 20 轮",
+    "date": "2030-01-13 20:00",
+    "date_short": "01-13 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "萨索洛体育联盟",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 3,
+    "score_away": 4,
+    "stadium": "萨索洛体育联盟主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第20轮：萨索洛体育联盟 3-4 威尼斯",
+      "summary": "2029/30赛季意甲第20轮，萨索洛体育联盟 3-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第20轮：萨索洛体育联盟 3-4 威尼斯",
+        "summary": "2029/30赛季意甲第20轮，萨索洛体育联盟 3-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第20轮，萨索洛体育联盟 3-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第20轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 96,
+            "content": "门将 米沃什·姆莱奇科 和后防线今晚居功至伟，三分到手比什么都实在！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 133,
+            "content": "太解气了！一球小胜拿下关键 3 分，卡克佩尔·普日比乌科 在关键时刻永远靠得住！"
+          },
+          {
+            "username": "奥波莱老铁",
+            "tag": "波兰 · 弗罗茨瓦夫",
+            "likes": 170,
+            "content": "硬仗就得这么踢，防守端顶住压力，反击一剑封喉，徐指导临场调整真稳！"
+          },
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 207,
+            "content": "虽然赢球过程惊险，但强队底蕴就是在这种比赛里一点点踢出来的。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第20轮，萨索洛体育联盟 3-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400019,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 19,
+    "round_label": "第 19 轮",
+    "date": "2030-01-08 20:00",
+    "date_short": "01-08 周二",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "拉齐奥",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 0,
+    "score_away": 3,
+    "stadium": "拉齐奥主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第19轮：拉齐奥 0-3 威尼斯",
+      "summary": "2029/30赛季意甲第19轮，拉齐奥 0-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第19轮：拉齐奥 0-3 威尼斯",
+        "summary": "2029/30赛季意甲第19轮，拉齐奥 0-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第19轮，拉齐奥 0-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第19轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 356,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 393,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 110,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "前场压迫拥趸",
+            "tag": "陕西 · 西安",
+            "likes": 147,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第19轮，拉齐奥 0-3 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400018,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 18,
+    "round_label": "第 18 轮",
+    "date": "2030-01-05 20:00",
+    "date_short": "01-05 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "罗马",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 2,
+    "score_away": 1,
+    "stadium": "罗马主场",
+    "xg": "1.05 - 1.60",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第18轮：罗马 2-1 威尼斯",
+      "summary": "2029/30赛季意甲第18轮，罗马 2-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第18轮：罗马 2-1 威尼斯",
+        "summary": "2029/30赛季意甲第18轮，罗马 2-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第18轮，罗马 2-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第18轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 7.4,
+        "comments": [
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 179,
+            "content": "对手把握机会能力太强了，希望徐指导下一轮尽快做出针对性调整。"
+          },
+          {
+            "username": "理性看球不喷人",
+            "tag": "福建 · 厦门",
+            "likes": 216,
+            "content": "虽然结果不如意，但 卡克佩尔·普日比乌科 拼到了最后，球迷继续支持主队！"
+          },
+          {
+            "username": "红白死忠1945",
+            "tag": "波兰 · 华沙",
+            "likes": 253,
+            "content": "这场确实被对手针对了，体能和防线轮换有点吃紧，赶紧复盘调整吧。"
+          },
+          {
+            "username": "东欧足球指南",
+            "tag": "德国 · 慕尼黑",
+            "likes": 290,
+            "content": "输球不可怕，早点暴露中后场转换的问题对后面冲刺反而是好事。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第18轮，罗马 2-1 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400017,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 17,
+    "round_label": "第 17 轮",
+    "date": "2030-01-02 20:00",
+    "date_short": "01-02 周三",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "博洛尼亚1909",
+    "away_code": "CLB",
+    "score_home": 4,
+    "score_away": 1,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第17轮：威尼斯 4-1 博洛尼亚1909",
+      "summary": "2029/30赛季意甲第17轮，威尼斯 4-1 博洛尼亚1909。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第17轮：威尼斯 4-1 博洛尼亚1909",
+        "summary": "2029/30赛季意甲第17轮，威尼斯 4-1 博洛尼亚1909。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第17轮，威尼斯 4-1 博洛尼亚1909。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第17轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "数据流球探",
+            "tag": "广东 · 深圳",
+            "likes": 307,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "FM26骨灰玩家",
+            "tag": "湖北 · 武汉",
+            "likes": 344,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "中欧体育连线",
+            "tag": "辽宁 · 大连",
+            "likes": 381,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "波兰留洋观察",
+            "tag": "上海",
+            "likes": 98,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第17轮，威尼斯 4-1 博洛尼亚1909。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400016,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 16,
+    "round_label": "第 16 轮",
+    "date": "2029-12-29 20:00",
+    "date_short": "12-29 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "亚特兰大",
+    "home_code": "ATA",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 2,
+    "score_away": 2,
+    "stadium": "亚特兰大主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第16轮：亚特兰大 2-2 威尼斯",
+      "summary": "2029/30赛季意甲第16轮，亚特兰大 2-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第16轮：亚特兰大 2-2 威尼斯",
+        "summary": "2029/30赛季意甲第16轮，亚特兰大 2-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第16轮，亚特兰大 2-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第16轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 8.2,
+        "comments": [
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 371,
+            "content": "平局略微可惜，几个机会差一点点，但整体战术执行力没毛病，下场继续加油。"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 88,
+            "content": "联赛漫长，客场不丢分就是胜利，徐指导轮换也保留了主力体能。"
+          },
+          {
+            "username": "球场边线摄影师",
+            "tag": "四川 · 成都",
+            "likes": 125,
+            "content": "客场能拿 1 分完全可以接受，双方拼抢强度很大，卡克佩尔·普日比乌科 发挥依然在线。"
+          },
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 162,
+            "content": "有遗憾但也能看到韧性，防线在最后阶段顶住了对手的反扑，稳步抢分就行。"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第16轮，亚特兰大 2-2 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400015,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 15,
+    "round_label": "第 15 轮",
+    "date": "2029-12-23 20:00",
+    "date_short": "12-23 周日",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "威尼斯",
+    "home_code": "VEN",
+    "away_team": "尤文图斯",
+    "away_code": "JUV",
+    "score_home": 3,
+    "score_away": 0,
+    "stadium": "彭佐球场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第15轮：威尼斯 3-0 尤文图斯",
+      "summary": "2029/30赛季意甲第15轮，威尼斯 3-0 尤文图斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第15轮：威尼斯 3-0 尤文图斯",
+        "summary": "2029/30赛季意甲第15轮，威尼斯 3-0 尤文图斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第15轮，威尼斯 3-0 尤文图斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第15轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "看台第十二人",
+            "tag": "山东 · 青岛",
+            "likes": 260,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "战术板侦探",
+            "tag": "北京",
+            "likes": 297,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "深夜看波甲",
+            "tag": "浙江 · 杭州",
+            "likes": 334,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          },
+          {
+            "username": "欧洲二级联赛通",
+            "tag": "英国 · 曼彻斯特",
+            "likes": 371,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第15轮，威尼斯 3-0 尤文图斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
+    "id": 400014,
+    "league_key": "serie_a",
+    "league_name": "意甲",
+    "league_badge": "意甲",
+    "league_flag": "circle-flags:it",
+    "round": 14,
+    "round_label": "第 14 轮",
+    "date": "2029-12-15 20:00",
+    "date_short": "12-15 周六",
+    "status": "FT",
+    "status_label": "完赛",
+    "is_overseas": true,
+    "home_team": "弗洛西诺内",
+    "home_code": "CLB",
+    "away_team": "威尼斯",
+    "away_code": "VEN",
+    "score_home": 1,
+    "score_away": 4,
+    "stadium": "弗洛西诺内主场",
+    "xg": "1.85 - 0.90",
+    "shots": "16",
+    "shots_on_target": "7",
+    "distance_km": "114.0",
+    "scorers": [],
+    "news": {
+      "title": "2029/30意甲第14轮：弗洛西诺内 1-4 威尼斯",
+      "summary": "2029/30赛季意甲第14轮，弗洛西诺内 1-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+      "reporter": "懂球云意大利特派",
+      "dongqiudi_article": {
+        "title": "2029/30意甲第14轮：弗洛西诺内 1-4 威尼斯",
+        "summary": "2029/30赛季意甲第14轮，弗洛西诺内 1-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。",
+        "body": "【比赛焦点】\n2029/30赛季意甲第14轮，弗洛西诺内 1-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。\n\n【战术执行】\n威尼斯在徐烨苏指导调教下打出高强度进攻足球，门将米沃什·姆莱奇科稳守防线，卡克佩尔·普日比乌科带领球队完成全场战术部署。",
+        "tags": [
+          "意甲",
+          "威尼斯",
+          "第14轮"
+        ]
+      },
+      "hupu_thread": {
+        "coach_score": 9.2,
+        "comments": [
+          {
+            "username": "绿茵键盘侠",
+            "tag": "江苏 · 南京",
+            "likes": 231,
+            "content": "攻防两端全面碾压，这场大胜直接把士气拉满，继续保持这股势头！"
+          },
+          {
+            "username": "熬夜看球党",
+            "tag": "广东 · 广州",
+            "likes": 268,
+            "content": "从第一分钟压迫到最后一分钟，这种强度在联赛里真是独一档的存在。"
+          },
+          {
+            "username": "西里西亚看球客",
+            "tag": "波兰 · 奥波莱",
+            "likes": 305,
+            "content": "这比分简直降维打击！威尼斯 今天前场配合太流畅了，卡克佩尔·普日比乌科 状态火热得发烫！"
+          },
+          {
+            "username": "高姆山谷老球迷",
+            "tag": "比利时 · 维尔通",
+            "likes": 342,
+            "content": "徐指导的 4-1-1-4 两翼齐飞彻底打穿对手防线，门将 米沃什·姆莱奇科 也稳得一批，看爽了！"
+          }
+        ]
+      }
+    },
+    "formation": "4-1-1-4 (双翼齐飞)",
+    "lineup": [
+      {
+        "pos": "GK",
+        "name": "姆莱奇科",
+        "name_zh": "米沃什·姆莱奇科",
+        "name_en": "Miłosz Mleczko",
+        "number": 1,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DR",
+        "name": "铃木淳也",
+        "name_zh": "铃木淳也",
+        "name_en": "Junya Suzuki",
+        "number": 2,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC1",
+        "name": "普里维特",
+        "name_zh": "安德鲁·普里维特",
+        "name_en": "Andrew Privett",
+        "number": 5,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DC2",
+        "name": "希尔马",
+        "name_zh": "希尔马",
+        "name_en": "Jilmar",
+        "number": 6,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DL",
+        "name": "帕拉茨",
+        "name_zh": "克里斯蒂安·帕拉茨",
+        "name_en": "Krystian Palacz",
+        "number": 3,
+        "rating": 6.9,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "DM",
+        "name": "利贝尔",
+        "name_zh": "阿德里安·利贝尔",
+        "name_en": "Adrian Liber",
+        "number": 8,
+        "rating": 6.8,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "MC",
+        "name": "加伊达",
+        "name_zh": "托马斯·加伊达",
+        "name_en": "Tomasz Gajda",
+        "number": 10,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AMR",
+        "name": "希什",
+        "name_zh": "帕特里克·希什",
+        "name_en": "Patryk Szysz",
+        "number": 7,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "AML",
+        "name": "迪奥内",
+        "name_zh": "巴巴卡尔·迪奥内",
+        "name_en": "Babacar Dione",
+        "number": 11,
+        "rating": 7.0,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST1",
+        "name": "索拉迪奥",
+        "name_zh": "乔丹·索拉迪奥",
+        "name_en": "Jordy Soladio",
+        "number": 9,
+        "rating": 7.1,
+        "min": 90,
+        "is_mvp": false
+      },
+      {
+        "pos": "ST2",
+        "name": "卡克佩尔",
+        "name_zh": "卡克佩尔·普日比乌科",
+        "name_en": "Kacper Przybyłko",
+        "number": 19,
+        "rating": 7.2,
+        "min": 90,
+        "is_mvp": true
+      }
+    ],
+    "war_report": "2029/30赛季意甲第14轮，弗洛西诺内 1-4 威尼斯。门将米沃什·姆莱奇科把守球门，本场最佳球员为卡克佩尔·普日比乌科。"
+  },
+  {
     "id": 400013,
     "league_key": "serie_a",
     "league_name": "意甲",
@@ -11194,8 +17513,8 @@
     "home_code": "CLB",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 1,
-    "score_away": 3,
+    "score_home": 3,
+    "score_away": 0,
     "stadium": "贝内文托主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -11601,7 +17920,7 @@
     "away_team": "威尼斯",
     "away_code": "VEN",
     "score_home": 0,
-    "score_away": 7,
+    "score_away": 3,
     "stadium": "维琴察主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -12037,7 +18356,7 @@
     "home_code": "CLB",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 2,
+    "score_home": 4,
     "score_away": 2,
     "stadium": "切塞纳主场",
     "xg": "1.85 - 0.90",
@@ -12438,8 +18757,8 @@
     "home_code": "VEN",
     "away_team": "雷吉亚纳",
     "away_code": "REG",
-    "score_home": 2,
-    "score_away": 0,
+    "score_home": 1,
+    "score_away": 2,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -12839,8 +19158,8 @@
     "home_code": "ATA",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 0,
-    "score_away": 4,
+    "score_home": 1,
+    "score_away": 1,
     "stadium": "亚特兰大主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -13066,8 +19385,8 @@
     "home_code": "VEN",
     "away_team": "布雷西亚",
     "away_code": "BRE",
-    "score_home": 2,
-    "score_away": 2,
+    "score_home": 4,
+    "score_away": 5,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -13467,8 +19786,8 @@
     "home_code": "VEN",
     "away_team": "国际米兰",
     "away_code": "INT",
-    "score_home": 5,
-    "score_away": 2,
+    "score_home": 3,
+    "score_away": 1,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -13883,8 +20202,8 @@
     "home_code": "CLB",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 2,
-    "score_away": 1,
+    "score_home": 1,
+    "score_away": 4,
     "stadium": "都灵主场",
     "xg": "1.05 - 1.60",
     "shots": "16",
@@ -14095,8 +20414,8 @@
     "home_code": "VEN",
     "away_team": "萨勒尼塔纳1919体育联盟",
     "away_code": "CLB",
-    "score_home": 4,
-    "score_away": 1,
+    "score_home": 5,
+    "score_away": 0,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -14506,8 +20825,8 @@
     "home_code": "CLB",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 0,
-    "score_away": 1,
+    "score_home": 2,
+    "score_away": 3,
     "stadium": "斯佩齐亚主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -14903,7 +21222,7 @@
     "away_team": "摩德纳2018有限责任公司",
     "away_code": "CLB",
     "score_home": 4,
-    "score_away": 0,
+    "score_away": 2,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -15541,7 +21860,7 @@
     "away_team": "威尼斯",
     "away_code": "VEN",
     "score_home": 0,
-    "score_away": 3,
+    "score_away": 1,
     "stadium": "南蒂罗尔主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -15947,7 +22266,7 @@
     "away_team": "威尼斯",
     "away_code": "VEN",
     "score_home": 0,
-    "score_away": 4,
+    "score_away": 1,
     "stadium": "卡坦扎罗1929主场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -16357,7 +22676,7 @@
     "home_code": "VEN",
     "away_team": "曼托瓦1911",
     "away_code": "CLB",
-    "score_home": 2,
+    "score_home": 4,
     "score_away": 0,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
@@ -16660,8 +22979,8 @@
     "home_code": "VEN",
     "away_team": "弗洛西诺内",
     "away_code": "CLB",
-    "score_home": 6,
-    "score_away": 0,
+    "score_home": 1,
+    "score_away": 1,
     "stadium": "彭佐球场",
     "xg": "1.85 - 0.90",
     "shots": "16",
@@ -17007,7 +23326,7 @@
     "home_code": "CLB",
     "away_team": "威尼斯",
     "away_code": "VEN",
-    "score_home": 0,
+    "score_home": 3,
     "score_away": 2,
     "stadium": "蒙扎主场",
     "xg": "1.85 - 0.90",

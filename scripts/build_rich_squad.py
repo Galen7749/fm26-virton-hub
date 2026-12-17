@@ -93,6 +93,34 @@ ZH_NAME_MAP = {
     "Mattia Viti": "马蒂亚·维蒂",
     "Che Adams": "切·亚当斯",
     "Danila Krutov": "达尼拉·克鲁托夫",
+    # Manchester United
+    "Willian Pacho": "威廉·帕乔",
+    "Bart Verbruggen": "巴特·费尔布吕亨",
+    "Tino Livramento": "蒂诺·利夫拉门托",
+    "Benjamin Šeško": "本杰明·谢什科",
+    "Anthony Gordon": "安东尼·戈登",
+    "Can Uzun": "詹·乌尊",
+    "João Neves": "若昂·内维斯",
+    "Vitor Roque": "维托尔·罗克",
+    "Kenneth Taylor": "肯尼思·泰勒",
+    "Bryan Mbeumo": "布莱恩·姆贝莫",
+    "Matthijs de Ligt": "马泰斯·德里赫特",
+    "Leny Yoro": "莱尼·约罗",
+    "Maghnes Akliouche": "马格内斯·阿克利乌什",
+    "Awale Schuermans": "阿瓦莱·舒尔曼斯",
+    "Ayden Heaven": "艾登·海文",
+    "Trent Alexander-Arnold": "特伦特·亚历山大-阿诺德",
+    "Moron Baptiste": "莫隆·巴蒂斯特",
+    "Jacob Ambæk": "雅各布·安贝克",
+    "David Raum": "大卫·劳姆",
+    "Kostantis Tzolakis": "康斯坦蒂斯·措拉基斯",
+    "JJ Gabriel": "JJ·加布里埃尔",
+    "Lisandro Martínez": "利桑德罗·马丁内斯",
+    "Diogo Dalot": "迪奥戈·达洛特",
+    "Marcus Rashford": "马库斯·拉什福德",
+    "Bruno Fernandes": "布鲁诺·费尔南德斯",
+    "Christian Comotto": "克里斯蒂安·科莫托",
+    "Amir Ibragimov": "阿米尔·伊布拉吉莫夫",
 
     # Virton
     "Thomas Vincensini": "托马斯·文森辛尼",
@@ -309,6 +337,41 @@ def main():
         with fmsave.open(tmp_save) as save:
             all_players = list(save.players())
             print(f"Total players in save: {len(all_players)}")
+
+            # -1. Manchester United (club_uid = 680)
+            mu_club = next((c for c in followed_data if c['id'] == 'man_utd'), None)
+            if not mu_club:
+                mu_club = {
+                    "id": "man_utd",
+                    "name": "曼彻斯特联",
+                    "short_name": "曼联",
+                    "code": "MUN",
+                    "english_name": "Manchester United",
+                    "flag": "circle-flags:gb-eng",
+                    "league": "英格兰足球超级联赛 (英超)",
+                    "league_badge": "英超",
+                    "stadium": "老特拉福德球场",
+                    "manager": "徐烨苏",
+                    "is_followed": True,
+                    "rank": 1,
+                    "rank_desc": "2030/31 英超进行中",
+                    "standing_summary": "",
+                    "stats": {"played": 0, "won": 0, "drawn": 0, "lost": 0, "gf": 0, "ga": 0, "points": 0},
+                    "recent_form": [],
+                    "form": [],
+                    "market_value": "€0.0万",
+                    "dynamics": [],
+                    "matches": {"completed": [], "upcoming": []},
+                    "squad": [],
+                    "transfers": {"in": [], "out": []},
+                }
+                followed_data.insert(0, mu_club)
+            mu_fm = [p for p in all_players if p.club_uid == 680 and getattr(p.ability, 'current', 0) >= 80]
+            mu_fm.sort(key=lambda p: getattr(p.ability, 'current', 0), reverse=True)
+            print(f"First team Manchester United players: {len(mu_fm)}")
+            mu_club['squad'] = [extract_player_data(p, idx + 1) for idx, p in enumerate(mu_fm[:27])]
+            total_mu = sum((getattr(p, 'transfer_value', 100000) or 100000) * CURRENCY_MULTIPLIER for p in mu_fm[:27])
+            mu_club['market_value'] = f"€{total_mu / 10000:.1f}万"
 
             # 0. Venezia FC (club_uid = 1179)
             ven_club = next((c for c in followed_data if c['id'] == 'venezia'), None)

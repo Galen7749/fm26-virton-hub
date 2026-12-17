@@ -223,24 +223,68 @@
         <!-- 视图 3: 执教履历历史备忘 -->
         <template v-else-if="phoneTab === 'career'">
           <div class="space-y-2.5">
-            <!-- 当前站：威尼斯 (若存在 career_current) -->
-            <div v-if="phoneData.career_current" class="bg-gradient-to-r from-orange-950/60 to-slate-900 border border-orange-900/60 rounded-xl p-3 space-y-2">
+            <!-- 当前站：曼联 / 现役主队 -->
+            <div v-if="phoneData.career_current" class="bg-gradient-to-r from-rose-950/70 to-slate-900 border border-rose-900/60 rounded-xl p-3 space-y-2">
               <div class="flex items-center justify-between text-xs">
                 <span class="font-black text-white inline-flex items-center gap-1.5">
-                  <Icon :icon="phoneData.career_current.flag || 'circle-flags:it'" class="w-3.5 h-3.5 rounded-full" />
+                  <Icon :icon="phoneData.career_current.flag || 'circle-flags:gb-eng'" class="w-3.5 h-3.5 rounded-full" />
                   <span>{{ phoneData.career_current.club_name }}</span>
                 </span>
-                <span class="text-[9px] bg-orange-950 text-orange-300 border border-orange-800 px-1.5 py-0.5 rounded font-bold">
+                <span class="text-[9px] bg-rose-950 text-rose-300 border border-rose-800 px-1.5 py-0.5 rounded font-bold">
                   {{ phoneData.career_current.status || '执教中' }}
                 </span>
               </div>
               <p class="text-[11px] text-slate-300 leading-relaxed">
                 {{ phoneData.career_current.summary }}
               </p>
-              <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-orange-900/30">
+              <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-rose-900/30">
                 <span>战绩：{{ phoneData.career_current.record_text }}</span>
                 <span>进失球：{{ phoneData.career_current.goals_text }}</span>
                 <span>胜率：{{ phoneData.career_current.win_rate }}</span>
+              </div>
+            </div>
+
+            <!-- 国家队站：塞内加尔 (2030世界杯) -->
+            <div v-if="phoneData.career_national" class="bg-gradient-to-r from-emerald-950/70 via-amber-950/30 to-slate-900 border border-emerald-800/60 rounded-xl p-3 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-black text-white inline-flex items-center gap-1.5">
+                  <Icon :icon="phoneData.career_national.flag || 'circle-flags:sn'" class="w-3.5 h-3.5 rounded-full" />
+                  <span>{{ phoneData.career_national.club_name }}</span>
+                </span>
+                <span class="text-[9px] bg-amber-950/80 text-amber-300 border border-amber-800/80 px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1">
+                  <Icon icon="lucide:trophy" class="w-2.5 h-2.5 text-amber-400" />
+                  <span>{{ phoneData.career_national.status }}</span>
+                </span>
+              </div>
+              <p class="text-[11px] text-slate-300 leading-relaxed">
+                {{ phoneData.career_national.summary }}
+              </p>
+              <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-emerald-900/30">
+                <span>战绩：{{ phoneData.career_national.record_text }}</span>
+                <span>进失球：{{ phoneData.career_national.goals_text }}</span>
+                <span>胜率：{{ phoneData.career_national.win_rate }}</span>
+              </div>
+            </div>
+
+            <!-- 威尼斯站 (2028-2030 意乙+意甲双冠) -->
+            <div v-if="phoneData.career_venezia && phoneData.career_current?.club_name !== phoneData.career_venezia.club_name" class="bg-gradient-to-r from-orange-950/60 to-slate-900 border border-orange-900/60 rounded-xl p-3 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-black text-white inline-flex items-center gap-1.5">
+                  <Icon :icon="phoneData.career_venezia.flag || 'circle-flags:it'" class="w-3.5 h-3.5 rounded-full" />
+                  <span>{{ phoneData.career_venezia.club_name }}</span>
+                </span>
+                <span class="text-[9px] bg-amber-950/80 text-amber-300 border border-amber-800/80 px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1">
+                  <Icon icon="lucide:trophy" class="w-2.5 h-2.5 text-amber-400" />
+                  <span>{{ phoneData.career_venezia.status }}</span>
+                </span>
+              </div>
+              <p class="text-[11px] text-slate-300 leading-relaxed">
+                {{ phoneData.career_venezia.summary }}
+              </p>
+              <div class="text-[10px] text-slate-400 flex items-center space-x-3 pt-1 border-t border-orange-900/30">
+                <span>战绩：{{ phoneData.career_venezia.record_text }}</span>
+                <span>进失球：{{ phoneData.career_venezia.goals_text }}</span>
+                <span>胜率：{{ phoneData.career_venezia.win_rate }}</span>
               </div>
             </div>
 
